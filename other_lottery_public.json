@@ -5719,7 +5719,7 @@
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform",
       "source_site": "docs.google.com",
       "event_title": "TCGショップ193 「30th CELEBRATION カードセット」 抽選販売応募フォーム",
-      "prefecture": "",
+      "prefecture": "東京都",
       "discord_posted_at": "2026-11-29T09:00:04.804000+00:00",
       "first_detected_at": "2026-11-29T09:05:55.233087+00:00",
       "review_category": "unknown",
@@ -5738,7 +5738,7 @@
         },
         {
           "name": "ザザシティ浜松店",
-          "prefecture": ""
+          "prefecture": "静岡県"
         },
         {
           "name": "TCGショップ193 名駅店",
@@ -5761,7 +5761,10 @@
       "official_event_title": "TCGショップ193 「30th CELEBRATION カードセット」 抽選販売応募フォーム",
       "event_title_provisional": false,
       "google_forms_verified_at": "2026-11-29T09:05:55.689Z",
-      "google_forms_source_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform"
+      "google_forms_source_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     }
   ],
   "last_seen_message_ids": {
@@ -5771,11 +5774,11 @@
   "messages_scanned": 100,
   "sale_report_signals": [],
   "pokemon_center_news_scan": {
-    "next_at": "2026-11-29T10:35:59.043Z",
+    "next_at": "2026-11-29T10:46:06.981Z",
     "branches": {
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-sapporo/": "2026-11-29T10:15:57.375Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-tohoku/": "2026-11-29T10:35:56.645Z",
-      "https://shop.pokemon.co.jp/ja/shop/pokemonstore-new-chitose-airport/": "2026-11-29T09:35:59.043Z",
+      "https://shop.pokemon.co.jp/ja/shop/pokemonstore-new-chitose-airport/": "2026-11-29T10:45:56.005Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-tokyodx/": "2026-11-29T09:46:06.981Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-megatokyo/": "2026-11-29T10:05:55.244Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-shibuya/": "2026-11-29T10:05:55.244Z",
@@ -5787,9 +5790,9 @@
       "https://shop.pokemon.co.jp/ja/shop/pokemonstore-outlet-kisarazu/": "2026-11-29T10:35:56.645Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemonstore-narita-airport/": "2026-11-29T10:35:56.645Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-nagoya/": "2026-11-29T10:35:56.645Z",
-      "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-kanazawa/": "2026-11-29T09:35:59.043Z",
-      "https://shop.pokemon.co.jp/ja/shop/pokemonstore-gotemba/": "2026-11-29T09:35:59.043Z",
-      "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-kyoto/": "2026-11-29T09:35:59.043Z",
+      "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-kanazawa/": "2026-11-29T10:45:56.005Z",
+      "https://shop.pokemon.co.jp/ja/shop/pokemonstore-gotemba/": "2026-11-29T10:45:56.005Z",
+      "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-kyoto/": "2026-11-29T10:45:56.005Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osakadx/": "2026-11-29T09:46:06.981Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-osaka/": "2026-11-29T09:46:06.981Z",
       "https://shop.pokemon.co.jp/ja/shop/pokemoncenter-hiroshima/": "2026-11-29T09:46:06.981Z",
