@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T06:35:54.459352+00:00",
+  "collected_at": "2026-11-29T09:05:54.861400+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -28369,7 +28369,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/az0bs",
       "field_sources": {
@@ -28398,8 +28398,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 720,
-    "no_structured_details": 189
+    "parsed": 721,
+    "no_structured_details": 188
   },
   "field_counts": {
     "store_name": 502,
@@ -28416,12 +28416,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1576485388019564644"
+      "1551580466266644552": "1576523145546956910"
     },
     "last_run": {
-      "checked_at": "2026-11-29T06:35:54.459352+00:00",
-      "new_urls": 1,
-      "original_urls": 908,
+      "checked_at": "2026-11-29T09:05:54.861400+00:00",
+      "new_urls": 0,
+      "original_urls": 909,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,

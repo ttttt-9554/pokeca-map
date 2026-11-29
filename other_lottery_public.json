@@ -5714,12 +5714,60 @@
       "application_start_at": null,
       "application_end_at": null,
       "external_url_unverified": true
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform",
+      "source_site": "docs.google.com",
+      "event_title": "TCGショップ193 「30th CELEBRATION カードセット」 抽選販売応募フォーム",
+      "prefecture": "",
+      "discord_posted_at": "2026-11-29T09:00:04.804000+00:00",
+      "first_detected_at": "2026-11-29T09:05:55.233087+00:00",
+      "review_category": "unknown",
+      "application_start_at": null,
+      "application_end_at": null,
+      "external_url_unverified": false,
+      "google_forms_checked_at": "2026-11-29T09:05:55.689Z",
+      "google_forms_parser_version": 6,
+      "google_forms_start_not_stated": false,
+      "purchase_start_date": "2026-12-05",
+      "purchase_end_date": "2026-12-07",
+      "stores": [
+        {
+          "name": "TCGショップ193 秋葉原店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "ザザシティ浜松店",
+          "prefecture": ""
+        },
+        {
+          "name": "TCGショップ193 名駅店",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "TCGショップ193 大須店",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "TCGショップ193 日本橋店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "TCGショップ193 名駅椿店",
+          "prefecture": "愛知県"
+        }
+      ],
+      "store_name": "TCGショップ193 秋葉原店",
+      "official_event_title": "TCGショップ193 「30th CELEBRATION カードセット」 抽選販売応募フォーム",
+      "event_title_provisional": false,
+      "google_forms_verified_at": "2026-11-29T09:05:55.689Z",
+      "google_forms_source_url": "https://docs.google.com/forms/d/e/1FAIpQLSdgHDHH6OS9j3QHDgYkPsdIGHIN9FCza9WF2AojVD_t8m_woA/viewform"
     }
   ],
   "last_seen_message_ids": {
-    "1551580466266644552": "1576485388019564644"
+    "1551580466266644552": "1576523145546956910"
   },
-  "collected_at": "2026-11-29T06:35:54.762674+00:00",
+  "collected_at": "2026-11-29T09:05:55.233120+00:00",
   "messages_scanned": 100,
   "sale_report_signals": [],
   "pokemon_center_news_scan": {
