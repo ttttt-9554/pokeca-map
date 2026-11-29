@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-11-29T03:05:55.746252+00:00",
-  "unique_livepocket_urls": 906,
+  "collected_at": "2026-11-29T04:05:55.663062+00:00",
+  "unique_livepocket_urls": 908,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -16850,7 +16850,56 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-11-29T01:35:58.044381+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/6qvd2",
+      "discord_posted_at": "2026-11-29T04:00:07.822000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/6qvd2",
+      "event_title": "【トレカパーク横浜西口店】ポケカ抽選販売（ストームエメラルダ）",
+      "application_end_at": "2026-11-29T21:00:00+09:00",
+      "application_start_at": "2026-11-29T09:55:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "トレカパーク横浜西口店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "トレカパーク横浜西口店",
+      "prefecture": "神奈川県",
+      "pokemon_map_match": "ストームエメラルダ",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【トレカパーク横浜西口店】ポケカ抽選販売（ストームエメラルダ）",
+      "result_announcement_date": "2026-12-01",
+      "purchase_start_date": "2026-12-04",
+      "purchase_end_date": "2026-12-06",
+      "first_detected_at": "2026-11-29T04:06:01.066265+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/dq3-s",
+      "discord_posted_at": "2026-11-29T04:00:07.822000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/dq3-s",
+      "event_title": "【古本市場三芳店】抽選販売ワンピースカードOP18「神の支配」",
+      "application_end_at": "2026-11-29T21:00:00+09:00",
+      "application_start_at": "2026-11-29T10:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "古本市場三芳店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場三芳店",
+      "prefecture": "埼玉県",
+      "official_genre": "onepiece",
+      "official_event_title": "【古本市場三芳店】抽選販売ワンピースカードOP18「神の支配」",
+      "result_announcement_date": "2026-12-02",
+      "first_detected_at": "2026-11-29T04:06:01.066265+00:00"
     }
   ],
-  "updated_at": "2026-11-29T03:56:03.485424+00:00"
+  "updated_at": "2026-11-29T04:06:29.572809+00:00"
 }
