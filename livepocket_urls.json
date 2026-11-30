@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-11-30T01:06:00.086483+00:00",
+  "collected_at": "2026-11-30T01:35:55.671936+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 909,
+  "unique_livepocket_urls": 910,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -28394,33 +28394,69 @@
       "result_announcement_date": "2026-12-01",
       "purchase_start_date": "2026-12-04",
       "purchase_end_date": "2026-12-06"
+    },
+    {
+      "url": "https://livepocket.jp/e/rukl9",
+      "discord_message_id": "1576772283442143392",
+      "discord_posted_at": "2026-11-30T01:30:07.385000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍神奈川県\nふるいちイオンモール座間店\n受付終了: 11/30 21:01（残り10時間30分）\nhttps://livepocket.jp/e/rukl9",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/rukl9",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ふるいちイオンモール座間店ポケカ抽選販売「ハドウシーカー」",
+      "application_end_at": "2026-11-30T21:01:00+09:00",
+      "application_start_at": "2026-11-30T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール座間店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール座間店",
+      "prefecture": "神奈川県",
+      "result_announcement_date": "2026-12-01",
+      "purchase_start_date": "2026-12-04",
+      "purchase_end_date": "2026-12-08"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 721,
-    "no_structured_details": 188
+    "no_structured_details": 189
   },
   "field_counts": {
-    "store_name": 502,
-    "prefecture": 442,
-    "event_title": 606,
+    "store_name": 503,
+    "prefecture": 443,
+    "event_title": 607,
     "event_date": 1,
     "product_name": 144,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 871,
-    "application_start_at": 867,
-    "stores_events": 502
+    "application_end_at": 872,
+    "application_start_at": 868,
+    "stores_events": 503
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1576764730071187537"
+      "1551580466266644552": "1576772283442143392"
     },
     "last_run": {
-      "checked_at": "2026-11-30T01:06:00.086483+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-11-30T01:35:55.671936+00:00",
+      "new_urls": 1,
       "original_urls": 909,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -28813,7 +28849,8 @@
         "1576107888718512309": "2026-11-28T05:30:55.758690+00:00",
         "1576409926715310190": "2026-11-29T01:35:56.742434+00:00",
         "1576447646145708095": "2026-11-29T04:05:59.698473+00:00",
-        "1576485388019564644": "2026-11-29T06:35:55.676182+00:00"
+        "1576485388019564644": "2026-11-29T06:35:55.676182+00:00",
+        "1576772283442143392": "2026-11-30T01:36:01.664844+00:00"
       },
       "checked_search_urls": {}
     },
@@ -32903,6 +32940,11 @@
           "checked_at": "2026-11-29T06:36:23.196974+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/rukl9": {
+          "checked_at": "2026-11-30T01:36:25.158299+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -36231,6 +36273,12 @@
           "detected_at": "2026-11-29T06:35:57.152856+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-11-29T06:36:23.196974+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/rukl9": {
+          "detected_at": "2026-11-30T01:36:02.764595+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-11-30T01:36:25.158299+00:00",
           "http_status": null
         }
       },
@@ -47035,6 +47083,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/rukl9": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-11-30T01:36:25.158299+00:00",
+          "title_observed": "ふるいちイオンモール座間店ポケカ抽選販売「ハドウシーカー」",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -55072,6 +55131,19 @@
         },
         "https://livepocket.jp/e/az0bs": {
           "checked_at": "2026-11-29T06:36:23.196974+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/rukl9": {
+          "checked_at": "2026-11-30T01:36:25.158299+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

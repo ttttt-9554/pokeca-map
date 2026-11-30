@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-11-30T01:06:00.086483+00:00",
-  "unique_livepocket_urls": 909,
+  "collected_at": "2026-11-30T01:35:55.671936+00:00",
+  "unique_livepocket_urls": 910,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -16917,7 +16917,34 @@
       "purchase_end_date": "2026-12-06",
       "review_category": "onepiece",
       "first_detected_at": "2026-11-29T06:35:57.152856+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/rukl9",
+      "discord_posted_at": "2026-11-30T01:30:07.385000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/rukl9",
+      "event_title": "ふるいちイオンモール座間店ポケカ抽選販売「ハドウシーカー」",
+      "application_end_at": "2026-11-30T21:01:00+09:00",
+      "application_start_at": "2026-11-30T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール座間店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール座間店",
+      "prefecture": "神奈川県",
+      "pokemon_map_match": "ハドウシーカー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ふるいちイオンモール座間店ポケカ抽選販売「ハドウシーカー」",
+      "result_announcement_date": "2026-12-01",
+      "purchase_start_date": "2026-12-04",
+      "purchase_end_date": "2026-12-08",
+      "first_detected_at": "2026-11-30T01:36:02.764595+00:00"
     }
   ],
-  "updated_at": "2026-11-30T01:26:03.025416+00:00"
+  "updated_at": "2026-11-30T01:36:25.158299+00:00"
 }
