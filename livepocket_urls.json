@@ -32984,8 +32984,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/w8dsp": {
-          "checked_at": "2026-11-30T02:06:31.557047+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-11-30T08:11:28.533946+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -36325,8 +36325,8 @@
         },
         "https://livepocket.jp/e/w8dsp": {
           "detected_at": "2026-11-30T02:06:01.474213+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-11-30T02:06:31.557047+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-11-30T08:11:28.533946+00:00",
           "http_status": null
         }
       },
@@ -38803,6 +38803,11 @@
         "https://livepocket.jp/e/rukl9": {
           "attempts": 1,
           "last_attempt_at": "2026-11-30T07:41:46.245160+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/w8dsp": {
+          "attempts": 1,
+          "last_attempt_at": "2026-11-30T08:11:28.533946+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -47152,7 +47157,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-11-30T02:06:31.557047+00:00",
+          "checked_at": "2026-11-30T08:11:28.533946+00:00",
           "title_observed": "ポケカ抽選販売(ハドウシーカー)",
           "genre": "pokemon",
           "product_origin": "",
@@ -55220,7 +55225,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/w8dsp": {
-          "checked_at": "2026-11-30T02:06:31.557047+00:00",
+          "checked_at": "2026-11-30T08:11:28.533946+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
