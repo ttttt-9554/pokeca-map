@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-11-30T08:00:56.194390+00:00",
+  "collected_at": "2026-11-30T09:00:55.633849+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 911,
+  "unique_livepocket_urls": 912,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -28466,33 +28466,67 @@
       "result_announcement_date": "2026-12-02",
       "purchase_start_date": "2026-12-05",
       "purchase_end_date": "2026-12-06"
+    },
+    {
+      "url": "https://livepocket.jp/e/4l2e3",
+      "discord_message_id": "1576885574512545832",
+      "discord_posted_at": "2026-11-30T09:00:18.081000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 18時まとめ】\n\n📍東京都\nJUMP SHOP池袋店\n受付終了: 12/05 23:59（残り5日5時間）\nhttps://livepocket.jp/e/4l2e3\n\n🔁 再通知\n📍神奈川県\nふるいちイオンモール座間店\n受付終了: 11/30 21:01（残り3時間0分）\nhttps://livepocket.jp/e/rukl9\n\n🔁 再通知\n📍埼玉県\n古本市場志木店\n受付終了: 12/01 23:59（残り1日5時間）\nhttps://livepocket.jp/e/w8dsp",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/4l2e3",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ONE PIECEカードゲームコーナー 【事前入店申込・抽選】12月19日(土)JUMP SHOP池袋店",
+      "application_end_at": "2026-12-05T23:59:00+09:00",
+      "application_start_at": "2026-11-30T17:00:00+09:00",
+      "stores": [
+        {
+          "name": "JUMP SHOP池袋店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "JUMP SHOP池袋店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-07"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 723,
-    "no_structured_details": 188
+    "no_structured_details": 189
   },
   "field_counts": {
-    "store_name": 504,
-    "prefecture": 444,
-    "event_title": 608,
+    "store_name": 505,
+    "prefecture": 445,
+    "event_title": 609,
     "event_date": 1,
     "product_name": 144,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 873,
-    "application_start_at": 869,
-    "stores_events": 504
+    "application_end_at": 874,
+    "application_start_at": 870,
+    "stores_events": 505
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1576870425000943627"
+      "1551580466266644552": "1576885580682367028"
     },
     "last_run": {
-      "checked_at": "2026-11-30T08:00:56.194390+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-11-30T09:00:55.633849+00:00",
+      "new_urls": 1,
       "original_urls": 911,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -28887,7 +28921,8 @@
         "1576447646145708095": "2026-11-29T04:05:59.698473+00:00",
         "1576485388019564644": "2026-11-29T06:35:55.676182+00:00",
         "1576772283442143392": "2026-11-30T01:36:01.664844+00:00",
-        "1576779814742921350": "2026-11-30T02:06:00.176379+00:00"
+        "1576779814742921350": "2026-11-30T02:06:00.176379+00:00",
+        "1576885574512545832": "2026-11-30T09:00:58.777044+00:00"
       },
       "checked_search_urls": {}
     },
@@ -32987,6 +33022,11 @@
           "checked_at": "2026-11-30T08:11:28.533946+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/4l2e3": {
+          "checked_at": "2026-11-30T09:01:24.298294+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -36327,6 +36367,12 @@
           "detected_at": "2026-11-30T02:06:01.474213+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-11-30T08:11:28.533946+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/4l2e3": {
+          "detected_at": "2026-11-30T09:01:00.389439+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-11-30T09:01:24.298294+00:00",
           "http_status": null
         }
       },
@@ -47163,6 +47209,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/4l2e3": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-11-30T09:01:24.298294+00:00",
+          "title_observed": "ONE PIECEカードゲームコーナー 【事前入店申込・抽選】12月19日(土)JUMP SHOP池袋店",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -55226,6 +55283,19 @@
         },
         "https://livepocket.jp/e/w8dsp": {
           "checked_at": "2026-11-30T08:11:28.533946+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/4l2e3": {
+          "checked_at": "2026-11-30T09:01:24.298294+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
