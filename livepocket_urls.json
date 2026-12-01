@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-01T12:05:58.266415+00:00",
+  "collected_at": "2026-12-01T12:35:55.961841+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 913,
+  "unique_livepocket_urls": 914,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -28536,33 +28536,70 @@
       "result_announcement_date": "2026-12-04",
       "purchase_start_date": "2026-12-07",
       "purchase_end_date": "2026-12-07"
+    },
+    {
+      "url": "https://livepocket.jp/e/196wi",
+      "discord_message_id": "1577300768313180236",
+      "discord_posted_at": "2026-12-01T12:30:07.997000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\nTSUTAYA TRADING CARD錦糸町\n受付終了: 12/02 10:30（残り12時間59分）\nhttps://livepocket.jp/e/196wi",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/196wi",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ワンピースカード スタートデッキ『砂漠の王女と海賊たち』『バロックワークス』抽選販売受付",
+      "application_end_at": "2026-12-06T21:00:00+09:00",
+      "application_start_at": "2026-12-02T10:30:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA TRADING CARD錦糸町",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "TSUTAYA TRADING CARD錦糸町",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-14",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-21",
+      "purchase_end_time": "21:00"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 725,
-    "no_structured_details": 188
+    "no_structured_details": 189
   },
   "field_counts": {
-    "store_name": 506,
-    "prefecture": 446,
-    "event_title": 610,
+    "store_name": 507,
+    "prefecture": 447,
+    "event_title": 611,
     "event_date": 1,
     "product_name": 144,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 875,
-    "application_start_at": 871,
-    "stores_events": 506
+    "application_end_at": 876,
+    "application_start_at": 872,
+    "stores_events": 507
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1577293217294975009"
+      "1551580466266644552": "1577300783794229348"
     },
     "last_run": {
-      "checked_at": "2026-12-01T12:05:58.266415+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-01T12:35:55.961841+00:00",
+      "new_urls": 1,
       "original_urls": 913,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -28959,7 +28996,8 @@
         "1576772283442143392": "2026-11-30T01:36:01.664844+00:00",
         "1576779814742921350": "2026-11-30T02:06:00.176379+00:00",
         "1576885574512545832": "2026-11-30T09:00:58.777044+00:00",
-        "1577157342707982388": "2026-12-01T03:05:58.837137+00:00"
+        "1577157342707982388": "2026-12-01T03:05:58.837137+00:00",
+        "1577300768313180236": "2026-12-01T12:35:59.267987+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33069,6 +33107,11 @@
           "checked_at": "2026-12-01T09:16:28.725436+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/196wi": {
+          "checked_at": "2026-12-01T12:36:27.139493+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -36421,6 +36464,12 @@
           "detected_at": "2026-12-01T03:06:00.308411+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-01T09:16:28.725436+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/196wi": {
+          "detected_at": "2026-12-01T12:36:00.706715+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-01T12:36:27.139493+00:00",
           "http_status": null
         }
       },
@@ -47289,6 +47338,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/196wi": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-01T12:36:27.139493+00:00",
+          "title_observed": "ワンピースカード スタートデッキ『砂漠の王女と海賊たち』『バロックワークス』抽選販売受付",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -55378,6 +55438,19 @@
         },
         "https://livepocket.jp/e/d5rqz": {
           "checked_at": "2026-12-01T09:16:28.725436+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/196wi": {
+          "checked_at": "2026-12-01T12:36:27.139493+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

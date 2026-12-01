@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-01T12:05:58.266415+00:00",
-  "unique_livepocket_urls": 913,
+  "collected_at": "2026-12-01T12:35:55.961841+00:00",
+  "unique_livepocket_urls": 914,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -17012,7 +17012,32 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-01T03:06:00.308411+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/196wi",
+      "discord_posted_at": "2026-12-01T12:30:07.997000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/196wi",
+      "event_title": "ワンピースカード スタートデッキ『砂漠の王女と海賊たち』『バロックワークス』抽選販売受付",
+      "application_end_at": "2026-12-06T21:00:00+09:00",
+      "application_start_at": "2026-12-02T10:30:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "TSUTAYA TRADING CARD錦糸町",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "TSUTAYA TRADING CARD錦糸町",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "ワンピースカード スタートデッキ『砂漠の王女と海賊たち』『バロックワークス』抽選販売受付",
+      "result_announcement_date": "2026-12-14",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-21",
+      "purchase_end_time": "21:00",
+      "first_detected_at": "2026-12-01T12:36:00.706715+00:00"
     }
   ],
-  "updated_at": "2026-12-01T12:26:08.016139+00:00"
+  "updated_at": "2026-12-01T12:36:27.139493+00:00"
 }
