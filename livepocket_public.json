@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-01T02:35:55.318150+00:00",
-  "unique_livepocket_urls": 912,
+  "collected_at": "2026-12-01T03:05:55.827508+00:00",
+  "unique_livepocket_urls": 913,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -16987,7 +16987,34 @@
       "result_announcement_date": "2026-12-07",
       "review_category": "onepiece",
       "first_detected_at": "2026-11-30T09:01:00.389439+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/d5rqz",
+      "discord_posted_at": "2026-12-01T03:00:12.668000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/d5rqz",
+      "event_title": "ポケカ：ハドウシーカー抽選販売受付",
+      "application_end_at": "2026-12-03T17:00:00+09:00",
+      "application_start_at": "2026-12-01T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "TSUTAYA秩父店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "TSUTAYA秩父店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "ハドウシーカー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケカ：ハドウシーカー抽選販売受付",
+      "result_announcement_date": "2026-12-04",
+      "purchase_start_date": "2026-12-07",
+      "purchase_end_date": "2026-12-07",
+      "first_detected_at": "2026-12-01T03:06:00.308411+00:00"
     }
   ],
-  "updated_at": "2026-12-01T02:56:03.994147+00:00"
+  "updated_at": "2026-12-01T03:06:25.683674+00:00"
 }
