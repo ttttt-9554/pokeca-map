@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-01T12:35:55.961841+00:00",
+  "collected_at": "2026-12-01T13:35:59.833471+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 914,
+  "unique_livepocket_urls": 915,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -28573,34 +28573,70 @@
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-21",
       "purchase_end_time": "21:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/8a7oq",
+      "discord_message_id": "1577315857850171589",
+      "discord_posted_at": "2026-12-01T13:30:05.623000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍茨城県\nトレカエース新取手店\n受付終了: 12/06 22:00（残り4日23時間）\nhttps://livepocket.jp/e/8a7oq",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/8a7oq",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
+      "application_end_at": "2026-12-06T22:00:00+09:00",
+      "application_start_at": "2026-11-30T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "トレカエース新取手店",
+          "prefecture": "茨城県"
+        }
+      ],
+      "store_name": "トレカエース新取手店",
+      "prefecture": "茨城県",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-11",
+      "purchase_end_date": "2026-12-13"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 725,
-    "no_structured_details": 189
+    "no_structured_details": 190
   },
   "field_counts": {
-    "store_name": 507,
-    "prefecture": 447,
-    "event_title": 611,
+    "store_name": 508,
+    "prefecture": 448,
+    "event_title": 612,
     "event_date": 1,
     "product_name": 144,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 876,
-    "application_start_at": 872,
-    "stores_events": 507
+    "application_end_at": 877,
+    "application_start_at": 873,
+    "stores_events": 508
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1577300783794229348"
+      "1551580466266644552": "1577315857850171589"
     },
     "last_run": {
-      "checked_at": "2026-12-01T12:35:55.961841+00:00",
+      "checked_at": "2026-12-01T13:35:59.833471+00:00",
       "new_urls": 1,
-      "original_urls": 913,
+      "original_urls": 914,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -28997,7 +29033,8 @@
         "1576779814742921350": "2026-11-30T02:06:00.176379+00:00",
         "1576885574512545832": "2026-11-30T09:00:58.777044+00:00",
         "1577157342707982388": "2026-12-01T03:05:58.837137+00:00",
-        "1577300768313180236": "2026-12-01T12:35:59.267987+00:00"
+        "1577300768313180236": "2026-12-01T12:35:59.267987+00:00",
+        "1577315857850171589": "2026-12-01T13:36:03.979065+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33112,6 +33149,11 @@
           "checked_at": "2026-12-01T12:36:27.139493+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/8a7oq": {
+          "checked_at": "2026-12-01T13:36:36.777900+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -36470,6 +36512,12 @@
           "detected_at": "2026-12-01T12:36:00.706715+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-01T12:36:27.139493+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/8a7oq": {
+          "detected_at": "2026-12-01T13:36:05.444875+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-01T13:36:36.777900+00:00",
           "http_status": null
         }
       },
@@ -47349,6 +47397,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/8a7oq": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-01T13:36:36.777900+00:00",
+          "title_observed": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -55451,6 +55510,19 @@
         },
         "https://livepocket.jp/e/196wi": {
           "checked_at": "2026-12-01T12:36:27.139493+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/8a7oq": {
+          "checked_at": "2026-12-01T13:36:36.777900+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
