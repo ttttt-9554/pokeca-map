@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-01T04:35:54.983912+00:00",
+  "collected_at": "2026-12-01T06:05:55.145861+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -28511,7 +28511,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/d5rqz",
       "field_sources": {
@@ -28540,8 +28540,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 724,
-    "no_structured_details": 189
+    "parsed": 725,
+    "no_structured_details": 188
   },
   "field_counts": {
     "store_name": 506,
@@ -28558,10 +28558,10 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1577179955194757180"
+      "1551580466266644552": "1577202619108298847"
     },
     "last_run": {
-      "checked_at": "2026-12-01T04:35:54.983912+00:00",
+      "checked_at": "2026-12-01T06:05:55.145861+00:00",
       "new_urls": 0,
       "original_urls": 913,
       "suspect_legacy_store_names": 0,
