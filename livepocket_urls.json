@@ -33230,8 +33230,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/yk1vc": {
-          "checked_at": "2026-12-02T00:36:51.673925+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-02T06:46:18.362086+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/2muhh": {
@@ -36606,8 +36606,8 @@
         },
         "https://livepocket.jp/e/yk1vc": {
           "detected_at": "2026-12-02T00:36:08.766951+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-02T00:36:51.673925+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-02T06:46:18.362086+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/2muhh": {
@@ -39115,6 +39115,11 @@
         "https://livepocket.jp/e/8a7oq": {
           "attempts": 2,
           "last_attempt_at": "2026-12-02T01:56:41.832202+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/yk1vc": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T06:46:18.362086+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -47519,7 +47524,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-02T00:36:51.673925+00:00",
+          "checked_at": "2026-12-02T06:46:18.362086+00:00",
           "title_observed": "【キャンセル分】ポケモンカードゲーム MEGA 拡張パック 『ハドウシーカー』抽選販売受付",
           "genre": "pokemon",
           "product_origin": "",
@@ -55663,7 +55668,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/yk1vc": {
-          "checked_at": "2026-12-02T00:36:51.673925+00:00",
+          "checked_at": "2026-12-02T06:46:18.362086+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
