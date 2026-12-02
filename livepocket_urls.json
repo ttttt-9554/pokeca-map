@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-02T06:05:55.711005+00:00",
+  "collected_at": "2026-12-02T06:35:55.502078+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 916,
+  "unique_livepocket_urls": 917,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -28645,33 +28645,69 @@
       "result_announcement_date": "2026-12-04",
       "purchase_start_date": "2026-12-07",
       "purchase_end_date": "2026-12-08"
+    },
+    {
+      "url": "https://livepocket.jp/e/2muhh",
+      "discord_message_id": "1577572540853915739",
+      "discord_posted_at": "2026-12-02T06:30:03.620000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\n古本市場小平店\n受付終了: 12/04 22:00（残り2日6時間）\nhttps://livepocket.jp/e/2muhh",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/2muhh",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場小平店】 ポケカ抽選販売ハドウシーカー",
+      "application_end_at": "2026-12-04T22:00:00+09:00",
+      "application_start_at": "2026-12-02T13:10:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場小平店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "古本市場小平店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-07",
+      "purchase_start_date": "2026-12-10",
+      "purchase_end_date": "2026-12-11"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 728,
-    "no_structured_details": 188
+    "no_structured_details": 189
   },
   "field_counts": {
-    "store_name": 509,
-    "prefecture": 449,
-    "event_title": 613,
+    "store_name": 510,
+    "prefecture": 450,
+    "event_title": 614,
     "event_date": 1,
     "product_name": 144,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 878,
-    "application_start_at": 874,
-    "stores_events": 509
+    "application_end_at": 879,
+    "application_start_at": 875,
+    "stores_events": 510
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1577565012887732377"
+      "1551580466266644552": "1577572544729456720"
     },
     "last_run": {
-      "checked_at": "2026-12-02T06:05:55.711005+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-02T06:35:55.502078+00:00",
+      "new_urls": 1,
       "original_urls": 916,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -29071,7 +29107,8 @@
         "1577157342707982388": "2026-12-01T03:05:58.837137+00:00",
         "1577300768313180236": "2026-12-01T12:35:59.267987+00:00",
         "1577315857850171589": "2026-12-01T13:36:03.979065+00:00",
-        "1577481944818651187": "2026-12-02T00:36:07.762460+00:00"
+        "1577481944818651187": "2026-12-02T00:36:07.762460+00:00",
+        "1577572540853915739": "2026-12-02T06:35:58.412097+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33196,6 +33233,11 @@
           "checked_at": "2026-12-02T00:36:51.673925+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/2muhh": {
+          "checked_at": "2026-12-02T06:36:25.797424+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -36566,6 +36608,12 @@
           "detected_at": "2026-12-02T00:36:08.766951+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-02T00:36:51.673925+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/2muhh": {
+          "detected_at": "2026-12-02T06:35:59.780185+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-02T06:36:25.797424+00:00",
           "http_status": null
         }
       },
@@ -47477,6 +47525,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/2muhh": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-02T06:36:25.797424+00:00",
+          "title_observed": "【古本市場小平店】 ポケカ抽選販売ハドウシーカー",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -55605,6 +55664,19 @@
         },
         "https://livepocket.jp/e/yk1vc": {
           "checked_at": "2026-12-02T00:36:51.673925+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/2muhh": {
+          "checked_at": "2026-12-02T06:36:25.797424+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
