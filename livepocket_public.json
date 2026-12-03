@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-03T00:35:55.833719+00:00",
-  "unique_livepocket_urls": 919,
+  "collected_at": "2026-12-03T01:35:58.617528+00:00",
+  "unique_livepocket_urls": 920,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -17161,7 +17161,30 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-03T00:36:00.089579+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/omu5v",
+      "discord_posted_at": "2026-12-03T01:30:05.517000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/omu5v",
+      "event_title": "【二次抽選】ONE PIECEカード ブースターパック 神の支配【OP-18】",
+      "application_end_at": "2026-12-04T23:59:00+09:00",
+      "application_start_at": "2026-12-03T10:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "ヤマト屋書店TSUTAYABOOKSTORE仙台長命ヶ丘店",
+          "prefecture": "宮城県"
+        }
+      ],
+      "store_name": "ヤマト屋書店TSUTAYABOOKSTORE仙台長命ヶ丘店",
+      "prefecture": "宮城県",
+      "official_event_title": "【二次抽選】ONE PIECEカード ブースターパック 神の支配【OP-18】",
+      "result_announcement_date": "2026-12-07",
+      "purchase_start_date": "2026-12-10",
+      "purchase_end_date": "2026-12-13",
+      "first_detected_at": "2026-12-03T01:36:04.495633+00:00"
     }
   ],
-  "updated_at": "2026-12-03T01:26:03.341776+00:00"
+  "updated_at": "2026-12-03T01:36:35.761754+00:00"
 }

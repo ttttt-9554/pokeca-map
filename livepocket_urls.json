@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-03T00:35:55.833719+00:00",
+  "collected_at": "2026-12-03T01:35:58.617528+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 919,
+  "unique_livepocket_urls": 920,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -28754,34 +28754,70 @@
       "result_announcement_date": "2026-12-08",
       "purchase_start_date": "2026-12-11",
       "purchase_end_date": "2026-12-13"
+    },
+    {
+      "url": "https://livepocket.jp/e/omu5v",
+      "discord_message_id": "1577859439204110346",
+      "discord_posted_at": "2026-12-03T01:30:05.517000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍宮城県\nヤマト屋書店TSUTAYABOOKSTORE仙台長命ヶ丘店\n受付終了: 12/04 23:59（残り1日13時間）\nhttps://livepocket.jp/e/omu5v",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/omu5v",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【二次抽選】ONE PIECEカード ブースターパック 神の支配【OP-18】",
+      "application_end_at": "2026-12-04T23:59:00+09:00",
+      "application_start_at": "2026-12-03T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ヤマト屋書店TSUTAYABOOKSTORE仙台長命ヶ丘店",
+          "prefecture": "宮城県"
+        }
+      ],
+      "store_name": "ヤマト屋書店TSUTAYABOOKSTORE仙台長命ヶ丘店",
+      "prefecture": "宮城県",
+      "result_announcement_date": "2026-12-07",
+      "purchase_start_date": "2026-12-10",
+      "purchase_end_date": "2026-12-13"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 728,
-    "no_structured_details": 191
+    "no_structured_details": 192
   },
   "field_counts": {
-    "store_name": 512,
-    "prefecture": 452,
-    "event_title": 616,
+    "store_name": 513,
+    "prefecture": 453,
+    "event_title": 617,
     "event_date": 1,
     "product_name": 145,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 881,
-    "application_start_at": 877,
-    "stores_events": 512
+    "application_end_at": 882,
+    "application_start_at": 878,
+    "stores_events": 513
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1577844342687662142"
+      "1551580466266644552": "1577859439204110346"
     },
     "last_run": {
-      "checked_at": "2026-12-03T00:35:55.833719+00:00",
-      "new_urls": 2,
-      "original_urls": 917,
+      "checked_at": "2026-12-03T01:35:58.617528+00:00",
+      "new_urls": 1,
+      "original_urls": 919,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -29182,7 +29218,8 @@
         "1577315857850171589": "2026-12-01T13:36:03.979065+00:00",
         "1577481944818651187": "2026-12-02T00:36:07.762460+00:00",
         "1577572540853915739": "2026-12-02T06:35:58.412097+00:00",
-        "1577844339177168937": "2026-12-03T00:35:58.892882+00:00"
+        "1577844339177168937": "2026-12-03T00:35:58.892882+00:00",
+        "1577859439204110346": "2026-12-03T01:36:03.523140+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33322,6 +33359,11 @@
           "checked_at": "2026-12-03T00:36:23.958788+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/omu5v": {
+          "checked_at": "2026-12-03T01:36:35.761754+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -36710,6 +36752,12 @@
           "detected_at": "2026-12-03T00:36:00.089579+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-03T00:36:23.958788+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/omu5v": {
+          "detected_at": "2026-12-03T01:36:04.495633+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-03T01:36:35.761754+00:00",
           "http_status": null
         }
       },
@@ -47664,6 +47712,17 @@
           "product_origin": "v21_9_official_title_quoted_tcg_product",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/omu5v": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-03T01:36:35.761754+00:00",
+          "title_observed": "【二次抽選】ONE PIECEカード ブースターパック 神の支配【OP-18】",
+          "genre": "",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -55831,6 +55890,19 @@
         },
         "https://livepocket.jp/e/4hrzo": {
           "checked_at": "2026-12-03T00:36:23.958788+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/omu5v": {
+          "checked_at": "2026-12-03T01:36:35.761754+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
