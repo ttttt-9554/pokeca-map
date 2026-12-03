@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-03T01:35:58.617528+00:00",
-  "unique_livepocket_urls": 920,
+  "collected_at": "2026-12-03T02:06:00.548309+00:00",
+  "unique_livepocket_urls": 921,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -17183,7 +17183,34 @@
       "purchase_end_date": "2026-12-13",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-03T01:36:04.495633+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/tuew2",
+      "discord_posted_at": "2026-12-03T02:00:07.068000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/tuew2",
+      "event_title": "【ふるいちイオンモール船橋店】ポケカ抽選販売（30th CELEBRATIONカードセット9種）",
+      "application_end_at": "2026-12-04T21:00:00+09:00",
+      "application_start_at": "2026-12-03T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール船橋店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール船橋店",
+      "prefecture": "千葉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいちイオンモール船橋店】ポケカ抽選販売（30th CELEBRATIONカードセット9種）",
+      "result_announcement_date": "2026-12-05",
+      "purchase_start_date": "2026-12-08",
+      "purchase_end_date": "2026-12-11",
+      "first_detected_at": "2026-12-03T02:06:07.461641+00:00"
     }
   ],
-  "updated_at": "2026-12-03T01:56:01.293397+00:00"
+  "updated_at": "2026-12-03T02:06:45.248659+00:00"
 }
