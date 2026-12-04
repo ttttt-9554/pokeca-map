@@ -17512,30 +17512,28 @@
     },
     {
       "url": "https://livepocket.jp/e/81q_0",
-      "discord_posted_at": "2026-12-04T05:30:05.529000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/81q_0",
+      "store_name": "TSUTAYA築館店",
+      "prefecture": "宮城県",
+      "product_name": "拡張パック ハドウシーカー",
       "event_title": "11/27発売 ポケモンカードゲーム MEGA「拡張パック ハドウシーカー」抽選販売のお知らせ",
-      "application_end_at": "2026-12-08T21:30:00+09:00",
       "application_start_at": "2026-12-04T09:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-08T21:30:00+09:00",
+      "discord_posted_at": "2026-12-04T05:30:05.529000+00:00",
       "stores": [
         {
           "name": "TSUTAYA築館店",
           "prefecture": "宮城県"
         }
       ],
-      "store_name": "TSUTAYA築館店",
-      "prefecture": "宮城県",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/81q_0",
+      "result_announcement_date": "2026-12-10",
+      "review_category": "pokemon",
       "pokemon_map_match": "ハドウシーカー",
       "pokemon_map_type": "pack",
-      "pokemon_map_evidence": "event_title",
-      "product_name": "拡張パック ハドウシーカー",
-      "official_genre": "pokemon",
-      "official_event_title": "11/27発売 ポケモンカードゲーム MEGA「拡張パック ハドウシーカー」抽選販売のお知らせ",
-      "result_announcement_date": "2026-12-10",
+      "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-04T05:30:59.658452+00:00"
     }
   ],
-  "updated_at": "2026-12-04T05:31:28.650886+00:00"
+  "updated_at": "2026-12-04T05:41:01.940246+00:00"
 }
