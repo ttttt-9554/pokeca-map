@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T05:30:54.753087+00:00",
+  "collected_at": "2026-12-04T06:00:55.045998+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -29165,7 +29165,7 @@
       "product_name": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/arln9",
       "field_sources": {
@@ -29202,7 +29202,7 @@
       "product_name": "拡張パック ハドウシーカー",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/81q_0",
       "field_sources": {
@@ -29230,8 +29230,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 736,
-    "no_structured_details": 192
+    "parsed": 738,
+    "no_structured_details": 190
   },
   "field_counts": {
     "store_name": 520,
@@ -29248,12 +29248,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578282228549423215"
+      "1551580466266644552": "1578289807979978824"
     },
     "last_run": {
-      "checked_at": "2026-12-04T05:30:54.753087+00:00",
-      "new_urls": 1,
-      "original_urls": 927,
+      "checked_at": "2026-12-04T06:00:55.045998+00:00",
+      "new_urls": 0,
+      "original_urls": 928,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
