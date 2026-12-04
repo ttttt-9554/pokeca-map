@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T08:30:56.747942+00:00",
+  "collected_at": "2026-12-04T09:00:56.858459+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -29237,7 +29237,7 @@
       "product_name": "スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/o4ina",
       "field_sources": {
@@ -29265,8 +29265,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 738,
-    "no_structured_details": 191
+    "parsed": 739,
+    "no_structured_details": 190
   },
   "field_counts": {
     "store_name": 521,
@@ -29283,12 +29283,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578327523526189109"
+      "1551580466266644552": "1578335104797904945"
     },
     "last_run": {
-      "checked_at": "2026-12-04T08:30:56.747942+00:00",
-      "new_urls": 1,
-      "original_urls": 928,
+      "checked_at": "2026-12-04T09:00:56.858459+00:00",
+      "new_urls": 0,
+      "original_urls": 929,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
