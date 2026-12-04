@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-04T08:00:55.757544+00:00",
+  "collected_at": "2026-12-04T08:30:56.747942+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 928,
+  "unique_livepocket_urls": 929,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -29226,33 +29226,68 @@
       "store_name": "TSUTAYA築館店",
       "prefecture": "宮城県",
       "result_announcement_date": "2026-12-10"
+    },
+    {
+      "url": "https://livepocket.jp/e/o4ina",
+      "discord_message_id": "1578327523526189109",
+      "discord_posted_at": "2026-12-04T08:30:05.516000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\n蔦屋書店茂原店 トレカコーナー\n受付終了: 12/06 22:00（残り2日4時間）\nhttps://livepocket.jp/e/o4ina",
+      "details_source": null,
+      "product_name": "スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/o4ina",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "product_name": "v21_9_official_title_quoted_tcg_product",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "蔦屋書店茂原店ワンピースカードゲーム 「スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス」抽選販売",
+      "application_end_at": "2026-12-06T22:00:00+09:00",
+      "application_start_at": "2026-12-04T16:16:00+09:00",
+      "stores": [
+        {
+          "name": "蔦屋書店茂原店 トレカコーナー",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "蔦屋書店茂原店 トレカコーナー",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-09"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 738,
-    "no_structured_details": 190
+    "no_structured_details": 191
   },
   "field_counts": {
-    "store_name": 520,
-    "prefecture": 457,
-    "event_title": 625,
+    "store_name": 521,
+    "prefecture": 458,
+    "event_title": 626,
     "event_date": 1,
     "product_name": 150,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 889,
-    "application_start_at": 885,
-    "stores_events": 520
+    "application_end_at": 890,
+    "application_start_at": 886,
+    "stores_events": 521
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578319974655721493"
+      "1551580466266644552": "1578327523526189109"
     },
     "last_run": {
-      "checked_at": "2026-12-04T08:00:55.757544+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-04T08:30:56.747942+00:00",
+      "new_urls": 1,
       "original_urls": 928,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -29661,7 +29696,8 @@
         "1578221829657591999": "2026-12-04T01:36:06.216658+00:00",
         "1578236932478083174": "2026-12-04T02:30:58.598341+00:00",
         "1578267129809997864": "2026-12-04T04:30:57.633117+00:00",
-        "1578282225097506936": "2026-12-04T05:30:58.235700+00:00"
+        "1578282225097506936": "2026-12-04T05:30:58.235700+00:00",
+        "1578327523526189109": "2026-12-04T08:31:00.061280+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33846,6 +33882,11 @@
           "checked_at": "2026-12-04T05:31:28.650886+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/o4ina": {
+          "checked_at": "2026-12-04T08:31:26.687770+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -37288,6 +37329,12 @@
           "detected_at": "2026-12-04T05:30:59.658452+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-04T05:31:28.650886+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/o4ina": {
+          "detected_at": "2026-12-04T08:31:01.357390+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-04T08:31:26.687770+00:00",
           "http_status": null
         }
       },
@@ -48361,6 +48408,17 @@
           "product_origin": "v21_9_official_title_quoted_tcg_product",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/o4ina": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-04T08:31:26.687770+00:00",
+          "title_observed": "蔦屋書店茂原店ワンピースカードゲーム 「スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス」抽選販売",
+          "genre": "onepiece",
+          "product_origin": "v21_9_official_title_quoted_tcg_product",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -56645,6 +56703,19 @@
         },
         "https://livepocket.jp/e/81q_0": {
           "checked_at": "2026-12-04T05:31:28.650886+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/o4ina": {
+          "checked_at": "2026-12-04T08:31:26.687770+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
