@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-04T10:35:56.145752+00:00",
-  "unique_livepocket_urls": 929,
+  "collected_at": "2026-12-04T11:35:57.874807+00:00",
+  "unique_livepocket_urls": 931,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -17554,7 +17554,57 @@
       "result_announcement_date": "2026-12-09",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-04T08:31:01.357390+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/a7e7a",
+      "discord_posted_at": "2026-12-04T11:30:03.471000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/a7e7a",
+      "event_title": "（再入荷分）遊戯王ＯＣＧ 抽選販売",
+      "application_end_at": "2026-12-06T22:00:00+09:00",
+      "application_start_at": "2026-12-04T20:00:00+09:00",
+      "review_category": "yugioh",
+      "stores": [
+        {
+          "name": "TSUTAYA辰巳台店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "TSUTAYA辰巳台店",
+      "prefecture": "千葉県",
+      "official_genre": "yugioh",
+      "official_event_title": "（再入荷分）遊戯王ＯＣＧ 抽選販売",
+      "result_announcement_date": "2026-12-08",
+      "purchase_start_date": "2026-12-11",
+      "first_detected_at": "2026-12-04T11:36:03.259674+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/8a2-w",
+      "discord_posted_at": "2026-12-04T11:30:03.471000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/8a2-w",
+      "event_title": "【トレカパーク朝霞店】ポケカ抽選販売（30th CELEBRATIONカードセット \"9種セット\"）",
+      "application_end_at": "2026-12-05T22:05:00+09:00",
+      "application_start_at": "2026-12-04T19:16:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "トレカパーク朝霞店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "トレカパーク朝霞店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【トレカパーク朝霞店】ポケカ抽選販売（30th CELEBRATIONカードセット \"9種セット\"）",
+      "result_announcement_date": "2026-12-08",
+      "purchase_start_date": "2026-12-11",
+      "purchase_end_date": "2026-12-13",
+      "first_detected_at": "2026-12-04T11:36:03.259674+00:00"
     }
   ],
-  "updated_at": "2026-12-04T11:26:04.094388+00:00"
+  "updated_at": "2026-12-04T11:36:29.629402+00:00"
 }
