@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-04T02:05:56.018043+00:00",
+  "collected_at": "2026-12-04T02:30:54.852175+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 924,
+  "unique_livepocket_urls": 926,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -29038,33 +29038,149 @@
       "result_announcement_date": "2026-12-08",
       "purchase_start_date": "2026-12-11",
       "purchase_end_date": "2026-12-13"
+    },
+    {
+      "url": "https://livepocket.jp/e/ygk82",
+      "discord_message_id": "1578236932478083174",
+      "discord_posted_at": "2026-12-04T02:30:06.927000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍全国チェーン\nイトーヨーカドー\nhttps://livepocket.jp/e/ygk82\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/06 23:59（残り2日12時間）\nhttps://livepocket.jp/e/onf-6_qafi",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_page_required",
+      "store_location_url": "https://livepocket.jp/e/ygk82",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title"
+      },
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / 30th CELEBRATION 抽選販売"
+    },
+    {
+      "url": "https://livepocket.jp/e/onf-6_qafi",
+      "discord_message_id": "1578236932478083174",
+      "discord_posted_at": "2026-12-04T02:30:06.927000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍全国チェーン\nイトーヨーカドー\nhttps://livepocket.jp/e/ygk82\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/06 23:59（残り2日12時間）\nhttps://livepocket.jp/e/onf-6_qafi",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー/ 30th CELEBRATION",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/onf-6_qafi",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "product_name": "v20_uniform_multi_shop_tickets",
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      },
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / 30th CELEBRATION 抽選販売",
+      "application_end_at": "2026-12-06T23:59:00+09:00",
+      "application_start_at": "2026-11-23T17:16:00+09:00",
+      "stores": [
+        {
+          "name": "イトーヨーカドー浦和店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドー昭島店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ加古川店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イトーヨーカドー古淵店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー東久留米店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー南大沢店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー能見台店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー八王子店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー横浜別所店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー四街道店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドー三郷店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドー曳舟店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ鷲宮店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ上尾店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドープライムツリー赤池店",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "イトーヨーカドー トイロスクール天美店",
+          "prefecture": "大阪府"
+        }
+      ],
+      "store_name": "イトーヨーカドー浦和店",
+      "prefecture": ""
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 732,
-    "no_structured_details": 192
+    "no_structured_details": 194
   },
   "field_counts": {
-    "store_name": 517,
+    "store_name": 518,
     "prefecture": 455,
-    "event_title": 621,
+    "event_title": 623,
     "event_date": 1,
-    "product_name": 147,
+    "product_name": 148,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 886,
-    "application_start_at": 882,
-    "stores_events": 517
+    "application_end_at": 887,
+    "application_start_at": 883,
+    "stores_events": 518
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578229381736702022"
+      "1551580466266644552": "1578236936122802347"
     },
     "last_run": {
-      "checked_at": "2026-12-04T02:05:56.018043+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-04T02:30:54.852175+00:00",
+      "new_urls": 2,
       "original_urls": 924,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -29470,7 +29586,8 @@
         "1577859439204110346": "2026-12-03T01:36:03.523140+00:00",
         "1577866995456811092": "2026-12-03T02:06:06.069910+00:00",
         "1578206720159654020": "2026-12-04T00:32:14.834588+00:00",
-        "1578221829657591999": "2026-12-04T01:36:06.216658+00:00"
+        "1578221829657591999": "2026-12-04T01:36:06.216658+00:00",
+        "1578236932478083174": "2026-12-04T02:30:58.598341+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33635,6 +33752,16 @@
           "checked_at": "2026-12-04T01:37:10.895160+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/ygk82": {
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "status": "checked_title",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/onf-6_qafi": {
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -37053,6 +37180,18 @@
           "detected_at": "2026-12-04T01:36:07.600355+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-04T01:37:10.895160+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/onf-6_qafi": {
+          "detected_at": "2026-12-04T02:30:59.855638+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ygk82": {
+          "detected_at": "2026-12-04T02:30:59.855638+00:00",
+          "status": "checked_title",
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
           "http_status": null
         }
       },
@@ -48077,6 +48216,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/ygk82": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "title_observed": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / 30th CELEBRATION 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/onf-6_qafi": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "title_observed": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / 30th CELEBRATION 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "v20_uniform_multi_shop_tickets",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -56309,6 +56470,32 @@
         },
         "https://livepocket.jp/e/hnn8n": {
           "checked_at": "2026-12-04T01:37:10.895160+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/ygk82": {
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/onf-6_qafi": {
+          "checked_at": "2026-12-04T02:31:32.652614+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
