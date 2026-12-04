@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-04T03:01:06.303272+00:00",
+  "collected_at": "2026-12-04T04:30:54.864082+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 926,
+  "unique_livepocket_urls": 927,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -29154,33 +29154,70 @@
       ],
       "store_name": "イトーヨーカドー浦和店",
       "prefecture": ""
+    },
+    {
+      "url": "https://livepocket.jp/e/arln9",
+      "discord_message_id": "1578267129809997864",
+      "discord_posted_at": "2026-12-04T04:30:06.532000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\nカードショップ オリオンベース\n受付終了: 12/06 20:30（残り2日6時間）\nhttps://livepocket.jp/e/arln9",
+      "details_source": null,
+      "product_name": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/arln9",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "product_name": "v21_9_official_title_quoted_tcg_product",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "12/19(土)発売 遊戯王OCG『Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX』抽選販売受付",
+      "application_end_at": "2026-12-06T21:00:00+09:00",
+      "application_start_at": "2026-12-04T12:43:00+09:00",
+      "stores": [
+        {
+          "name": "カードショップ オリオンベース",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "カードショップ オリオンベース",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-21"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 736,
-    "no_structured_details": 190
+    "no_structured_details": 191
   },
   "field_counts": {
-    "store_name": 518,
-    "prefecture": 455,
-    "event_title": 623,
+    "store_name": 519,
+    "prefecture": 456,
+    "event_title": 624,
     "event_date": 1,
     "product_name": 148,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 887,
-    "application_start_at": 883,
-    "stores_events": 518
+    "application_end_at": 888,
+    "application_start_at": 884,
+    "stores_events": 519
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578244495529615415"
+      "1551580466266644552": "1578267133349986417"
     },
     "last_run": {
-      "checked_at": "2026-12-04T03:01:06.303272+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-04T04:30:54.864082+00:00",
+      "new_urls": 1,
       "original_urls": 926,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -29587,7 +29624,8 @@
         "1577866995456811092": "2026-12-03T02:06:06.069910+00:00",
         "1578206720159654020": "2026-12-04T00:32:14.834588+00:00",
         "1578221829657591999": "2026-12-04T01:36:06.216658+00:00",
-        "1578236932478083174": "2026-12-04T02:30:58.598341+00:00"
+        "1578236932478083174": "2026-12-04T02:30:58.598341+00:00",
+        "1578267129809997864": "2026-12-04T04:30:57.633117+00:00"
       },
       "checked_search_urls": {}
     },
@@ -33762,6 +33800,11 @@
           "checked_at": "2026-12-04T02:31:32.652614+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/arln9": {
+          "checked_at": "2026-12-04T04:31:25.492897+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -37192,6 +37235,12 @@
           "detected_at": "2026-12-04T02:30:59.855638+00:00",
           "status": "checked_title",
           "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/arln9": {
+          "detected_at": "2026-12-04T04:30:59.078091+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-04T04:31:25.492897+00:00",
           "http_status": null
         }
       },
@@ -48238,6 +48287,17 @@
           "product_origin": "v20_uniform_multi_shop_tickets",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/arln9": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-04T04:31:25.492897+00:00",
+          "title_observed": "12/19(土)発売 遊戯王OCG『Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX』抽選販売受付",
+          "genre": "yugioh",
+          "product_origin": "v21_9_official_title_quoted_tcg_product",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -56496,6 +56556,19 @@
         },
         "https://livepocket.jp/e/onf-6_qafi": {
           "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/arln9": {
+          "checked_at": "2026-12-04T04:31:25.492897+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

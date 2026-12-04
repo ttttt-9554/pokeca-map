@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-04T03:01:06.303272+00:00",
-  "unique_livepocket_urls": 926,
+  "collected_at": "2026-12-04T04:30:54.864082+00:00",
+  "unique_livepocket_urls": 927,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -17486,7 +17486,32 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-04T02:30:59.855638+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/arln9",
+      "discord_posted_at": "2026-12-04T04:30:06.532000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/arln9",
+      "event_title": "12/19(土)発売 遊戯王OCG『Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX』抽選販売受付",
+      "application_end_at": "2026-12-06T21:00:00+09:00",
+      "application_start_at": "2026-12-04T12:43:00+09:00",
+      "review_category": "yugioh",
+      "stores": [
+        {
+          "name": "カードショップ オリオンベース",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "カードショップ オリオンベース",
+      "prefecture": "東京都",
+      "product_name": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+      "official_genre": "yugioh",
+      "official_event_title": "12/19(土)発売 遊戯王OCG『Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX』抽選販売受付",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-21",
+      "first_detected_at": "2026-12-04T04:30:59.078091+00:00"
     }
   ],
-  "updated_at": "2026-12-04T04:21:14.855842+00:00"
+  "updated_at": "2026-12-04T04:31:25.492897+00:00"
 }
