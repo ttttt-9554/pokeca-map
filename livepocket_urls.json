@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-04T04:30:54.864082+00:00",
+  "collected_at": "2026-12-04T04:40:56.063586+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -29203,7 +29203,7 @@
     "prefecture": 456,
     "event_title": 624,
     "event_date": 1,
-    "product_name": 148,
+    "product_name": 149,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
@@ -29213,12 +29213,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578267133349986417"
+      "1551580466266644552": "1578269202903466065"
     },
     "last_run": {
-      "checked_at": "2026-12-04T04:30:54.864082+00:00",
-      "new_urls": 1,
-      "original_urls": 926,
+      "checked_at": "2026-12-04T04:40:56.063586+00:00",
+      "new_urls": 0,
+      "original_urls": 927,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
