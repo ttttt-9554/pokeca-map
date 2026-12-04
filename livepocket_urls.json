@@ -33960,12 +33960,12 @@
           "http_status": null
         },
         "https://livepocket.jp/e/a7e7a": {
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/8a2-w": {
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         }
@@ -37421,13 +37421,13 @@
         "https://livepocket.jp/e/8a2-w": {
           "detected_at": "2026-12-04T11:36:03.259674+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/a7e7a": {
           "detected_at": "2026-12-04T11:36:03.259674+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "http_status": null
         }
       },
@@ -39967,13 +39967,13 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/a7e7a": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-04T17:46:27.911701+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-04T23:52:04.764721+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/8a2-w": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-04T17:46:27.911701+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-04T23:52:04.764721+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -48532,7 +48532,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "title_observed": "（再入荷分）遊戯王ＯＣＧ 抽選販売",
           "genre": "yugioh",
           "product_origin": "",
@@ -48543,7 +48543,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "title_observed": "【トレカパーク朝霞店】ポケカ抽選販売（30th CELEBRATIONカードセット \"9種セット\"）",
           "genre": "pokemon",
           "product_origin": "",
@@ -56858,7 +56858,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/a7e7a": {
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -56871,7 +56871,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/8a2-w": {
-          "checked_at": "2026-12-04T17:46:27.911701+00:00",
+          "checked_at": "2026-12-04T23:52:04.764721+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
