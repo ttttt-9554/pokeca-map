@@ -17398,6 +17398,8 @@
       "pokemon_map_match": "30th CELEBRATION",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / 30th CELEBRATION 抽選販売",
       "first_detected_at": "2026-12-04T02:30:59.855638+00:00"
     },
     {
@@ -17536,27 +17538,25 @@
     },
     {
       "url": "https://livepocket.jp/e/o4ina",
-      "discord_posted_at": "2026-12-04T08:30:05.516000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/o4ina",
+      "store_name": "蔦屋書店茂原店 トレカコーナー",
+      "prefecture": "千葉県",
+      "product_name": "スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス",
       "event_title": "蔦屋書店茂原店ワンピースカードゲーム 「スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス」抽選販売",
-      "application_end_at": "2026-12-06T22:00:00+09:00",
       "application_start_at": "2026-12-04T16:16:00+09:00",
-      "review_category": "onepiece",
+      "application_end_at": "2026-12-06T22:00:00+09:00",
+      "discord_posted_at": "2026-12-04T08:30:05.516000+00:00",
       "stores": [
         {
           "name": "蔦屋書店茂原店 トレカコーナー",
           "prefecture": "千葉県"
         }
       ],
-      "store_name": "蔦屋書店茂原店 トレカコーナー",
-      "prefecture": "千葉県",
-      "product_name": "スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス",
-      "official_genre": "onepiece",
-      "official_event_title": "蔦屋書店茂原店ワンピースカードゲーム 「スタートデッキ砂漠の王女と海賊たち/スタートデッキバロックワークス」抽選販売",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/o4ina",
       "result_announcement_date": "2026-12-09",
+      "review_category": "onepiece",
       "first_detected_at": "2026-12-04T08:31:01.357390+00:00"
     }
   ],
-  "updated_at": "2026-12-04T08:31:26.687770+00:00"
+  "updated_at": "2026-12-04T08:41:20.810865+00:00"
 }

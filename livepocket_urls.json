@@ -29273,7 +29273,7 @@
     "prefecture": 458,
     "event_title": 626,
     "event_date": 1,
-    "product_name": 150,
+    "product_name": 151,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
@@ -33864,8 +33864,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ygk82": {
-          "checked_at": "2026-12-04T02:31:32.652614+00:00",
-          "status": "checked_title",
+          "checked_at": "2026-12-04T08:41:20.810865+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/onf-6_qafi": {
@@ -37315,8 +37315,8 @@
         },
         "https://livepocket.jp/e/ygk82": {
           "detected_at": "2026-12-04T02:30:59.855638+00:00",
-          "status": "checked_title",
-          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-04T08:41:20.810865+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/arln9": {
@@ -39866,6 +39866,11 @@
         "https://livepocket.jp/e/hnn8n": {
           "attempts": 1,
           "last_attempt_at": "2026-12-04T07:41:52.511852+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ygk82": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-04T08:41:20.810865+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -48369,7 +48374,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "checked_at": "2026-12-04T08:41:20.810865+00:00",
           "title_observed": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / 30th CELEBRATION 抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -56663,7 +56668,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ygk82": {
-          "checked_at": "2026-12-04T02:31:32.652614+00:00",
+          "checked_at": "2026-12-04T08:41:20.810865+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
