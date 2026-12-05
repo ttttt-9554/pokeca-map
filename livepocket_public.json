@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-05T07:31:00.758835+00:00",
-  "unique_livepocket_urls": 950,
+  "collected_at": "2026-12-05T08:30:56.699156+00:00",
+  "unique_livepocket_urls": 951,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18056,7 +18056,35 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-05T07:31:07.194551+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/2f_b9",
+      "discord_posted_at": "2026-12-05T08:30:03.962000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/2f_b9",
+      "event_title": "【ふるいち仙台泉大沢店】ポケカ抽選販売「拡張パックストームエメラルダ」",
+      "application_end_at": "2026-12-06T21:59:00+09:00",
+      "application_start_at": "2026-12-05T08:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいち仙台泉大沢店",
+          "prefecture": "宮城県"
+        }
+      ],
+      "store_name": "ふるいち仙台泉大沢店",
+      "prefecture": "宮城県",
+      "pokemon_map_match": "ストームエメラルダ",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "product_name": "拡張パックストームエメラルダ",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいち仙台泉大沢店】ポケカ抽選販売「拡張パックストームエメラルダ」",
+      "result_announcement_date": "2026-12-10",
+      "purchase_start_date": "2026-12-12",
+      "purchase_end_date": "2026-12-13",
+      "first_detected_at": "2026-12-05T08:31:03.582182+00:00"
     }
   ],
-  "updated_at": "2026-12-05T08:21:04.928748+00:00"
+  "updated_at": "2026-12-05T08:31:32.944453+00:00"
 }
