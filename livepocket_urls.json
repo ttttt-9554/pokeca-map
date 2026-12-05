@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T09:00:54.299107+00:00",
+  "collected_at": "2026-12-05T09:35:55.507763+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -30181,12 +30181,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578697517254582332"
+      "1551580466266644552": "1578705004712165477"
     },
     "last_run": {
-      "checked_at": "2026-12-05T09:00:54.299107+00:00",
-      "new_urls": 3,
-      "original_urls": 951,
+      "checked_at": "2026-12-05T09:35:55.507763+00:00",
+      "new_urls": 0,
+      "original_urls": 954,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -34858,8 +34858,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/btqiy": {
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/5noo4": {
@@ -34873,8 +34873,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/3snwc": {
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/jvt8_": {
@@ -38433,8 +38433,8 @@
         },
         "https://livepocket.jp/e/3snwc": {
           "detected_at": "2026-12-05T03:31:03.063876+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/4z5zc": {
@@ -38451,8 +38451,8 @@
         },
         "https://livepocket.jp/e/btqiy": {
           "detected_at": "2026-12-05T03:31:03.063876+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/hs_53": {
@@ -41095,6 +41095,16 @@
         "https://livepocket.jp/e/59-na": {
           "attempts": 1,
           "last_attempt_at": "2026-12-05T09:09:22.240428+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/btqiy": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-05T09:36:28.782668+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/3snwc": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-05T09:36:28.782668+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -49785,7 +49795,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
           "title_observed": "ポケモンカード『ハドウシーカー』抽選販売について",
           "genre": "pokemon",
           "product_origin": "",
@@ -49818,7 +49828,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
           "title_observed": "ポケモンカード『ストームエメラルダ』抽選販売について",
           "genre": "pokemon",
           "product_origin": "",
@@ -58388,7 +58398,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/btqiy": {
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -58427,7 +58437,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/3snwc": {
-          "checked_at": "2026-12-05T03:31:29.607500+00:00",
+          "checked_at": "2026-12-05T09:36:28.782668+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
