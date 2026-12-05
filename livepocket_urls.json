@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T12:05:55.784306+00:00",
+  "collected_at": "2026-12-05T13:05:54.503594+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -30252,12 +30252,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578742821668655245"
+      "1551580466266644552": "1578757866817331284"
     },
     "last_run": {
-      "checked_at": "2026-12-05T12:05:55.784306+00:00",
-      "new_urls": 2,
-      "original_urls": 954,
+      "checked_at": "2026-12-05T13:05:54.503594+00:00",
+      "new_urls": 0,
+      "original_urls": 956,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
