@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "v21_97_manual_review_queue",
-  "as_of": "2026-12-05T14:46:09Z",
+  "as_of": "2026-12-05T14:56:17Z",
   "total": 4,
   "items": [
     {
@@ -66,7 +66,7 @@
       "last_http_status": null,
       "last_checked_at": "2026-12-04T14:46:33.383310+00:00",
       "next_retry_at": "2026-12-05T14:46:33.383310+00:00",
-      "queue": "retry_wait"
+      "queue": "ready"
     }
   ]
 }
