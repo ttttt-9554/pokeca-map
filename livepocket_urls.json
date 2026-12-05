@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-05T08:30:56.699156+00:00",
+  "collected_at": "2026-12-05T09:00:54.299107+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 951,
+  "unique_livepocket_urls": 954,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -29813,7 +29813,7 @@
       "product_name": "ポケモンカードゲーム MEGA",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/tbkuf",
       "field_sources": {
@@ -29954,7 +29954,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/gwjd4",
       "field_sources": {
@@ -29990,7 +29990,7 @@
       "product_name": "拡張パック ハドウシーカー",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/ckklw",
       "field_sources": {
@@ -30027,7 +30027,7 @@
       "product_name": "拡張パックストームエメラルダ",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/2f_b9",
       "field_sources": {
@@ -30053,34 +30053,140 @@
       "result_announcement_date": "2026-12-10",
       "purchase_start_date": "2026-12-12",
       "purchase_end_date": "2026-12-13"
+    },
+    {
+      "url": "https://livepocket.jp/e/km-yx",
+      "discord_message_id": "1578697511135092787",
+      "discord_posted_at": "2026-12-05T09:00:17.436000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 18時まとめ】\n\n🔁 再通知\n📍東京都\n新宿マルイアネックス3階 FEWMANY\n受付終了: 12/06 11:00（残り16時間59分）\nhttps://livepocket.jp/e/btqiy\n\n🔁 再通知\n📍東京都\n新宿マルイアネックス3階 FEWMANY\n受付終了: 12/06 11:00（残り16時間59分）\nhttps://livepocket.jp/e/3snwc\n\n🔁 再通知\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日2時間）\nhttps://livepocket.jp/e/a9wn4\n\n🔁 再通知\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日2時間）\nhttps://livepocket.jp/e/7x_f_\n\n🔁 再通知\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/07 22:00（残り2日3時間）\nhttps://livepocket.jp/e/7kuxt\n\n🔁 再通知\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/59-na\n\n🔁 再通知\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/j007w\n\n🔁 再通知\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/7tg7_\n\n🔁 再通知\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/jvt8_\n\n🔁 再通知\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日1時間）\nhttps://livepocket.jp/e/hagij\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/km-yx\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/tbkuf\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/q0enl\n\n🔁 再通知\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/pxxw7\n\n🔁 再通知\n📍埼玉県\n古本市場三芳店\n受付終了: 12/05 21:00（残り2時間59分）\nhttps://livepocket.jp/e/fc3--\n\n📍埼玉県\nトレカパーク朝霞店\n受付終了: 12/05 22:05（残り4時間4分）\nhttps://livepocket.jp/e/gwjd4\n\n🔁 再通知\n📍栃木県\nＴＳＵＴＡＹＡ真岡店\n受付終了: 12/13 22:00（残り8日3時間）\nhttps://livepocket.jp/e/7ei0d\n\n📍宮城県\nふるいち仙台泉大沢店\n受付終了: 12/06 21:59（残り1日3時間）\nhttps://livepocket.jp/e/ckklw\n\n📍宮城県\nふるいち仙台泉大沢店\n受付終了: 12/06 21:59（残り1日3時間）\nhttps://livepocket.jp/e/2f_b9",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/km-yx",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランド ららぽーと富士見店 ポケモンカードゲームMEGA スターターセット「ゾロア＆ゾロアーク」購入券 抽選",
+      "application_end_at": "2026-12-07T23:59:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/q0enl",
+      "discord_message_id": "1578697511135092787",
+      "discord_posted_at": "2026-12-05T09:00:17.436000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 18時まとめ】\n\n🔁 再通知\n📍東京都\n新宿マルイアネックス3階 FEWMANY\n受付終了: 12/06 11:00（残り16時間59分）\nhttps://livepocket.jp/e/btqiy\n\n🔁 再通知\n📍東京都\n新宿マルイアネックス3階 FEWMANY\n受付終了: 12/06 11:00（残り16時間59分）\nhttps://livepocket.jp/e/3snwc\n\n🔁 再通知\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日2時間）\nhttps://livepocket.jp/e/a9wn4\n\n🔁 再通知\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日2時間）\nhttps://livepocket.jp/e/7x_f_\n\n🔁 再通知\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/07 22:00（残り2日3時間）\nhttps://livepocket.jp/e/7kuxt\n\n🔁 再通知\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/59-na\n\n🔁 再通知\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/j007w\n\n🔁 再通知\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/7tg7_\n\n🔁 再通知\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/jvt8_\n\n🔁 再通知\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日1時間）\nhttps://livepocket.jp/e/hagij\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/km-yx\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/tbkuf\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/q0enl\n\n🔁 再通知\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/pxxw7\n\n🔁 再通知\n📍埼玉県\n古本市場三芳店\n受付終了: 12/05 21:00（残り2時間59分）\nhttps://livepocket.jp/e/fc3--\n\n📍埼玉県\nトレカパーク朝霞店\n受付終了: 12/05 22:05（残り4時間4分）\nhttps://livepocket.jp/e/gwjd4\n\n🔁 再通知\n📍栃木県\nＴＳＵＴＡＹＡ真岡店\n受付終了: 12/13 22:00（残り8日3時間）\nhttps://livepocket.jp/e/7ei0d\n\n📍宮城県\nふるいち仙台泉大沢店\n受付終了: 12/06 21:59（残り1日3時間）\nhttps://livepocket.jp/e/ckklw\n\n📍宮城県\nふるいち仙台泉大沢店\n受付終了: 12/06 21:59（残り1日3時間）\nhttps://livepocket.jp/e/2f_b9",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/q0enl",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランドららぽーと富士見店 ポケモンカードゲーム 拡張パック「ストームエメラルダ」購入券 抽選",
+      "application_end_at": "2026-12-07T23:59:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/pxxw7",
+      "discord_message_id": "1578697511135092787",
+      "discord_posted_at": "2026-12-05T09:00:17.436000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 18時まとめ】\n\n🔁 再通知\n📍東京都\n新宿マルイアネックス3階 FEWMANY\n受付終了: 12/06 11:00（残り16時間59分）\nhttps://livepocket.jp/e/btqiy\n\n🔁 再通知\n📍東京都\n新宿マルイアネックス3階 FEWMANY\n受付終了: 12/06 11:00（残り16時間59分）\nhttps://livepocket.jp/e/3snwc\n\n🔁 再通知\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日2時間）\nhttps://livepocket.jp/e/a9wn4\n\n🔁 再通知\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日2時間）\nhttps://livepocket.jp/e/7x_f_\n\n🔁 再通知\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/07 22:00（残り2日3時間）\nhttps://livepocket.jp/e/7kuxt\n\n🔁 再通知\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/59-na\n\n🔁 再通知\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/j007w\n\n🔁 再通知\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/7tg7_\n\n🔁 再通知\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/06 22:00（残り1日3時間）\nhttps://livepocket.jp/e/jvt8_\n\n🔁 再通知\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日1時間）\nhttps://livepocket.jp/e/hagij\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/km-yx\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/tbkuf\n\n🔁 再通知\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/q0enl\n\n🔁 再通知\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/07 23:59（残り2日5時間）\nhttps://livepocket.jp/e/pxxw7\n\n🔁 再通知\n📍埼玉県\n古本市場三芳店\n受付終了: 12/05 21:00（残り2時間59分）\nhttps://livepocket.jp/e/fc3--\n\n📍埼玉県\nトレカパーク朝霞店\n受付終了: 12/05 22:05（残り4時間4分）\nhttps://livepocket.jp/e/gwjd4\n\n🔁 再通知\n📍栃木県\nＴＳＵＴＡＹＡ真岡店\n受付終了: 12/13 22:00（残り8日3時間）\nhttps://livepocket.jp/e/7ei0d\n\n📍宮城県\nふるいち仙台泉大沢店\n受付終了: 12/06 21:59（残り1日3時間）\nhttps://livepocket.jp/e/ckklw\n\n📍宮城県\nふるいち仙台泉大沢店\n受付終了: 12/06 21:59（残り1日3時間）\nhttps://livepocket.jp/e/2f_b9",
+      "details_source": null,
+      "product_name": "ドラゴンボールカードゲームFusionWorld",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/pxxw7",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World「REACH THE GOD」購入券 抽選",
+      "application_end_at": "2026-12-07T23:59:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "store_name": "キデイランドららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランドららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-11",
+      "result_announcement_time": "18:00"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 754,
-    "no_structured_details": 197
+    "parsed": 758,
+    "no_structured_details": 196
   },
   "field_counts": {
-    "store_name": 543,
-    "prefecture": 480,
-    "event_title": 648,
+    "store_name": 546,
+    "prefecture": 483,
+    "event_title": 651,
     "event_date": 1,
-    "product_name": 159,
+    "product_name": 162,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 912,
-    "application_start_at": 908,
-    "stores_events": 543
+    "application_end_at": 915,
+    "application_start_at": 911,
+    "stores_events": 546
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578689908455907398"
+      "1551580466266644552": "1578697517254582332"
     },
     "last_run": {
-      "checked_at": "2026-12-05T08:30:56.699156+00:00",
-      "new_urls": 1,
-      "original_urls": 950,
+      "checked_at": "2026-12-05T09:00:54.299107+00:00",
+      "new_urls": 3,
+      "original_urls": 951,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -30499,7 +30605,8 @@
         "1578614432815259728": "2026-12-05T03:31:01.625733+00:00",
         "1578629516333420545": "2026-12-05T04:31:00.482383+00:00",
         "1578674809720545301": "2026-12-05T07:31:06.163743+00:00",
-        "1578689904874102874": "2026-12-05T08:31:02.023773+00:00"
+        "1578689904874102874": "2026-12-05T08:31:02.023773+00:00",
+        "1578697511135092787": "2026-12-05T09:00:55.755399+00:00"
       },
       "checked_search_urls": {}
     },
@@ -34799,6 +34906,21 @@
           "checked_at": "2026-12-05T08:31:32.944453+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/q0enl": {
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/pxxw7": {
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/km-yx": {
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
         }
       }
     },
@@ -38379,6 +38501,24 @@
           "detected_at": "2026-12-05T08:31:03.582182+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-05T08:31:32.944453+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/km-yx": {
+          "detected_at": "2026-12-05T09:00:57.012318+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/pxxw7": {
+          "detected_at": "2026-12-05T09:00:57.012318+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/q0enl": {
+          "detected_at": "2026-12-05T09:00:57.012318+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
           "http_status": null
         }
       },
@@ -49740,6 +49880,39 @@
           "product_origin": "v21_9_official_title_quoted_tcg_product",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/q0enl": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "title_observed": "キデイランドららぽーと富士見店 ポケモンカードゲーム 拡張パック「ストームエメラルダ」購入券 抽選",
+          "genre": "pokemon",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/pxxw7": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "title_observed": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World「REACH THE GOD」購入券 抽選",
+          "genre": "",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/km-yx": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "title_observed": "キデイランド ららぽーと富士見店 ポケモンカードゲームMEGA スターターセット「ゾロア＆ゾロアーク」購入券 抽選",
+          "genre": "pokemon",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -58323,6 +58496,45 @@
         },
         "https://livepocket.jp/e/2f_b9": {
           "checked_at": "2026-12-05T08:31:32.944453+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/q0enl": {
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/pxxw7": {
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/km-yx": {
+          "checked_at": "2026-12-05T09:01:22.028848+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
