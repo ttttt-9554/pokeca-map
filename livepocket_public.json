@@ -1,6 +1,6 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-05T09:35:55.507763+00:00",
+  "collected_at": "2026-12-05T10:35:54.909508+00:00",
   "unique_livepocket_urls": 954,
   "items": [
     {
@@ -17959,6 +17959,8 @@
       "purchase_start_date": "2026-12-12",
       "purchase_end_date": "2026-12-13",
       "review_category": "pokemon",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカード 抽選①各１種ずつ応募可",
       "first_detected_at": "2026-12-05T04:31:01.928025+00:00"
     },
     {
@@ -17981,6 +17983,8 @@
       "purchase_start_date": "2026-12-12",
       "purchase_end_date": "2026-12-13",
       "review_category": "pokemon",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカード 抽選②どちらか１種のみ応募可",
       "first_detected_at": "2026-12-05T04:31:01.928025+00:00"
     },
     {
@@ -18004,6 +18008,8 @@
       "pokemon_map_match": "30th CELEBRATION",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【古本市場三芳店】抽選販売ポケモンカードゲーム 「30th CELEBRATION」",
       "first_detected_at": "2026-12-05T04:31:01.928025+00:00"
     },
     {
@@ -18153,5 +18159,5 @@
       "first_detected_at": "2026-12-05T09:00:57.012318+00:00"
     }
   ],
-  "updated_at": "2026-12-05T10:26:05.224421+00:00"
+  "updated_at": "2026-12-05T10:36:22.219101+00:00"
 }
