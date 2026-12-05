@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-05T01:30:54.217446+00:00",
+  "collected_at": "2026-12-05T02:00:56.034097+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 934,
+  "unique_livepocket_urls": 936,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -29440,34 +29440,107 @@
       "result_announcement_date": "2026-12-11",
       "purchase_start_date": "2026-12-14",
       "purchase_end_date": "2026-12-16"
+    },
+    {
+      "url": "https://livepocket.jp/e/7x_f_",
+      "discord_message_id": "1578591755568160908",
+      "discord_posted_at": "2026-12-05T02:00:03.344000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日9時間）\nhttps://livepocket.jp/e/7x_f_\n\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日8時間）\nhttps://livepocket.jp/e/hagij",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/7x_f_",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【トレカパーク横浜西口店】ポケカ抽選販売（ストームエメラルダ）",
+      "application_end_at": "2026-12-06T21:00:00+09:00",
+      "application_start_at": "2026-12-05T09:35:00+09:00",
+      "stores": [
+        {
+          "name": "トレカパーク横浜西口店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "トレカパーク横浜西口店",
+      "prefecture": "神奈川県",
+      "result_announcement_date": "2026-12-08",
+      "purchase_start_date": "2026-12-11",
+      "purchase_end_date": "2026-12-13"
+    },
+    {
+      "url": "https://livepocket.jp/e/hagij",
+      "discord_message_id": "1578591755568160908",
+      "discord_posted_at": "2026-12-05T02:00:03.344000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日9時間）\nhttps://livepocket.jp/e/7x_f_\n\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日8時間）\nhttps://livepocket.jp/e/hagij",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/hagij",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいち ららぽーと富士見店】ポケカ抽選販売(ハドウシーカー)",
+      "application_end_at": "2026-12-08T20:00:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいち ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "ふるいち ららぽーと富士見店",
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-12",
+      "purchase_end_date": "2026-12-13",
+      "purchase_end_time": "21:00"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 741,
-    "no_structured_details": 193
+    "no_structured_details": 195
   },
   "field_counts": {
-    "store_name": 526,
-    "prefecture": 463,
-    "event_title": 631,
+    "store_name": 528,
+    "prefecture": 465,
+    "event_title": 633,
     "event_date": 1,
     "product_name": 152,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 895,
-    "application_start_at": 891,
-    "stores_events": 526
+    "application_end_at": 897,
+    "application_start_at": 893,
+    "stores_events": 528
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578584226880684093"
+      "1551580466266644552": "1578591755568160908"
     },
     "last_run": {
-      "checked_at": "2026-12-05T01:30:54.217446+00:00",
+      "checked_at": "2026-12-05T02:00:56.034097+00:00",
       "new_urls": 2,
-      "original_urls": 932,
+      "original_urls": 934,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -29879,7 +29952,8 @@
         "1578327523526189109": "2026-12-04T08:31:00.061280+00:00",
         "1578372813432029336": "2026-12-04T11:36:01.717821+00:00",
         "1578576670460223599": "2026-12-05T01:00:58.192891+00:00",
-        "1578584223592484934": "2026-12-05T01:30:56.018370+00:00"
+        "1578584223592484934": "2026-12-05T01:30:56.018370+00:00",
+        "1578591755568160908": "2026-12-05T02:00:59.212094+00:00"
       },
       "checked_search_urls": {}
     },
@@ -34094,6 +34168,16 @@
           "checked_at": "2026-12-05T01:31:29.999490+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/hagij": {
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/7x_f_": {
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -37572,6 +37656,18 @@
           "detected_at": "2026-12-05T01:30:57.176614+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-05T01:31:29.999490+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/7x_f_": {
+          "detected_at": "2026-12-05T02:01:00.665616+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/hagij": {
+          "detected_at": "2026-12-05T02:01:00.665616+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
           "http_status": null
         }
       },
@@ -48726,6 +48822,28 @@
           "product_origin": "v21_9_official_title_quoted_tcg_product",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/hagij": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
+          "title_observed": "【ふるいち ららぽーと富士見店】ポケカ抽選販売(ハドウシーカー)",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/7x_f_": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
+          "title_observed": "【トレカパーク横浜西口店】ポケカ抽選販売（ストームエメラルダ）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -57088,6 +57206,32 @@
         },
         "https://livepocket.jp/e/7kuxt": {
           "checked_at": "2026-12-05T01:31:29.999490+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/hagij": {
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/7x_f_": {
+          "checked_at": "2026-12-05T02:01:27.728858+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

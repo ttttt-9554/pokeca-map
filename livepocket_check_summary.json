@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "last_run": {
-    "run_id": "47461808762",
-    "run_number": "7131",
-    "completed_process_at": "2026-12-05T01:31:43Z",
+    "run_id": "47464913207",
+    "run_number": "7134",
+    "completed_process_at": "2026-12-05T02:01:43Z",
     "mode": "automatic",
     "stats": {
       "new_attempted": 2,
@@ -14,8 +14,8 @@
       "retry_new_fields": 0,
       "retry_blocked": 0,
       "historical_attempted": 0,
-      "registered_urls": 934,
-      "deadlines_known": 895,
+      "registered_urls": 936,
+      "deadlines_known": 897,
       "store_lists_added": 2,
       "multi_store_urls": 35,
       "stores_from_pages": 2,
@@ -24,7 +24,7 @@
       "verified_products_added": 0,
       "verified_prefectures_added": 0,
       "deadline_missing": 39,
-      "map_matches": 307,
+      "map_matches": 309,
       "map_conflicts_skipped": 232,
       "title_recheck_attempted": 0,
       "title_recheck_titles_added": 0,
@@ -34,7 +34,7 @@
       "official_title_planned": 0,
       "official_title_attempted": 0,
       "official_titles_upgraded": 0,
-      "official_products_added": 1,
+      "official_products_added": 0,
       "official_genres_confirmed": 2,
       "official_fetch_blocked": 0,
       "manual_verified_titles_applied": 1,
@@ -43,7 +43,7 @@
     },
     "updates": {
       "title_updated": 2,
-      "product_updated": 1,
+      "product_updated": 0,
       "deadline_updated": 2,
       "store_updated": 9,
       "genre_updated": 25,
@@ -142,23 +142,23 @@
   },
   "daily_additions": {
     "date_jst": "2026-12-05",
-    "today": 3,
+    "today": 5,
     "yesterday": 10,
-    "last_7_days": 30,
-    "registered_total": 934,
+    "last_7_days": 32,
+    "registered_total": 936,
     "tracked_since_jst": "2026-10-17",
-    "as_of": "2026-12-05T01:31:44Z",
+    "as_of": "2026-12-05T02:01:43Z",
     "source": "v14_first_detected_urls"
   },
   "review_progress": {
     "ready": 3,
     "retry_wait": 1,
-    "completed": 46,
+    "completed": 48,
     "expired": 878,
     "removed": 3,
     "new_pending": 0,
     "quarantined": 3,
-    "total": 934,
+    "total": 936,
     "unresolved": 4,
     "missing_title": 0,
     "missing_store": 4,
@@ -168,6 +168,6 @@
     "next_batch_size": 3,
     "status": "ok",
     "source": "v21_65_manual_selector",
-    "as_of": "2026-12-05T01:31:45Z"
+    "as_of": "2026-12-05T02:01:44Z"
   }
 }

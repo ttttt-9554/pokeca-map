@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-05T01:30:54.217446+00:00",
-  "unique_livepocket_urls": 934,
+  "collected_at": "2026-12-05T02:00:56.034097+00:00",
+  "unique_livepocket_urls": 936,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -17676,7 +17676,62 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-05T01:30:57.176614+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/7x_f_",
+      "discord_posted_at": "2026-12-05T02:00:03.344000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/7x_f_",
+      "event_title": "【トレカパーク横浜西口店】ポケカ抽選販売（ストームエメラルダ）",
+      "application_end_at": "2026-12-06T21:00:00+09:00",
+      "application_start_at": "2026-12-05T09:35:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "トレカパーク横浜西口店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "トレカパーク横浜西口店",
+      "prefecture": "神奈川県",
+      "pokemon_map_match": "ストームエメラルダ",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【トレカパーク横浜西口店】ポケカ抽選販売（ストームエメラルダ）",
+      "result_announcement_date": "2026-12-08",
+      "purchase_start_date": "2026-12-11",
+      "purchase_end_date": "2026-12-13",
+      "first_detected_at": "2026-12-05T02:01:00.665616+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/hagij",
+      "discord_posted_at": "2026-12-05T02:00:03.344000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/hagij",
+      "event_title": "【ふるいち ららぽーと富士見店】ポケカ抽選販売(ハドウシーカー)",
+      "application_end_at": "2026-12-08T20:00:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいち ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "ふるいち ららぽーと富士見店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "ハドウシーカー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいち ららぽーと富士見店】ポケカ抽選販売(ハドウシーカー)",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-12",
+      "purchase_end_date": "2026-12-13",
+      "purchase_end_time": "21:00",
+      "first_detected_at": "2026-12-05T02:01:00.665616+00:00"
     }
   ],
-  "updated_at": "2026-12-05T01:51:13.007893+00:00"
+  "updated_at": "2026-12-05T02:01:27.728858+00:00"
 }
