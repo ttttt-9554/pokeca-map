@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-05T02:30:55.818835+00:00",
+  "collected_at": "2026-12-05T03:00:54.317847+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 937,
+  "unique_livepocket_urls": 939,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -29342,7 +29342,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/7ei0d",
       "field_sources": {
@@ -29378,7 +29378,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/a9wn4",
       "field_sources": {
@@ -29414,7 +29414,7 @@
       "product_name": "拡張パック ハドウシーカー",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/7kuxt",
       "field_sources": {
@@ -29451,7 +29451,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/7x_f_",
       "field_sources": {
@@ -29487,7 +29487,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/hagij",
       "field_sources": {
@@ -29524,7 +29524,7 @@
       "product_name": "ポケモンカードゲーム",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/wygwu",
       "field_sources": {
@@ -29548,34 +29548,106 @@
       ],
       "prefecture": "埼玉県",
       "result_announcement_date": "2026-12-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/59-na",
+      "discord_message_id": "1578606885844688916",
+      "discord_posted_at": "2026-12-05T03:00:10.683000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 12時まとめ】\n\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日8時間）\nhttps://livepocket.jp/e/a9wn4\n\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日8時間）\nhttps://livepocket.jp/e/7x_f_\n\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/07 22:00（残り2日9時間）\nhttps://livepocket.jp/e/7kuxt\n\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日9時間）\nhttps://livepocket.jp/e/59-na\n\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日9時間）\nhttps://livepocket.jp/e/j007w\n\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日7時間）\nhttps://livepocket.jp/e/hagij\n\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日11時間）\nhttps://livepocket.jp/e/wygwu\n\n📍栃木県\nＴＳＵＴＡＹＡ真岡店\n受付終了: 12/13 22:00（残り8日9時間）\nhttps://livepocket.jp/e/7ei0d",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/59-na",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場柏豊四季店】ポケカ抽選販売（３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）1BOX（20パック）",
+      "application_end_at": "2026-12-06T22:00:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場柏豊四季店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "古本市場柏豊四季店",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-12",
+      "purchase_end_date": "2026-12-13"
+    },
+    {
+      "url": "https://livepocket.jp/e/j007w",
+      "discord_message_id": "1578606885844688916",
+      "discord_posted_at": "2026-12-05T03:00:10.683000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 12時まとめ】\n\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日8時間）\nhttps://livepocket.jp/e/a9wn4\n\n📍神奈川県\nトレカパーク横浜西口店\n受付終了: 12/06 21:00（残り1日8時間）\nhttps://livepocket.jp/e/7x_f_\n\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/07 22:00（残り2日9時間）\nhttps://livepocket.jp/e/7kuxt\n\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日9時間）\nhttps://livepocket.jp/e/59-na\n\n📍千葉県\n古本市場柏豊四季店\n受付終了: 12/06 22:00（残り1日9時間）\nhttps://livepocket.jp/e/j007w\n\n📍埼玉県\nふるいち ららぽーと富士見店\n受付終了: 12/08 20:00（残り3日7時間）\nhttps://livepocket.jp/e/hagij\n\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/07 23:59（残り2日11時間）\nhttps://livepocket.jp/e/wygwu\n\n📍栃木県\nＴＳＵＴＡＹＡ真岡店\n受付終了: 12/13 22:00（残り8日9時間）\nhttps://livepocket.jp/e/7ei0d",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/j007w",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場柏豊四季店】ワンピースカード抽選販売（神の支配)",
+      "application_end_at": "2026-12-06T22:00:00+09:00",
+      "application_start_at": "2026-12-05T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場柏豊四季店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "古本市場柏豊四季店",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-09",
+      "purchase_start_date": "2026-12-12",
+      "purchase_end_date": "2026-12-13"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 741,
-    "no_structured_details": 196
+    "parsed": 747,
+    "no_structured_details": 192
   },
   "field_counts": {
-    "store_name": 529,
-    "prefecture": 466,
-    "event_title": 634,
+    "store_name": 531,
+    "prefecture": 468,
+    "event_title": 636,
     "event_date": 1,
     "product_name": 153,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 898,
-    "application_start_at": 894,
-    "stores_events": 529
+    "application_end_at": 900,
+    "application_start_at": 896,
+    "stores_events": 531
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578599310365565070"
+      "1551580466266644552": "1578606885844688916"
     },
     "last_run": {
-      "checked_at": "2026-12-05T02:30:55.818835+00:00",
-      "new_urls": 1,
-      "original_urls": 936,
+      "checked_at": "2026-12-05T03:00:54.317847+00:00",
+      "new_urls": 2,
+      "original_urls": 937,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -29989,7 +30061,8 @@
         "1578576670460223599": "2026-12-05T01:00:58.192891+00:00",
         "1578584223592484934": "2026-12-05T01:30:56.018370+00:00",
         "1578591755568160908": "2026-12-05T02:00:59.212094+00:00",
-        "1578599310365565070": "2026-12-05T02:31:00.090001+00:00"
+        "1578599310365565070": "2026-12-05T02:31:00.090001+00:00",
+        "1578606885844688916": "2026-12-05T03:00:57.535856+00:00"
       },
       "checked_search_urls": {}
     },
@@ -34219,6 +34292,16 @@
           "checked_at": "2026-12-05T02:31:40.075569+00:00",
           "status": "checked_title_deadline_product_store",
           "http_status": null
+        },
+        "https://livepocket.jp/e/j007w": {
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/59-na": {
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -37715,6 +37798,18 @@
           "detected_at": "2026-12-05T02:31:01.520003+00:00",
           "status": "checked_title_deadline_product_store",
           "checked_at": "2026-12-05T02:31:40.075569+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/59-na": {
+          "detected_at": "2026-12-05T03:00:59.087545+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/j007w": {
+          "detected_at": "2026-12-05T03:00:59.087545+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
           "http_status": null
         }
       },
@@ -48902,6 +48997,28 @@
           "product_origin": "v15_page_product_label",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/j007w": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
+          "title_observed": "【古本市場柏豊四季店】ワンピースカード抽選販売（神の支配)",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/59-na": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
+          "title_observed": "【古本市場柏豊四季店】ポケカ抽選販売（３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）1BOX（20パック）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -57303,6 +57420,32 @@
         },
         "https://livepocket.jp/e/wygwu": {
           "checked_at": "2026-12-05T02:31:40.075569+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/j007w": {
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/59-na": {
+          "checked_at": "2026-12-05T03:01:26.570492+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
