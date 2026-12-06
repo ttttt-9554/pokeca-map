@@ -35441,13 +35441,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/wqe3d": {
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/2icj-": {
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/xcnv2": {
@@ -39091,14 +39091,14 @@
         },
         "https://livepocket.jp/e/2icj-": {
           "detected_at": "2026-12-06T05:06:07.898837+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/wqe3d": {
           "detected_at": "2026-12-06T05:06:07.898837+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/w942r": {
@@ -41712,6 +41712,16 @@
         "https://livepocket.jp/e/7tg7_": {
           "attempts": 2,
           "last_attempt_at": "2026-12-05T16:46:21.474319+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/wqe3d": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T11:11:22.214680+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/2icj-": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T11:11:22.214680+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -50600,7 +50610,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
           "title_observed": "【古本市場戸田店】ポケカ抽選販売（30th CELEBRATIONカードセット（9種セット））",
           "genre": "pokemon",
           "product_origin": "",
@@ -50611,7 +50621,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
           "title_observed": "ワンピースカードゲーム 「世界最強の戦士」抽選受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -59338,7 +59348,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/wqe3d": {
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -59351,7 +59361,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/2icj-": {
-          "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "checked_at": "2026-12-06T11:11:22.214680+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
