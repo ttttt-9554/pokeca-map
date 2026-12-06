@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-05T15:06:02.182872+00:00",
-  "unique_livepocket_urls": 957,
+  "collected_at": "2026-12-06T02:35:54.550976+00:00",
+  "unique_livepocket_urls": 959,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18217,7 +18217,233 @@
       "pokemon_map_type": "deck",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-05T15:06:08.833582+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/2gsmi",
+      "discord_posted_at": "2026-12-06T02:30:05.037000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/2gsmi",
+      "event_title": "12月再販：ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」購入権抽選",
+      "product_name": "ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」",
+      "application_end_at": "2026-12-09T23:59:00+09:00",
+      "application_start_at": "2026-12-06T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "イエローサブマリン札幌GAMESHOP",
+          "prefecture": "北海道"
+        },
+        {
+          "name": "イエローサブマリン横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン新宿店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン池袋GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン町田GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン横浜西口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川越カードショップ",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン大宮本店・プレイソフト",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン千葉ゲームショップ",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン宇都宮店",
+          "prefecture": "栃木県"
+        },
+        {
+          "name": "イエローサブマリン溝口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン立川店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン柏店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン秋葉原本店★ミント",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン京都店",
+          "prefecture": "京都府"
+        },
+        {
+          "name": "イエローサブマリン名古屋GAMESHOP",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "イエローサブマリンなんば本店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イエローサブマリン三宮店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリン姫路店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリンマジッカーズ福岡店",
+          "prefecture": "福岡県"
+        },
+        {
+          "name": "イエローサブマリン広島店",
+          "prefecture": "広島県"
+        }
+      ],
+      "store_name": "イエローサブマリン札幌GAMESHOP",
+      "prefecture": "",
+      "pokemon_map_match": "ストームエメラルダ",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "product_name",
+      "official_genre": "pokemon",
+      "official_event_title": "12月再販：ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」購入権抽選",
+      "result_announcement_date": "2026-12-12",
+      "result_announcement_time": "14:00",
+      "purchase_start_date": "2026-12-13",
+      "purchase_end_date": "2026-12-15",
+      "first_detected_at": "2026-12-06T02:35:57.202364+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/comqu",
+      "discord_posted_at": "2026-12-06T02:30:05.037000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/comqu",
+      "event_title": "12月再販：ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」購入権抽選",
+      "product_name": "ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」",
+      "application_end_at": "2026-12-09T20:05:00+09:00",
+      "application_start_at": "2026-12-06T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "イエローサブマリン札幌GAMESHOP",
+          "prefecture": "北海道"
+        },
+        {
+          "name": "イエローサブマリン横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン新宿店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン池袋GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン町田GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン横浜西口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川越カードショップ",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン大宮本店・プレイソフト",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン千葉ゲームショップ",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン宇都宮店",
+          "prefecture": "栃木県"
+        },
+        {
+          "name": "イエローサブマリン溝口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン立川店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン柏店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン秋葉原本店★ミント",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン京都店",
+          "prefecture": "京都府"
+        },
+        {
+          "name": "イエローサブマリン名古屋GAMESHOP",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "イエローサブマリンなんば本店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イエローサブマリン三宮店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリン姫路店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリンマジッカーズ福岡店",
+          "prefecture": "福岡県"
+        },
+        {
+          "name": "イエローサブマリン広島店",
+          "prefecture": "広島県"
+        }
+      ],
+      "store_name": "イエローサブマリン札幌GAMESHOP",
+      "prefecture": "",
+      "pokemon_map_match": "ニンジャスピナー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "product_name",
+      "official_genre": "pokemon",
+      "official_event_title": "12月再販：ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」購入権抽選",
+      "result_announcement_date": "2026-12-12",
+      "result_announcement_time": "14:00",
+      "purchase_start_date": "2026-12-13",
+      "purchase_end_date": "2026-12-15",
+      "first_detected_at": "2026-12-06T02:35:57.202364+00:00"
     }
   ],
-  "updated_at": "2026-12-06T02:26:02.529094+00:00"
+  "updated_at": "2026-12-06T02:36:20.963652+00:00"
 }

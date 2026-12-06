@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-05T15:06:02.182872+00:00",
+  "collected_at": "2026-12-06T02:35:54.550976+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 957,
+  "unique_livepocket_urls": 959,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -30265,34 +30265,276 @@
       ],
       "prefecture": "埼玉県",
       "result_announcement_date": "2026-12-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/2gsmi",
+      "discord_message_id": "1578961700281913476",
+      "discord_posted_at": "2026-12-06T02:30:05.037000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\n12月再販：ポケモンカードゲー...\n受付終了: 12/09 20:00（残り3日8時間）\nhttps://livepocket.jp/e/2gsmi\n\n📍埼玉県\n12月再販：ポケモンカードゲー...\n受付終了: 12/09 20:00（残り3日8時間）\nhttps://livepocket.jp/e/comqu",
+      "details_source": null,
+      "product_name": "ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/2gsmi",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "product_name": "v14_livepocket_explicit_product_label",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_chain_scope",
+        "stores": "v19_livepocket_explicit_chain_scope"
+      },
+      "event_title": "12月再販：ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」購入権抽選",
+      "application_end_at": "2026-12-09T23:59:00+09:00",
+      "application_start_at": "2026-12-06T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "イエローサブマリン札幌GAMESHOP",
+          "prefecture": "北海道"
+        },
+        {
+          "name": "イエローサブマリン横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン新宿店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン池袋GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン町田GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン横浜西口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川越カードショップ",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン大宮本店・プレイソフト",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン千葉ゲームショップ",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン宇都宮店",
+          "prefecture": "栃木県"
+        },
+        {
+          "name": "イエローサブマリン溝口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン立川店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン柏店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン秋葉原本店★ミント",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン京都店",
+          "prefecture": "京都府"
+        },
+        {
+          "name": "イエローサブマリン名古屋GAMESHOP",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "イエローサブマリンなんば本店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イエローサブマリン三宮店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリン姫路店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリンマジッカーズ福岡店",
+          "prefecture": "福岡県"
+        },
+        {
+          "name": "イエローサブマリン広島店",
+          "prefecture": "広島県"
+        }
+      ],
+      "store_name": "イエローサブマリン札幌GAMESHOP",
+      "prefecture": "",
+      "result_announcement_date": "2026-12-12",
+      "result_announcement_time": "14:00",
+      "purchase_start_date": "2026-12-13",
+      "purchase_end_date": "2026-12-15"
+    },
+    {
+      "url": "https://livepocket.jp/e/comqu",
+      "discord_message_id": "1578961700281913476",
+      "discord_posted_at": "2026-12-06T02:30:05.037000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\n12月再販：ポケモンカードゲー...\n受付終了: 12/09 20:00（残り3日8時間）\nhttps://livepocket.jp/e/2gsmi\n\n📍埼玉県\n12月再販：ポケモンカードゲー...\n受付終了: 12/09 20:00（残り3日8時間）\nhttps://livepocket.jp/e/comqu",
+      "details_source": null,
+      "product_name": "ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/comqu",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "product_name": "v14_livepocket_explicit_product_label",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_chain_scope",
+        "stores": "v19_livepocket_explicit_chain_scope"
+      },
+      "event_title": "12月再販：ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」購入権抽選",
+      "application_end_at": "2026-12-09T20:05:00+09:00",
+      "application_start_at": "2026-12-06T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "イエローサブマリン札幌GAMESHOP",
+          "prefecture": "北海道"
+        },
+        {
+          "name": "イエローサブマリン横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン新宿店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン池袋GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン町田GAMESHOP",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン横浜西口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川越カードショップ",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン大宮本店・プレイソフト",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イエローサブマリン千葉ゲームショップ",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン宇都宮店",
+          "prefecture": "栃木県"
+        },
+        {
+          "name": "イエローサブマリン溝口店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イエローサブマリン立川店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン柏店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イエローサブマリン秋葉原本店★ミント",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イエローサブマリン京都店",
+          "prefecture": "京都府"
+        },
+        {
+          "name": "イエローサブマリン名古屋GAMESHOP",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "イエローサブマリンなんば本店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イエローサブマリン三宮店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリン姫路店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イエローサブマリンマジッカーズ福岡店",
+          "prefecture": "福岡県"
+        },
+        {
+          "name": "イエローサブマリン広島店",
+          "prefecture": "広島県"
+        }
+      ],
+      "store_name": "イエローサブマリン札幌GAMESHOP",
+      "prefecture": "",
+      "result_announcement_date": "2026-12-12",
+      "result_announcement_time": "14:00",
+      "purchase_start_date": "2026-12-13",
+      "purchase_end_date": "2026-12-15"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 760,
-    "no_structured_details": 197
+    "no_structured_details": 199
   },
   "field_counts": {
-    "store_name": 549,
+    "store_name": 551,
     "prefecture": 486,
-    "event_title": 654,
+    "event_title": 656,
     "event_date": 1,
-    "product_name": 165,
+    "product_name": 167,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 918,
-    "application_start_at": 914,
-    "stores_events": 549
+    "application_end_at": 920,
+    "application_start_at": 916,
+    "stores_events": 551
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578788127294754958"
+      "1551580466266644552": "1578961700281913476"
     },
     "last_run": {
-      "checked_at": "2026-12-05T15:06:02.182872+00:00",
-      "new_urls": 1,
-      "original_urls": 956,
+      "checked_at": "2026-12-06T02:35:54.550976+00:00",
+      "new_urls": 2,
+      "original_urls": 957,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -30714,7 +30956,8 @@
         "1578689904874102874": "2026-12-05T08:31:02.023773+00:00",
         "1578697511135092787": "2026-12-05T09:00:55.755399+00:00",
         "1578742815486246943": "2026-12-05T12:05:58.429797+00:00",
-        "1578788121074471036": "2026-12-05T15:06:07.739044+00:00"
+        "1578788121074471036": "2026-12-05T15:06:07.739044+00:00",
+        "1578961700281913476": "2026-12-06T02:35:55.889093+00:00"
       },
       "checked_search_urls": {}
     },
@@ -35044,6 +35287,16 @@
           "checked_at": "2026-12-05T15:06:56.095562+00:00",
           "status": "checked_title_deadline_product_store",
           "http_status": null
+        },
+        "https://livepocket.jp/e/comqu": {
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
+          "status": "checked_title_product_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/2gsmi": {
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
+          "status": "checked_title_product_deadline",
+          "http_status": null
         }
       }
     },
@@ -38660,6 +38913,18 @@
           "detected_at": "2026-12-05T15:06:08.833582+00:00",
           "status": "checked_title_deadline_product_store",
           "checked_at": "2026-12-05T15:06:56.095562+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/2gsmi": {
+          "detected_at": "2026-12-06T02:35:57.202364+00:00",
+          "status": "checked_title_product_deadline",
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/comqu": {
+          "detected_at": "2026-12-06T02:35:57.202364+00:00",
+          "status": "checked_title_product_deadline",
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
           "http_status": null
         }
       },
@@ -50122,6 +50387,28 @@
           "product_origin": "v15_page_product_label",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/comqu": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
+          "title_observed": "12月再販：ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」購入権抽選",
+          "genre": "pokemon",
+          "product_origin": "v14_livepocket_explicit_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/2gsmi": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
+          "title_observed": "12月再販：ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」購入権抽選",
+          "genre": "pokemon",
+          "product_origin": "v14_livepocket_explicit_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -58783,6 +59070,32 @@
         },
         "https://livepocket.jp/e/pbr4s": {
           "checked_at": "2026-12-05T15:06:56.095562+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/comqu": {
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/2gsmi": {
+          "checked_at": "2026-12-06T02:36:20.963652+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
