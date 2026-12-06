@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-06T06:05:54.890033+00:00",
+  "collected_at": "2026-12-06T08:00:54.875729+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 961,
+  "unique_livepocket_urls": 963,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -30579,33 +30579,101 @@
       "result_announcement_date": "2026-12-09",
       "purchase_start_date": "2026-12-12",
       "purchase_end_date": "2026-12-14"
+    },
+    {
+      "url": "https://livepocket.jp/e/xcnv2",
+      "discord_message_id": "1579044789414928436",
+      "discord_posted_at": "2026-12-06T08:00:15.030000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\nトレカオーシャン\n受付終了: 12/09 23:59（残り3日6時間）\nhttps://livepocket.jp/e/xcnv2\n\n📍千葉県\nトレカオーシャン\n受付終了: 12/09 23:59（残り3日6時間）\nhttps://livepocket.jp/e/w942r",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/xcnv2",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【抽選販売】ONE PIECEカードゲーム ブースターパック「神の支配【OP-18】」BOX",
+      "application_end_at": "2026-12-09T23:59:00+09:00",
+      "application_start_at": "2026-12-06T16:06:00+09:00",
+      "stores": [
+        {
+          "name": "トレカオーシャン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "トレカオーシャン",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-10"
+    },
+    {
+      "url": "https://livepocket.jp/e/w942r",
+      "discord_message_id": "1579044789414928436",
+      "discord_posted_at": "2026-12-06T08:00:15.030000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\nトレカオーシャン\n受付終了: 12/09 23:59（残り3日6時間）\nhttps://livepocket.jp/e/xcnv2\n\n📍千葉県\nトレカオーシャン\n受付終了: 12/09 23:59（残り3日6時間）\nhttps://livepocket.jp/e/w942r",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/w942r",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【抽選販売】ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」BOX",
+      "application_end_at": "2026-12-09T23:59:00+09:00",
+      "application_start_at": "2026-12-06T15:34:00+09:00",
+      "stores": [
+        {
+          "name": "トレカオーシャン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "トレカオーシャン",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-10"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 764,
-    "no_structured_details": 197
+    "no_structured_details": 199
   },
   "field_counts": {
-    "store_name": 553,
-    "prefecture": 488,
-    "event_title": 658,
+    "store_name": 555,
+    "prefecture": 490,
+    "event_title": 660,
     "event_date": 1,
     "product_name": 167,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 922,
-    "application_start_at": 918,
-    "stores_events": 553
+    "application_end_at": 924,
+    "application_start_at": 920,
+    "stores_events": 555
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1579014546558025748"
+      "1551580466266644552": "1579044793823268864"
     },
     "last_run": {
-      "checked_at": "2026-12-06T06:05:54.890033+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-06T08:00:54.875729+00:00",
+      "new_urls": 2,
       "original_urls": 961,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -31030,7 +31098,8 @@
         "1578742815486246943": "2026-12-05T12:05:58.429797+00:00",
         "1578788121074471036": "2026-12-05T15:06:07.739044+00:00",
         "1578961700281913476": "2026-12-06T02:35:55.889093+00:00",
-        "1578999448909119500": "2026-12-06T05:06:06.873330+00:00"
+        "1578999448909119500": "2026-12-06T05:06:06.873330+00:00",
+        "1579044789414928436": "2026-12-06T08:00:58.846751+00:00"
       },
       "checked_search_urls": {}
     },
@@ -35380,6 +35449,16 @@
           "checked_at": "2026-12-06T05:07:01.340631+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/xcnv2": {
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/w942r": {
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -39020,6 +39099,18 @@
           "detected_at": "2026-12-06T05:06:07.898837+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/w942r": {
+          "detected_at": "2026-12-06T08:01:00.187783+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/xcnv2": {
+          "detected_at": "2026-12-06T08:01:00.187783+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
           "http_status": null
         }
       },
@@ -50526,6 +50617,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/xcnv2": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
+          "title_observed": "【抽選販売】ONE PIECEカードゲーム ブースターパック「神の支配【OP-18】」BOX",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/w942r": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
+          "title_observed": "【抽選販売】ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」BOX",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -59239,6 +59352,32 @@
         },
         "https://livepocket.jp/e/2icj-": {
           "checked_at": "2026-12-06T05:07:01.340631+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/xcnv2": {
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/w942r": {
+          "checked_at": "2026-12-06T08:01:32.206534+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

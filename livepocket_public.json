@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-06T06:05:54.890033+00:00",
-  "unique_livepocket_urls": 961,
+  "collected_at": "2026-12-06T08:00:54.875729+00:00",
+  "unique_livepocket_urls": 963,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18486,7 +18486,54 @@
       "purchase_end_date": "2026-12-14",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-06T05:06:07.898837+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/xcnv2",
+      "discord_posted_at": "2026-12-06T08:00:15.030000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/xcnv2",
+      "event_title": "【抽選販売】ONE PIECEカードゲーム ブースターパック「神の支配【OP-18】」BOX",
+      "application_end_at": "2026-12-09T23:59:00+09:00",
+      "application_start_at": "2026-12-06T16:06:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "トレカオーシャン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "トレカオーシャン",
+      "prefecture": "千葉県",
+      "official_genre": "onepiece",
+      "official_event_title": "【抽選販売】ONE PIECEカードゲーム ブースターパック「神の支配【OP-18】」BOX",
+      "result_announcement_date": "2026-12-10",
+      "first_detected_at": "2026-12-06T08:01:00.187783+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/w942r",
+      "discord_posted_at": "2026-12-06T08:00:15.030000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/w942r",
+      "event_title": "【抽選販売】ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」BOX",
+      "application_end_at": "2026-12-09T23:59:00+09:00",
+      "application_start_at": "2026-12-06T15:34:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "トレカオーシャン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "トレカオーシャン",
+      "prefecture": "千葉県",
+      "pokemon_map_match": "ハドウシーカー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【抽選販売】ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」BOX",
+      "result_announcement_date": "2026-12-10",
+      "first_detected_at": "2026-12-06T08:01:00.187783+00:00"
     }
   ],
-  "updated_at": "2026-12-06T07:51:04.698179+00:00"
+  "updated_at": "2026-12-06T08:01:32.206534+00:00"
 }
