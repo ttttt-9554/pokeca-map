@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T02:35:54.550976+00:00",
+  "collected_at": "2026-12-06T03:05:54.298965+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -30276,7 +30276,7 @@
       "product_name": "ポケモンカードゲームMEGA 拡張パック「ストームエメラルダ」",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/2gsmi",
       "field_sources": {
@@ -30397,7 +30397,7 @@
       "product_name": "ポケモンカードゲームMEGA 拡張パック「ニンジャスピナー」",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/comqu",
       "field_sources": {
@@ -30511,8 +30511,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 760,
-    "no_structured_details": 199
+    "parsed": 762,
+    "no_structured_details": 197
   },
   "field_counts": {
     "store_name": 551,
@@ -30529,12 +30529,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1578961700281913476"
+      "1551580466266644552": "1578969250746474617"
     },
     "last_run": {
-      "checked_at": "2026-12-06T02:35:54.550976+00:00",
-      "new_urls": 2,
-      "original_urls": 957,
+      "checked_at": "2026-12-06T03:05:54.298965+00:00",
+      "new_urls": 0,
+      "original_urls": 959,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
