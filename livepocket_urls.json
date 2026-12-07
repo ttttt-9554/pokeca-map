@@ -35606,12 +35606,12 @@
           "http_status": null
         },
         "https://livepocket.jp/e/my4kc": {
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/ghwur": {
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -39282,13 +39282,13 @@
         "https://livepocket.jp/e/ghwur": {
           "detected_at": "2026-12-07T05:31:10.657835+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/my4kc": {
           "detected_at": "2026-12-07T05:31:10.657835+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/o41nd": {
@@ -41924,13 +41924,13 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/my4kc": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-07T11:41:19.918345+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-07T17:52:52.108071+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/ghwur": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-07T11:41:19.918345+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-07T17:52:52.108071+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -50874,7 +50874,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "title_observed": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -50885,7 +50885,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "title_observed": "ポケモンカードゲーム MEGA 拡張パック 「30th CELEBRATION」抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -59666,7 +59666,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/my4kc": {
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -59679,7 +59679,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ghwur": {
-          "checked_at": "2026-12-07T11:41:19.918345+00:00",
+          "checked_at": "2026-12-07T17:52:52.108071+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
