@@ -35817,8 +35817,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/7mnws": {
-          "checked_at": "2026-12-08T14:06:29.692723+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-08T20:11:47.670067+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/6vqsw": {
@@ -39523,8 +39523,8 @@
         },
         "https://livepocket.jp/e/7mnws": {
           "detected_at": "2026-12-08T14:06:01.440128+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-08T14:06:29.692723+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-08T20:11:47.670067+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/6vqsw": {
@@ -42187,6 +42187,11 @@
         "https://livepocket.jp/e/yd6es": {
           "attempts": 1,
           "last_attempt_at": "2026-12-08T18:41:37.281645+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/7mnws": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T20:11:47.670067+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -51196,7 +51201,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-08T14:06:29.692723+00:00",
+          "checked_at": "2026-12-08T20:11:47.670067+00:00",
           "title_observed": "Yu-GI-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX 抽選販売",
           "genre": "yugioh",
           "product_origin": "",
@@ -60055,7 +60060,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/7mnws": {
-          "checked_at": "2026-12-08T14:06:29.692723+00:00",
+          "checked_at": "2026-12-08T20:11:47.670067+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
