@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-08T02:00:55.171035+00:00",
+  "collected_at": "2026-12-08T03:00:54.158060+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -30795,7 +30795,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/nvh-0",
       "field_sources": {
@@ -30822,8 +30822,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 770,
-    "no_structured_details": 198
+    "parsed": 771,
+    "no_structured_details": 197
   },
   "field_counts": {
     "store_name": 560,
@@ -30840,12 +30840,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1579678933987631225"
+      "1551580466266644552": "1579694051450421288"
     },
     "last_run": {
-      "checked_at": "2026-12-08T02:00:55.171035+00:00",
-      "new_urls": 1,
-      "original_urls": 967,
+      "checked_at": "2026-12-08T03:00:54.158060+00:00",
+      "new_urls": 0,
+      "original_urls": 968,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
