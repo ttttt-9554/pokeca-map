@@ -9,6 +9,14 @@ export const CUSTOMFORM_HOST = 'customform.jp';
 export const GEO_HOST = 'draw.geo-online.co.jp';
 export const RAKUTEN_BOOKS_HOST = 'books.rakuten.co.jp';
 
+// Allow only presentation parameters from Rakuten Books product search links.
+function rakutenBooksQueryAllowed(params) {
+  return [...params].every(([key,value]) =>
+    params.getAll(key).length===1 &&
+    ((key==='bkts'&&value==='1') ||
+      (key==='l-id'&&/^[A-Za-z0-9_-]{1,100}$/.test(value))));
+}
+
 export function supportedUrl(value) {
   try {
     const u=new URL(value);
@@ -23,7 +31,7 @@ export function supportedUrl(value) {
     if(u.hostname===STARBOX_HOST) return u.pathname==='/lottery/entry' && /^\?code=[A-Za-z0-9]{10}$/.test(u.search);
     if(u.hostname===GEO_HOST) return /^\/lottery\/[1-9]\d{0,8}\/?$/.test(u.pathname) && !u.search;
     if(u.hostname===RAKUTEN_BOOKS_HOST) {
-      return /^\/rb\/[1-9]\d{0,9}\/?$/.test(u.pathname) && (!u.search || u.search === '?bkts=1');
+      return /^\/rb\/[1-9]\d{0,9}\/?$/.test(u.pathname) && rakutenBooksQueryAllowed(u.searchParams);
     }
     if(u.hostname===CUSTOMFORM_HOST) return /^\/form\/input\/\d{1,10}\/?$/.test(u.pathname) &&
       (!u.search || /^\?key=[a-zA-Z0-9_-]{8,64}$/.test(u.search));
