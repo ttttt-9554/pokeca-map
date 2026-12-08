@@ -168,3 +168,35 @@ async function main() {
 }
 
 main().catch(error => { console.error(error); process.exitCode = 1; });
+
+
+// The external dialog uses the exact same schedule validators and override layer.
+const externalFormHtml=fs.readFileSync(path.join(__dirname,'..','index.html'),'utf8')
+  .split('<form id="lpExtForm">')[1].split('</form>')[0];
+const scheduleKeys=['result_announcement_date','result_announcement_time','purchase_start_date',
+  'purchase_start_time','purchase_end_date','purchase_end_time'];
+for(const key of scheduleKeys)assert.match(externalFormHtml,new RegExp('name="'+key+'"'));
+assert(externalFormHtml.indexOf('name="application_end_at"')<externalFormHtml.indexOf('name="result_announcement_date"'));
+assert(externalFormHtml.indexOf('name="purchase_end_time"')<externalFormHtml.indexOf('name="exclusion_reason"'));
+const extScheduleApi=vm.runInNewContext(scheduleFields+'\n'+[
+  'lotteryScheduleDate','lotteryScheduleTime','lotterySharedScheduleValue','lotteryOfficialSchedule',
+  'lotteryPickupPeriodReversed','lotterySharedSchedulePayload','lpExtSchedulePatch'
+].map(extract).join('\n')+'\n({lpExtSchedulePatch})');
+const extInitial={result_announcement_date:'2026-12-21',result_announcement_time:'',
+  purchase_start_date:'2026-12-22',purchase_start_time:'',purchase_end_date:'2026-12-24',purchase_end_time:'18:00'};
+let extValues={...extInitial};
+const extForm={elements:{namedItem:key=>({value:extValues[key]||''})}};
+const patch=()=>JSON.parse(JSON.stringify(extScheduleApi.lpExtSchedulePatch(extForm,extInitial)));
+assert.deepEqual(patch(),{},'Unchanged automatic or manual dates are not frozen');
+extValues.purchase_end_date='2026-12-25';extValues.purchase_end_time='';
+assert.deepEqual(patch(),{purchase_end_date:'2026-12-25',purchase_end_time:null});
+extValues.purchase_end_date='2026-12-20';
+assert.throws(patch,/購入開始日時/);
+extValues={...extInitial,result_announcement_date:'',result_announcement_time:'12:00'};
+assert.throws(patch,/対応する日付/);
+extValues={...extInitial,result_announcement_date:''};
+assert.deepEqual(patch(),{result_announcement_date:null});
+assert.match(app,/const scheduleItem=lpCardOverlay\(base\|\|\{url\}\)/);
+assert.match(app,/supabaseClient\.rpc\('lottery_save_external_schedule_v1'/);
+assert.match(app,/lpCardOverrides\.set\(url,data\.card\)/);
+console.log('External editor shared schedule inputs, partial changes, date/time validation and save linkage passed');
