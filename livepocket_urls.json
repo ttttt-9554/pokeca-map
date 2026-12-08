@@ -35696,8 +35696,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/8975-": {
-          "checked_at": "2026-12-08T04:01:22.394259+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-08T10:07:07.593753+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -39385,8 +39385,8 @@
         },
         "https://livepocket.jp/e/8975-": {
           "detected_at": "2026-12-08T04:00:59.383117+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-08T04:01:22.394259+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-08T10:07:07.593753+00:00",
           "http_status": null
         }
       },
@@ -42033,6 +42033,11 @@
         "https://livepocket.jp/e/nvh-0": {
           "attempts": 1,
           "last_attempt_at": "2026-12-08T08:06:27.604246+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/8975-": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:07:07.593753+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -51020,7 +51025,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-08T04:01:22.394259+00:00",
+          "checked_at": "2026-12-08T10:07:07.593753+00:00",
           "title_observed": "ワンピースカードゲーム 世界最強の戦士 抽選受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -59842,7 +59847,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/8975-": {
-          "checked_at": "2026-12-08T04:01:22.394259+00:00",
+          "checked_at": "2026-12-08T10:07:07.593753+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
