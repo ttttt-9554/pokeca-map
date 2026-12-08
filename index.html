@@ -192,9 +192,16 @@ html[data-theme="dark"] .app-update-feedback.is-error{border-color:#fca5a5}
     font-size:16px;
   }
   /* Stretch the native date picker to the label width, including its padding on iOS. */
-  #lpExtDialog #lpExtForm input[type="datetime-local"]{
+  #lpExtDialog #lpExtForm input:is([type="datetime-local"],[type="date"],[type="time"]){
     width:auto;min-width:0;justify-self:stretch;
     -webkit-appearance:none;appearance:none;
+  }
+  #lpExtDialog .lp-shared-schedule{box-sizing:border-box;min-width:0;max-width:100%;margin:0}
+  #lpExtDialog .lp-shared-schedule-grid{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:9px}
+  #lpExtDialog .lp-shared-schedule-grid label{display:grid;min-width:0;grid-template-columns:minmax(0,1fr);margin:0}
+  #lpExtDialog .lp-shared-schedule-grid input{max-width:100%;min-width:0}
+  @media(max-width:380px){
+    #lpExtDialog .lp-shared-schedule-grid{grid-template-columns:minmax(0,1fr)}
   }
   #lpExtDialog #lpExtForm :is(input,textarea)::placeholder{
     color:var(--app-muted,#64748b)!important;
@@ -1907,6 +1914,18 @@ nav[aria-label="メインメニュー"] {
         <label>応募締切（日本時間）
           <input name="application_end_at" type="datetime-local">
         </label>
+        <fieldset class="lp-shared-schedule">
+          <legend>発表日・購入期間（任意・日本時間）</legend>
+          <div class="lp-shared-schedule-grid">
+            <label>抽選発表日<input type="date" name="result_announcement_date"></label>
+            <label>発表時刻<input type="time" name="result_announcement_time"></label>
+            <label>購入開始日<input type="date" name="purchase_start_date"></label>
+            <label>開始時刻<input type="time" name="purchase_start_time"></label>
+            <label>購入終了日<input type="date" name="purchase_end_date"></label>
+            <label>終了時刻<input type="time" name="purchase_end_time"></label>
+          </div>
+          <p class="hint">時刻が不明な場合は空欄で保存できます。発表日・購入期間は抽選カード編集と共通です。</p>
+        </fieldset>
         <label>除外する理由（任意）
           <textarea name="exclusion_reason" maxlength="300" rows="2" placeholder="例：抽選ではない商品ページ／リンク切れ"></textarea>
         </label>
@@ -2021,7 +2040,7 @@ nav[aria-label="メインメニュー"] {
   (function(){
     var token = new URLSearchParams(location.search).get('app_refresh');
     var version = token && /^\d{10,16}$/.test(token)
-      ? token : '20261124-lottery-filters-v2';
+      ? token : '20261209-external-schedule-v1';
     document.write('<script src="app.js?v='+encodeURIComponent(version)+'"><\/script>');
   })();
   </script>
