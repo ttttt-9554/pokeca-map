@@ -3352,6 +3352,7 @@
   let lpExtOverrides = new Map();
   let lpExtReady = false,lpExtError='',lpExtLastFetch=0,lpExtLoading=null;
   let lpExtEditing='',lpExtBusy=false,lpExtListLimit=80;
+  let lpExtScheduleInitial={};
   const LP_PAGE_SIZE = 50;
   const LP_REFRESH_MS = 5 * 60 * 1000;
   const LP_PREFECTURES = [
@@ -5372,7 +5373,18 @@
     if(more)more.hidden=[pending,edited,excluded].every(items=>items.length<=lpExtListLimit);
   }
 
-  function lpExtOpen(url){
+  // Schedule corrections are shared with the regular lottery card editor.
+  // Compare the values displayed at open time so untouched collected dates
+  // continue to inherit updates instead of becoming frozen manual overrides.
+  function lpExtSchedulePatch(form,initial){
+    if(!LOTTERY_SHARED_SCHEDULE_FIELDS.every(field=>form.elements.namedItem(field)))return {};
+    const schedule=lotterySharedSchedulePayload(form);
+    return Object.fromEntries(LOTTERY_SHARED_SCHEDULE_FIELDS
+      .filter(field=>(schedule[field]||'')!==(initial[field]||''))
+      .map(field=>[field,schedule[field]]));
+  }
+
+  async function lpExtOpen(url){
     if(!isDeveloper()||!safeLotteryUrl(url)||isLivePocketEventUrl(url))return;
     const base=lotteryBaseItems.find(x=>x.url===url);
     const row=lpExtOverrides.get(url);
@@ -5381,6 +5393,11 @@
       alert('手動修正の保存先を取得できていません。再読み込みしてください。'+lpExtError);
       return;
     }
+    if(!lpCardReady&&!await lpCardRefresh(true)){
+      alert('発表日・購入期間の修正情報を取得できません。再読み込みしてください。'+lpCardError);
+      return;
+    }
+    if(!isDeveloper())return;
     lpExtEditing=url;
     const form=$('lpExtForm'),dialog=$('lpExtDialog');
     if(!form||!dialog)return;
@@ -5395,6 +5412,14 @@
     set('product_type',row?.product_type||base?.pokemon_map_type||'unknown');
     set('application_start_at',lpExtDateInput(row?row.application_start_at:base?.application_start_at));
     set('application_end_at',lpExtDateInput(row?row.application_end_at:base?.application_end_at));
+    const scheduleItem=lpCardOverlay(base||{url});
+    lpExtScheduleInitial=Object.fromEntries(LOTTERY_SHARED_SCHEDULE_FIELDS.map(field=>[
+      field,lotterySharedScheduleValue(scheduleItem,field)
+    ]));
+    for(const field of LOTTERY_SHARED_SCHEDULE_FIELDS){
+      const input=form.elements.namedItem(field);
+      if(input)input.value=lpExtScheduleInitial[field]||'';
+    }
     set('exclusion_reason',row?.exclusion_reason);
     $('lpExtDelete').hidden=row?.state==='excluded';
     $('lpExtRestore').hidden=row?.state!=='excluded';
@@ -5410,15 +5435,18 @@
   async function lpExtWrite(mode){
     if(!isDeveloper()||lpExtBusy||!supabaseClient||!lpExtReady)return;
     const message=$('lpExtEditorStatus');
-    let payload;
-    try{payload=lpExtFormRow();}
+    let payload,schedulePatch={};
+    try{
+      payload=lpExtFormRow();
+      if(mode!=='reset')schedulePatch=lpExtSchedulePatch($('lpExtForm'),lpExtScheduleInitial);
+    }
     catch(error){message.textContent='⚠ '+(error.message||error);return;}
     const old=lpExtOverrides.get(payload.event_url);
     if(mode==='exclude'){
       if(!confirm('このURLを全ユーザーの抽選一覧から除外しますか？ 再収集されても復活せず、あとで復元できます。'))return;
     }else if(mode==='reset'){
       if(!old)return;
-      if(!confirm('このURLの手動修正と除外状態を解除しますか？ 再収集データの表示に戻ります。'))return;
+      if(!confirm('外部抽選の手動修正と除外状態を解除しますか？ カード編集と共通の発表日・購入期間の修正は維持されます。'))return;
     }
     lpExtBusy=true;
     const buttons=[...$('lpExtForm').querySelectorAll('button')];
@@ -5438,13 +5466,27 @@
           mode==='restore'?'active':old?.state||'active';
         payload.exclusion_reason=payload.state==='excluded'
           ?payload.exclusion_reason||old?.exclusion_reason||null:null;
-        const {data,error}=await supabaseClient.from(LP_EXT_OVERRIDE_TABLE)
-          .upsert(payload,{onConflict:'event_url'})
-          .select('event_url,state,event_title,store_name,prefecture,stores,review_category,product_type,application_start_at,application_end_at,exclusion_reason,updated_at').single();
-        if(error)throw error;
-        if(!data||data.event_url!==url||data.state!==payload.state)
-          throw Error('保存結果が確認できませんでした');
-        lpExtOverrides.set(url,data);
+        if(Object.keys(schedulePatch).length){
+          const {data,error}=await supabaseClient.rpc('lottery_save_external_schedule_v1',
+            {p_external:payload,p_schedule:schedulePatch});
+          if(error)throw error;
+          if(data?.external?.event_url!==url||data.external.state!==payload.state||
+            data?.card?.event_url!==url||!Array.isArray(data.card.edited_fields))
+            throw Error('発表日・購入期間の保存結果が確認できませんでした');
+          if(lpCardLoading)await lpCardLoading;
+          if(lpExtLoading)await lpExtLoading;
+          lpExtOverrides.set(url,data.external);
+          lpCardOverrides.set(url,data.card);
+          lpCardLastFetch=0;
+        }else{
+          const {data,error}=await supabaseClient.from(LP_EXT_OVERRIDE_TABLE)
+            .upsert(payload,{onConflict:'event_url'})
+            .select('event_url,state,event_title,store_name,prefecture,stores,review_category,product_type,application_start_at,application_end_at,exclusion_reason,updated_at').single();
+          if(error)throw error;
+          if(!data||data.event_url!==url||data.state!==payload.state)
+            throw Error('保存結果が確認できませんでした');
+          lpExtOverrides.set(url,data);
+        }
       }
       lpExtLastFetch=Date.now();
       $('lpExtDialog').close();
@@ -5482,11 +5524,11 @@
     $('lpExtRefresh').addEventListener('click',lpExtRefreshPublished);
     $('lpExtManageList').addEventListener('click',event=>{
       const target=event.target.closest('button[data-lp-ext-edit]');
-      if(target)lpExtOpen(target.dataset.lpExtEdit);
+      if(target)void lpExtOpen(target.dataset.lpExtEdit);
     });
     $('lotteryView').addEventListener('click',event=>{
       const target=event.target.closest('button[data-lp-ext-edit]');
-      if(target)lpExtOpen(target.dataset.lpExtEdit);
+      if(target)void lpExtOpen(target.dataset.lpExtEdit);
     });
     $('lpExtForm').addEventListener('submit',event=>{
       event.preventDefault();lpExtWrite('save');
@@ -9536,7 +9578,7 @@
       if(!$('lpCardDialog')?.open)throw Error('編集画面を開けませんでした。');
     }else{
       if(!lpExtReady&&!await lpExtRefresh(true))throw Error('外部抽選の修正情報を取得できません。');
-      lpExtOpen(url);
+      await lpExtOpen(url);
       if(!$('lpExtDialog')?.open)throw Error('外部抽選の編集画面を開けませんでした。');
     }
   }
