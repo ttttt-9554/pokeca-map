@@ -187,13 +187,17 @@ assert.equal(deniedGeo.geo_last_error, 'source_access_denied');
 assert.equal(anotherGeo.geo_checked_at, undefined, 'Stop further GEO requests after access denial');
 assert.equal(await enrichGeo(deniedCatalog, () => assert.fail('GEO cooldown ignored'), now), 0);
 const rakuten = 'https://books.rakuten.co.jp/rb/18595282';
-for (const url of [rakuten, rakuten + '/', rakuten + '/?bkts=1']) {
+const rakutenSearchLink = rakuten + '/?bkts=1&l-id=search-c-item-01';
+for (const url of [rakuten, rakuten + '/', rakuten + '/?bkts=1', rakutenSearchLink,
+  rakuten + '/?l-id=search-c-item-text-19&bkts=1', rakuten + '/?l-id=search-c-item-02']) {
   assert(supportedUrl(url));
   const request = lotteryPageRequest(url);
   assert.equal(request.url.href, rakuten + '/?bkts=1');
   assert.equal(request.headers['Accept-Language'], 'ja');
 }
 for (const url of [rakuten + '?next=https://example.com', rakuten + '#lottery',
+  rakutenSearchLink + '&bkts=1', rakutenSearchLink + '&l-id=duplicate', rakutenSearchLink + '&redirect=https://example.com',
+  rakuten + '/?bkts=0', rakuten + '/?l-id=https%3A%2F%2Fexample.com', rakuten + '/?l-id=',
   rakuten.replace('books.rakuten.co.jp', 'books.rakuten.co.jp.example.org'),
   rakuten.replace('/rb/', '/event/'), rakuten.replace('https:', 'http:')]) {
   assert(!supportedUrl(url), url);
@@ -216,6 +220,7 @@ const rakutenFields = {
   review_category: 'pokemon', product_type: 'pack'
 };
 assert.deepEqual(extract(rakutenPage, rakuten + '/?bkts=1'), rakutenFields);
+assert.deepEqual(extract(rakutenPage, rakutenSearchLink), rakutenFields);
 assert.deepEqual(extract(rakutenPage.replace(rakutenSchedule, ''), rakuten), {},
   'A normal sales window is not a lottery');
 assert.deepEqual(extract(rakutenPage.replace('11/18(水)', '11/99(水)'), rakuten), {});
@@ -241,3 +246,22 @@ assert.equal(rakutenRow.purchase_end_time, '23:59');
 assert.equal(rakutenRow.pokemon_map_type, 'pack');
 assert.equal(await enrichRakutenBooks({items: [rakutenRow]}, () => assert.fail('Verified Rakuten page was refetched'), rakutenRetry), 0);
 console.log('Individual lottery extraction checks passed, including Rakuten Books');
+
+
+// New search links must enter the scheduled collector without changing the
+// saved event URL (older rounds may use the same product ID).
+const searchRow={url:rakutenSearchLink,external_url_unverified:true,discord_posted_at:'2026-12-08T06:00:00Z'};
+const nextRound=rakutenPage.replace('2026/11/13(金) 10:00','2026/12/11(金) 10:00')
+  .replace('2026/11/18(水) 23:59','2026/12/14(月) 09:59')
+  .replace('2026/11/29(日) 10:00','2026/12/25(金) 10:00')
+  .replace('2026/12/03(木) 23:59','2026/12/29(火) 23:59');
+const collectedAt=new Date('2026-12-09T00:00:00Z');
+assert.equal(await enrichRakutenBooks({items:[searchRow]},async()=>nextRound,collectedAt),1);
+assert.equal(searchRow.url,rakutenSearchLink);
+assert.equal(searchRow.external_url_unverified,false);
+assert.equal(searchRow.application_start_at,'2026-12-11T10:00:00+09:00');
+assert.equal(searchRow.application_end_at,'2026-12-14T09:59:00+09:00');
+assert.equal(searchRow.purchase_start_date,'2026-12-25');
+assert.equal(searchRow.purchase_end_date,'2026-12-29');
+assert.equal(searchRow.result_announcement_date,undefined);
+console.log('Rakuten Books search URL and new-round collection passed');
