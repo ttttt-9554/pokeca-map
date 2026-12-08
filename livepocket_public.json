@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-08T13:35:58.775426+00:00",
-  "unique_livepocket_urls": 970,
+  "collected_at": "2026-12-08T14:05:56.409086+00:00",
+  "unique_livepocket_urls": 971,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18641,6 +18641,8 @@
       "store_location_url": "https://livepocket.jp/e/nvh-0",
       "result_announcement_date": "2026-12-15",
       "review_category": "yugioh",
+      "official_genre": "yugioh",
+      "official_event_title": "【イオンモール福岡店】★12/19発売★Yu-GI-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX抽選販売",
       "first_detected_at": "2026-12-08T02:01:00.172551+00:00"
     },
     {
@@ -18687,7 +18689,31 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-08T12:36:01.159146+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/7mnws",
+      "discord_posted_at": "2026-12-08T14:00:08.668000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/7mnws",
+      "event_title": "Yu-GI-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX 抽選販売",
+      "application_end_at": "2026-12-13T21:45:00+09:00",
+      "application_start_at": "2026-12-07T07:00:00+09:00",
+      "review_category": "yugioh",
+      "stores": [
+        {
+          "name": "TSUTAYA入間仏子店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "TSUTAYA入間仏子店",
+      "prefecture": "埼玉県",
+      "official_genre": "yugioh",
+      "official_event_title": "Yu-GI-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX 抽選販売",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-21",
+      "first_detected_at": "2026-12-08T14:06:01.440128+00:00"
     }
   ],
-  "updated_at": "2026-12-08T13:56:03.406340+00:00"
+  "updated_at": "2026-12-08T14:06:29.692723+00:00"
 }
