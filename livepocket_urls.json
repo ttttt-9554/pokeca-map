@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-09T01:36:02.276862+00:00",
+  "collected_at": "2026-12-09T03:05:58.352178+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -30971,7 +30971,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/ckra2",
       "field_sources": {
@@ -31000,8 +31000,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 774,
-    "no_structured_details": 199
+    "parsed": 775,
+    "no_structured_details": 198
   },
   "field_counts": {
     "store_name": 565,
@@ -31018,12 +31018,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580033768159187187"
+      "1551580466266644552": "1580056419401605271"
     },
     "last_run": {
-      "checked_at": "2026-12-09T01:36:02.276862+00:00",
-      "new_urls": 1,
-      "original_urls": 972,
+      "checked_at": "2026-12-09T03:05:58.352178+00:00",
+      "new_urls": 0,
+      "original_urls": 973,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
