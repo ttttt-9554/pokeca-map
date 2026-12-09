@@ -35908,8 +35908,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/1ls4v": {
-          "checked_at": "2026-12-09T11:06:55.860110+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-09T17:24:43.632422+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -39627,8 +39627,8 @@
         },
         "https://livepocket.jp/e/1ls4v": {
           "detected_at": "2026-12-09T11:06:10.104187+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-09T11:06:55.860110+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-09T17:24:43.632422+00:00",
           "http_status": null
         }
       },
@@ -42300,6 +42300,11 @@
         "https://livepocket.jp/e/ckra2": {
           "attempts": 2,
           "last_attempt_at": "2026-12-09T13:51:29.668087+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/1ls4v": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-09T17:24:43.632422+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -51342,7 +51347,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-09T11:06:55.860110+00:00",
+          "checked_at": "2026-12-09T17:24:43.632422+00:00",
           "title_observed": "ポケモンカードゲーム 「30th CELEBRATION」再入荷分 抽選販売受付",
           "genre": "pokemon",
           "product_origin": "",
@@ -60229,7 +60234,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/1ls4v": {
-          "checked_at": "2026-12-09T11:06:55.860110+00:00",
+          "checked_at": "2026-12-09T17:24:43.632422+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
