@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-08T15:05:55.488092+00:00",
-  "unique_livepocket_urls": 972,
+  "collected_at": "2026-12-09T01:36:02.276862+00:00",
+  "unique_livepocket_urls": 973,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18734,7 +18734,34 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-08T15:05:58.352826+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/ckra2",
+      "discord_posted_at": "2026-12-09T01:30:05.133000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ckra2",
+      "event_title": "ポケモンカード「30th CELEBRATION」抽選販売",
+      "application_end_at": "2026-12-11T22:00:00+09:00",
+      "application_start_at": "2026-12-09T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "TSUTAYA17号北浦和店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "TSUTAYA17号北浦和店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカード「30th CELEBRATION」抽選販売",
+      "result_announcement_date": "2026-12-12",
+      "purchase_start_date": "2026-12-15",
+      "purchase_end_date": "2026-12-17",
+      "first_detected_at": "2026-12-09T01:36:08.927860+00:00"
     }
   ],
-  "updated_at": "2026-12-09T01:28:08.109042+00:00"
+  "updated_at": "2026-12-09T01:36:48.177197+00:00"
 }

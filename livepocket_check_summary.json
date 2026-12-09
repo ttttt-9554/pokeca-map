@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "last_run": {
-    "run_id": "48089308894",
-    "run_number": "7649",
-    "completed_process_at": "2026-12-08T15:06:30Z",
+    "run_id": "48206161812",
+    "run_number": "7713",
+    "completed_process_at": "2026-12-09T01:36:56Z",
     "mode": "automatic",
     "stats": {
       "new_attempted": 1,
@@ -14,8 +14,8 @@
       "retry_new_fields": 0,
       "retry_blocked": 0,
       "historical_attempted": 0,
-      "registered_urls": 972,
-      "deadlines_known": 933,
+      "registered_urls": 973,
+      "deadlines_known": 934,
       "store_lists_added": 1,
       "multi_store_urls": 37,
       "stores_from_pages": 1,
@@ -24,7 +24,7 @@
       "verified_products_added": 0,
       "verified_prefectures_added": 0,
       "deadline_missing": 39,
-      "map_matches": 331,
+      "map_matches": 332,
       "map_conflicts_skipped": 240,
       "title_recheck_attempted": 0,
       "title_recheck_titles_added": 0,
@@ -142,23 +142,23 @@
   },
   "daily_additions": {
     "date_jst": "2026-12-09",
-    "today": 1,
+    "today": 2,
     "yesterday": 4,
-    "last_7_days": 55,
-    "registered_total": 972,
+    "last_7_days": 56,
+    "registered_total": 973,
     "tracked_since_jst": "2026-10-17",
-    "as_of": "2026-12-08T15:06:30Z",
+    "as_of": "2026-12-09T01:36:56Z",
     "source": "v14_first_detected_urls"
   },
   "review_progress": {
     "ready": 4,
     "retry_wait": 0,
-    "completed": 45,
+    "completed": 46,
     "expired": 917,
     "removed": 3,
     "new_pending": 0,
     "quarantined": 3,
-    "total": 972,
+    "total": 973,
     "unresolved": 4,
     "missing_title": 0,
     "missing_store": 4,
@@ -168,6 +168,6 @@
     "next_batch_size": 4,
     "status": "ok",
     "source": "v21_65_manual_selector",
-    "as_of": "2026-12-08T15:06:32Z"
+    "as_of": "2026-12-09T01:36:57Z"
   }
 }
