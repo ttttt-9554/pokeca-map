@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-10T14:05:57.767524+00:00",
+  "collected_at": "2026-12-10T15:05:55.792207+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 980,
+  "unique_livepocket_urls": 981,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31225,7 +31225,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/ztcam",
       "field_sources": {
@@ -31248,33 +31248,69 @@
       "store_name": "TSUTAYA宇都宮竹林店",
       "prefecture": "栃木県",
       "result_announcement_date": "2026-12-14"
+    },
+    {
+      "url": "https://livepocket.jp/e/0qpeh",
+      "discord_message_id": "1580600006090690641",
+      "discord_posted_at": "2026-12-10T15:00:07.580000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 0時まとめ（期限・地域除外済）】\n\n🔁 再通知\n📍東京都\nMUGIWARA STORE HARAJUKU\n受付終了: 12/13 23:59（残り2日23時間）\nhttps://livepocket.jp/e/tfspo\n\n🔁 再通知\n📍東京都\n麦わらストア お台場店\n受付終了: 12/13 23:59（残り2日23時間）\nhttps://livepocket.jp/e/0qpeh\n\n🔁 再通知\n📍東京都\n麦わらストア 東京駅店\n受付終了: 12/13 23:59（残り2日23時間）\nhttps://livepocket.jp/e/0_vcb\n\n📍栃木県\nTSUTAYA宇都宮竹林店\n受付終了: 12/13 22:00（残り2日21時間）\nhttps://livepocket.jp/e/ztcam\n\n🔁 再通知\n📍福岡県\n麦わらストア 福岡店\n受付終了: 12/13 23:59（残り2日23時間）\nhttps://livepocket.jp/e/ah4gr",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/0qpeh",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア お台場店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "stores": [
+        {
+          "name": "麦わらストア お台場店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "麦わらストア お台場店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 780,
+    "parsed": 781,
     "no_structured_details": 200
   },
   "field_counts": {
-    "store_name": 572,
-    "prefecture": 507,
-    "event_title": 677,
+    "store_name": 573,
+    "prefecture": 508,
+    "event_title": 678,
     "event_date": 1,
     "product_name": 167,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 941,
-    "application_start_at": 937,
-    "stores_events": 572
+    "application_end_at": 942,
+    "application_start_at": 938,
+    "stores_events": 573
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580584896873762887"
+      "1551580466266644552": "1580600006090690641"
     },
     "last_run": {
-      "checked_at": "2026-12-10T14:05:57.767524+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-10T15:05:55.792207+00:00",
+      "new_urls": 1,
       "original_urls": 980,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -31714,7 +31750,8 @@
         "1580426370645889225": "2026-12-10T03:30:59.002975+00:00",
         "1580464128420487281": "2026-12-10T06:00:59.689134+00:00",
         "1580509416141230173": "2026-12-10T09:06:00.193122+00:00",
-        "1580562244587098173": "2026-12-10T12:36:01.916231+00:00"
+        "1580562244587098173": "2026-12-10T12:36:01.916231+00:00",
+        "1580600006090690641": "2026-12-10T15:06:00.916047+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36151,12 +36188,17 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ybodj": {
-          "checked_at": "2026-12-10T09:06:38.844112+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/ztcam": {
           "checked_at": "2026-12-10T12:36:38.459439+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/0qpeh": {
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
           "status": "checked_title_deadline",
           "http_status": null
         }
@@ -39905,14 +39947,20 @@
         },
         "https://livepocket.jp/e/ybodj": {
           "detected_at": "2026-12-10T09:06:01.647555+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-10T09:06:38.844112+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ztcam": {
           "detected_at": "2026-12-10T12:36:03.403072+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-10T12:36:38.459439+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/0qpeh": {
+          "detected_at": "2026-12-10T15:06:02.458033+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
           "http_status": null
         }
       },
@@ -42609,6 +42657,11 @@
         "https://livepocket.jp/e/0_vcb": {
           "attempts": 1,
           "last_attempt_at": "2026-12-10T12:06:56.068819+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ybodj": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T15:06:53.698862+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -51706,7 +51759,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-10T09:06:38.844112+00:00",
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
           "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 池袋店 カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -51719,6 +51772,17 @@
           "http_status": "",
           "checked_at": "2026-12-10T12:36:38.459439+00:00",
           "title_observed": "ワンピースカードゲーム スタートデッキ「砂漠の王女と海賊たち」",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/0qpeh": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
+          "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア お台場店 カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
@@ -60669,7 +60733,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ybodj": {
-          "checked_at": "2026-12-10T09:06:38.844112+00:00",
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -60683,6 +60747,19 @@
         },
         "https://livepocket.jp/e/ztcam": {
           "checked_at": "2026-12-10T12:36:38.459439+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/0qpeh": {
+          "checked_at": "2026-12-10T15:06:53.698862+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
