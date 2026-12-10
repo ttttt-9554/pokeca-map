@@ -36096,13 +36096,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ah4gr": {
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/90162": {
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/tfspo": {
@@ -39841,14 +39841,14 @@
         },
         "https://livepocket.jp/e/90162": {
           "detected_at": "2026-12-10T03:31:00.560301+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ah4gr": {
           "detected_at": "2026-12-10T03:31:00.560301+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/0_vcb": {
@@ -42543,6 +42543,16 @@
         "https://livepocket.jp/e/1ls4v": {
           "attempts": 2,
           "last_attempt_at": "2026-12-09T23:31:28.745818+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ah4gr": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T09:36:35.014140+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/90162": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T09:36:35.014140+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -51596,7 +51606,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
           "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -51607,7 +51617,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
           "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 渋谷本店 カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -60540,7 +60550,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ah4gr": {
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -60553,7 +60563,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/90162": {
-          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "checked_at": "2026-12-10T09:36:35.014140+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
