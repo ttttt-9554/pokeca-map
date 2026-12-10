@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-10T12:06:03.252656+00:00",
+  "collected_at": "2026-12-10T12:35:57.209638+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 979,
+  "unique_livepocket_urls": 980,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31214,33 +31214,67 @@
       "result_announcement_date": "2026-12-16",
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-26"
+    },
+    {
+      "url": "https://livepocket.jp/e/ztcam",
+      "discord_message_id": "1580562244587098173",
+      "discord_posted_at": "2026-12-10T12:30:04.536000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍栃木県\nTSUTAYA宇都宮竹林店\n受付終了: 12/13 22:00（残り3日0時間）\nhttps://livepocket.jp/e/ztcam",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ztcam",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ワンピースカードゲーム スタートデッキ「砂漠の王女と海賊たち」",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-10T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA宇都宮竹林店",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "TSUTAYA宇都宮竹林店",
+      "prefecture": "栃木県",
+      "result_announcement_date": "2026-12-14"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 780,
-    "no_structured_details": 199
+    "no_structured_details": 200
   },
   "field_counts": {
-    "store_name": 571,
-    "prefecture": 506,
-    "event_title": 676,
+    "store_name": 572,
+    "prefecture": 507,
+    "event_title": 677,
     "event_date": 1,
     "product_name": 167,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 940,
-    "application_start_at": 936,
-    "stores_events": 571
+    "application_end_at": 941,
+    "application_start_at": 937,
+    "stores_events": 572
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580554716637696140"
+      "1551580466266644552": "1580562244587098173"
     },
     "last_run": {
-      "checked_at": "2026-12-10T12:06:03.252656+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-10T12:35:57.209638+00:00",
+      "new_urls": 1,
       "original_urls": 979,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -31679,7 +31713,8 @@
         "1580177208771878964": "2026-12-09T11:06:08.969049+00:00",
         "1580426370645889225": "2026-12-10T03:30:59.002975+00:00",
         "1580464128420487281": "2026-12-10T06:00:59.689134+00:00",
-        "1580509416141230173": "2026-12-10T09:06:00.193122+00:00"
+        "1580509416141230173": "2026-12-10T09:06:00.193122+00:00",
+        "1580562244587098173": "2026-12-10T12:36:01.916231+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36119,6 +36154,11 @@
           "checked_at": "2026-12-10T09:06:38.844112+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/ztcam": {
+          "checked_at": "2026-12-10T12:36:38.459439+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -39867,6 +39907,12 @@
           "detected_at": "2026-12-10T09:06:01.647555+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-10T09:06:38.844112+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ztcam": {
+          "detected_at": "2026-12-10T12:36:03.403072+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T12:36:38.459439+00:00",
           "http_status": null
         }
       },
@@ -51666,6 +51712,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/ztcam": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-10T12:36:38.459439+00:00",
+          "title_observed": "ワンピースカードゲーム スタートデッキ「砂漠の王女と海賊たち」",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -60613,6 +60670,19 @@
         },
         "https://livepocket.jp/e/ybodj": {
           "checked_at": "2026-12-10T09:06:38.844112+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/ztcam": {
+          "checked_at": "2026-12-10T12:36:38.459439+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
