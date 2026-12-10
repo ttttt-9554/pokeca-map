@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-10T03:00:56.515913+00:00",
+  "collected_at": "2026-12-10T03:30:55.744253+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 974,
+  "unique_livepocket_urls": 976,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31034,33 +31034,105 @@
       "purchase_start_time": "10:30",
       "purchase_end_date": "2026-12-20",
       "purchase_end_time": "21:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/90162",
+      "discord_message_id": "1580426370645889225",
+      "discord_posted_at": "2026-12-10T03:30:09.664000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\n麦わらストア 渋谷本店\n受付終了: 12/11 00:00（残り11時間29分）\nhttps://livepocket.jp/e/90162\n\n📍福岡県\n麦わらストア 福岡店\n受付終了: 12/11 00:00（残り11時間29分）\nhttps://livepocket.jp/e/ah4gr",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/90162",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 渋谷本店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "stores": [
+        {
+          "name": "麦わらストア 渋谷本店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "麦わらストア 渋谷本店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26"
+    },
+    {
+      "url": "https://livepocket.jp/e/ah4gr",
+      "discord_message_id": "1580426370645889225",
+      "discord_posted_at": "2026-12-10T03:30:09.664000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\n麦わらストア 渋谷本店\n受付終了: 12/11 00:00（残り11時間29分）\nhttps://livepocket.jp/e/90162\n\n📍福岡県\n麦わらストア 福岡店\n受付終了: 12/11 00:00（残り11時間29分）\nhttps://livepocket.jp/e/ah4gr",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ah4gr",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "stores": [
+        {
+          "name": "麦わらストア 福岡店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "麦わらストア 福岡店",
+      "prefecture": "福岡県",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 776,
-    "no_structured_details": 198
+    "no_structured_details": 200
   },
   "field_counts": {
-    "store_name": 566,
-    "prefecture": 501,
-    "event_title": 671,
+    "store_name": 568,
+    "prefecture": 503,
+    "event_title": 673,
     "event_date": 1,
     "product_name": 167,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 935,
-    "application_start_at": 931,
-    "stores_events": 566
+    "application_end_at": 937,
+    "application_start_at": 933,
+    "stores_events": 568
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580418805597732995"
+      "1551580466266644552": "1580426370645889225"
     },
     "last_run": {
-      "checked_at": "2026-12-10T03:00:56.515913+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-10T03:30:55.744253+00:00",
+      "new_urls": 2,
       "original_urls": 974,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -31496,7 +31568,8 @@
         "1579860135428489277": "2026-12-08T14:05:59.981406+00:00",
         "1579875248587800641": "2026-12-08T15:05:57.188499+00:00",
         "1580033764787097711": "2026-12-09T01:36:07.678039+00:00",
-        "1580177208771878964": "2026-12-09T11:06:08.969049+00:00"
+        "1580177208771878964": "2026-12-09T11:06:08.969049+00:00",
+        "1580426370645889225": "2026-12-10T03:30:59.002975+00:00"
       },
       "checked_search_urls": {}
     },
@@ -35911,6 +35984,16 @@
           "checked_at": "2026-12-09T23:31:28.745818+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/ah4gr": {
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/90162": {
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -39629,6 +39712,18 @@
           "detected_at": "2026-12-09T11:06:10.104187+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-09T23:31:28.745818+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/90162": {
+          "detected_at": "2026-12-10T03:31:00.560301+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ah4gr": {
+          "detected_at": "2026-12-10T03:31:00.560301+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
           "http_status": null
         }
       },
@@ -51353,6 +51448,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/ah4gr": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/90162": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 渋谷本店 カードゲーム抽選販売受付",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -60235,6 +60352,32 @@
         },
         "https://livepocket.jp/e/1ls4v": {
           "checked_at": "2026-12-09T23:31:28.745818+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/ah4gr": {
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/90162": {
+          "checked_at": "2026-12-10T03:31:29.915809+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

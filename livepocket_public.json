@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-10T03:00:56.515913+00:00",
-  "unique_livepocket_urls": 974,
+  "collected_at": "2026-12-10T03:30:55.744253+00:00",
+  "unique_livepocket_urls": 976,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18786,7 +18786,55 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-09T11:06:10.104187+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/90162",
+      "discord_posted_at": "2026-12-10T03:30:09.664000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/90162",
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 渋谷本店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "麦わらストア 渋谷本店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "麦わらストア 渋谷本店",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 渋谷本店 カードゲーム抽選販売受付",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26",
+      "first_detected_at": "2026-12-10T03:31:00.560301+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/ah4gr",
+      "discord_posted_at": "2026-12-10T03:30:09.664000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ah4gr",
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "麦わらストア 福岡店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "麦わらストア 福岡店",
+      "prefecture": "福岡県",
+      "official_genre": "onepiece",
+      "official_event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26",
+      "first_detected_at": "2026-12-10T03:31:00.560301+00:00"
     }
   ],
-  "updated_at": "2026-12-10T03:21:04.800755+00:00"
+  "updated_at": "2026-12-10T03:31:29.915809+00:00"
 }
