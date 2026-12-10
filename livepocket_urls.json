@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-10T10:06:02.757628+00:00",
+  "collected_at": "2026-12-10T12:06:03.252656+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -31189,7 +31189,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/ybodj",
       "field_sources": {
@@ -31218,8 +31218,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 779,
-    "no_structured_details": 200
+    "parsed": 780,
+    "no_structured_details": 199
   },
   "field_counts": {
     "store_name": 571,
@@ -31236,10 +31236,10 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580524483943473162"
+      "1551580466266644552": "1580554716637696140"
     },
     "last_run": {
-      "checked_at": "2026-12-10T10:06:02.757628+00:00",
+      "checked_at": "2026-12-10T12:06:03.252656+00:00",
       "new_urls": 0,
       "original_urls": 979,
       "suspect_legacy_store_names": 0,
@@ -36106,13 +36106,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/tfspo": {
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/0_vcb": {
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/ybodj": {
@@ -39853,14 +39853,14 @@
         },
         "https://livepocket.jp/e/0_vcb": {
           "detected_at": "2026-12-10T06:01:01.098029+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/tfspo": {
           "detected_at": "2026-12-10T06:01:01.098029+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ybodj": {
@@ -42553,6 +42553,16 @@
         "https://livepocket.jp/e/90162": {
           "attempts": 1,
           "last_attempt_at": "2026-12-10T09:36:35.014140+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/tfspo": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T12:06:56.068819+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/0_vcb": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T12:06:56.068819+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -51628,7 +51638,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
           "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】MUGIWARA STORE HARAJUKU カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -51639,7 +51649,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
           "title_observed": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 東京駅店 カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -60576,7 +60586,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/tfspo": {
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -60589,7 +60599,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/0_vcb": {
-          "checked_at": "2026-12-10T06:01:32.602457+00:00",
+          "checked_at": "2026-12-10T12:06:56.068819+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
