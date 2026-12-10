@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-10T05:00:55.349070+00:00",
-  "unique_livepocket_urls": 976,
+  "collected_at": "2026-12-10T06:00:56.170308+00:00",
+  "unique_livepocket_urls": 978,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18830,7 +18830,55 @@
       "purchase_end_date": "2026-12-26",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-10T03:31:00.560301+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/tfspo",
+      "discord_posted_at": "2026-12-10T06:00:11.819000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/tfspo",
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】MUGIWARA STORE HARAJUKU カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "MUGIWARA STORE HARAJUKU",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "MUGIWARA STORE HARAJUKU",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】MUGIWARA STORE HARAJUKU カードゲーム抽選販売受付",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26",
+      "first_detected_at": "2026-12-10T06:01:01.098029+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/0_vcb",
+      "discord_posted_at": "2026-12-10T06:00:11.819000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/0_vcb",
+      "event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 東京駅店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-11T00:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "麦わらストア 東京駅店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "麦わらストア 東京駅店",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア 東京駅店 カードゲーム抽選販売受付",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-26",
+      "first_detected_at": "2026-12-10T06:01:01.098029+00:00"
     }
   ],
-  "updated_at": "2026-12-10T05:51:10.586523+00:00"
+  "updated_at": "2026-12-10T06:01:32.602457+00:00"
 }
