@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-11T03:05:54.975444+00:00",
+  "collected_at": "2026-12-11T03:15:58.126969+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 986,
+  "unique_livepocket_urls": 987,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31491,34 +31491,70 @@
       "result_announcement_date": "2026-12-14",
       "purchase_start_date": "2026-12-18",
       "purchase_end_date": "2026-12-18"
+    },
+    {
+      "url": "https://livepocket.jp/e/dmed6",
+      "discord_message_id": "1580783193475387483",
+      "discord_posted_at": "2026-12-11T03:08:02.856000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍栃木県\nTSUTAYA Trading Card 宇都宮インターパークビレッジ\n受付終了: 12/14 19:30（残り3日7時間）\nhttps://livepocket.jp/e/dmed6",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/dmed6",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "PMMEGA『スタートデッキ100 バトルコレクション』抽選販売受付",
+      "application_end_at": "2026-12-14T19:30:00+09:00",
+      "application_start_at": "2026-12-11T08:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+      "prefecture": "栃木県",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 784,
-    "no_structured_details": 202
+    "no_structured_details": 203
   },
   "field_counts": {
-    "store_name": 578,
-    "prefecture": 512,
-    "event_title": 683,
+    "store_name": 579,
+    "prefecture": 513,
+    "event_title": 684,
     "event_date": 1,
-    "product_name": 168,
+    "product_name": 169,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 947,
-    "application_start_at": 943,
-    "stores_events": 578
+    "application_end_at": 948,
+    "application_start_at": 944,
+    "stores_events": 579
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580781229375234089"
+      "1551580466266644552": "1580783193475387483"
     },
     "last_run": {
-      "checked_at": "2026-12-11T03:05:54.975444+00:00",
-      "new_urls": 2,
-      "original_urls": 984,
+      "checked_at": "2026-12-11T03:15:58.126969+00:00",
+      "new_urls": 1,
+      "original_urls": 986,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -31961,7 +31997,8 @@
         "1580600006090690641": "2026-12-10T15:06:00.916047+00:00",
         "1580743430223568948": "2026-12-11T00:35:59.259965+00:00",
         "1580758551813423116": "2026-12-11T01:36:05.631461+00:00",
-        "1580781229375234089": "2026-12-11T03:05:58.975901+00:00"
+        "1580781229375234089": "2026-12-11T03:05:58.975901+00:00",
+        "1580783193475387483": "2026-12-11T03:16:01.362784+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36436,6 +36473,11 @@
           "checked_at": "2026-12-11T03:06:28.885164+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/dmed6": {
+          "checked_at": "2026-12-11T03:16:31.181449+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -40226,6 +40268,12 @@
           "detected_at": "2026-12-11T03:06:00.192814+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/dmed6": {
+          "detected_at": "2026-12-11T03:16:02.733352+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-11T03:16:31.181449+00:00",
           "http_status": null
         }
       },
@@ -52117,6 +52165,17 @@
           "product_origin": "v21_9_official_title_quoted_tcg_product",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/dmed6": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-11T03:16:31.181449+00:00",
+          "title_observed": "PMMEGA『スタートデッキ100 バトルコレクション』抽選販売受付",
+          "genre": "",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -61155,6 +61214,19 @@
         },
         "https://livepocket.jp/e/k26v4": {
           "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/dmed6": {
+          "checked_at": "2026-12-11T03:16:31.181449+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

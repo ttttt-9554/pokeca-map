@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-11T03:05:54.975444+00:00",
-  "unique_livepocket_urls": 986,
+  "collected_at": "2026-12-11T03:15:58.126969+00:00",
+  "unique_livepocket_urls": 987,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19042,59 +19042,81 @@
     },
     {
       "url": "https://livepocket.jp/e/oiaub",
-      "discord_posted_at": "2026-12-11T03:00:14.578000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/oiaub",
+      "store_name": "古本市場蓮田店",
+      "prefecture": "埼玉県",
       "event_title": "【古本市場蓮田店】ポケカ抽選販売(30th CELEBRATION 9種セット)",
-      "application_end_at": "2026-12-13T22:00:00+09:00",
       "application_start_at": "2026-12-11T10:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "discord_posted_at": "2026-12-11T03:00:14.578000+00:00",
       "stores": [
         {
           "name": "古本市場蓮田店",
           "prefecture": "埼玉県"
         }
       ],
-      "store_name": "古本市場蓮田店",
-      "prefecture": "埼玉県",
-      "pokemon_map_match": "30th CELEBRATION",
-      "pokemon_map_type": "pack",
-      "pokemon_map_evidence": "event_title",
-      "official_genre": "pokemon",
-      "official_event_title": "【古本市場蓮田店】ポケカ抽選販売(30th CELEBRATION 9種セット)",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/oiaub",
       "result_announcement_date": "2026-12-16",
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-20",
+      "review_category": "pokemon",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-11T03:06:00.192814+00:00"
     },
     {
       "url": "https://livepocket.jp/e/k26v4",
-      "discord_posted_at": "2026-12-11T03:00:14.578000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/k26v4",
+      "store_name": "TSUTAYA籠原店",
+      "prefecture": "埼玉県",
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION",
       "event_title": "再入荷『ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』 抽選販売受付",
-      "application_end_at": "2026-12-13T21:00:00+09:00",
       "application_start_at": "2026-12-11T09:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-13T21:00:00+09:00",
+      "discord_posted_at": "2026-12-11T03:00:14.578000+00:00",
       "stores": [
         {
           "name": "TSUTAYA籠原店",
           "prefecture": "埼玉県"
         }
       ],
-      "store_name": "TSUTAYA籠原店",
-      "prefecture": "埼玉県",
-      "pokemon_map_match": "30th CELEBRATION",
-      "pokemon_map_type": "pack",
-      "pokemon_map_evidence": "event_title",
-      "product_name": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION",
-      "official_genre": "pokemon",
-      "official_event_title": "再入荷『ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』 抽選販売受付",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/k26v4",
       "result_announcement_date": "2026-12-14",
       "purchase_start_date": "2026-12-18",
       "purchase_end_date": "2026-12-18",
+      "review_category": "pokemon",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-11T03:06:00.192814+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/dmed6",
+      "discord_posted_at": "2026-12-11T03:08:02.856000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/dmed6",
+      "event_title": "PMMEGA『スタートデッキ100 バトルコレクション』抽選販売受付",
+      "application_end_at": "2026-12-14T19:30:00+09:00",
+      "application_start_at": "2026-12-11T08:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+      "prefecture": "栃木県",
+      "review_category": "pokemon",
+      "pokemon_map_match": "スタートデッキ100 バトルコレクション",
+      "pokemon_map_type": "deck",
+      "pokemon_map_evidence": "event_title",
+      "official_event_title": "PMMEGA『スタートデッキ100 バトルコレクション』抽選販売受付",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20",
+      "first_detected_at": "2026-12-11T03:16:02.733352+00:00"
     }
   ],
-  "updated_at": "2026-12-11T03:06:28.885164+00:00"
+  "updated_at": "2026-12-11T03:16:31.181449+00:00"
 }
