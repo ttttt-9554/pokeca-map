@@ -36522,7 +36522,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/pevgw": {
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -36557,8 +36557,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/gqfm9": {
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -40325,7 +40325,7 @@
         "https://livepocket.jp/e/pevgw": {
           "detected_at": "2026-12-11T00:36:00.794613+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/8-k8cwdvyh": {
@@ -40366,8 +40366,8 @@
         },
         "https://livepocket.jp/e/gqfm9": {
           "detected_at": "2026-12-11T06:36:01.823041+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "http_status": null
         }
       },
@@ -43082,8 +43082,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/pevgw": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-11T06:36:30.632376+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-11T12:46:39.890134+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/dniyj": {
@@ -43104,6 +43104,11 @@
         "https://livepocket.jp/e/pwl09": {
           "attempts": 1,
           "last_attempt_at": "2026-12-11T11:28:09.135470+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/gqfm9": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-11T12:46:39.890134+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -52234,7 +52239,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "title_observed": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」(再販分)抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -52311,7 +52316,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "title_observed": "ワンピースカードゲーム スタートデッキ「バロックワークス」",
           "genre": "onepiece",
           "product_origin": "",
@@ -61302,7 +61307,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/pevgw": {
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -61393,7 +61398,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/gqfm9": {
-          "checked_at": "2026-12-11T06:36:30.632376+00:00",
+          "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
