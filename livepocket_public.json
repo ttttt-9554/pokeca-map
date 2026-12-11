@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-11T00:35:56.229036+00:00",
-  "unique_livepocket_urls": 982,
+  "collected_at": "2026-12-11T01:35:55.493864+00:00",
+  "unique_livepocket_urls": 984,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -18963,7 +18963,90 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-11T00:36:00.794613+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/dniyj",
+      "discord_posted_at": "2026-12-11T01:30:07.826000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/dniyj",
+      "event_title": "【ふるいちイオンモール船橋店】ポケカ抽選販売（30th CELEBRATION）",
+      "application_end_at": "2026-12-11T21:00:00+09:00",
+      "application_start_at": "2026-12-11T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール船橋店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール船橋店",
+      "prefecture": "千葉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいちイオンモール船橋店】ポケカ抽選販売（30th CELEBRATION）",
+      "result_announcement_date": "2026-12-14",
+      "purchase_start_date": "2026-12-17",
+      "purchase_end_date": "2026-12-20",
+      "first_detected_at": "2026-12-11T01:36:07.021403+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/8-k8cwdvyh",
+      "discord_posted_at": "2026-12-11T01:30:07.826000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/8-k8cwdvyh",
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION / ストームエメラルダ 抽選販売",
+      "application_end_at": "2026-12-13T23:59:00+09:00",
+      "application_start_at": "2026-12-02T16:35:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "イトーヨーカドー大和鶴間店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ蘇我店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ亀有店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーららぽーと横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ西新井店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ北砂店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ橋本店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー グランツリー武蔵小杉店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "イトーヨーカドー大和鶴間店",
+      "prefecture": "",
+      "product_name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION / ストームエメラルダ",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "product_name",
+      "official_genre": "pokemon",
+      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION / ストームエメラルダ 抽選販売",
+      "first_detected_at": "2026-12-11T01:36:07.021403+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     }
   ],
-  "updated_at": "2026-12-11T01:26:00.899854+00:00"
+  "updated_at": "2026-12-11T01:36:50.004018+00:00"
 }
