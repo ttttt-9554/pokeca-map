@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-10T22:36:03.812226+00:00",
+  "collected_at": "2026-12-11T00:35:56.229036+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 981,
+  "unique_livepocket_urls": 982,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31284,33 +31284,69 @@
       "result_announcement_date": "2026-12-16",
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-26"
+    },
+    {
+      "url": "https://livepocket.jp/e/pevgw",
+      "discord_message_id": "1580743430223568948",
+      "discord_posted_at": "2026-12-11T00:30:02.558000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍福島県\nブックエース小名浜住吉店\n受付終了: 12/13 22:00（残り2日12時間）\nhttps://livepocket.jp/e/pevgw",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/pevgw",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」(再販分)抽選販売",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-11T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "ブックエース小名浜住吉店",
+          "prefecture": "福島県"
+        }
+      ],
+      "store_name": "ブックエース小名浜住吉店",
+      "prefecture": "福島県",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 781,
-    "no_structured_details": 200
+    "no_structured_details": 201
   },
   "field_counts": {
-    "store_name": 573,
-    "prefecture": 508,
-    "event_title": 678,
+    "store_name": 574,
+    "prefecture": 509,
+    "event_title": 679,
     "event_date": 1,
     "product_name": 167,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 942,
-    "application_start_at": 938,
-    "stores_events": 573
+    "application_end_at": 943,
+    "application_start_at": 939,
+    "stores_events": 574
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580713238310555798"
+      "1551580466266644552": "1580743430223568948"
     },
     "last_run": {
-      "checked_at": "2026-12-10T22:36:03.812226+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-11T00:35:56.229036+00:00",
+      "new_urls": 1,
       "original_urls": 981,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -31751,7 +31787,8 @@
         "1580464128420487281": "2026-12-10T06:00:59.689134+00:00",
         "1580509416141230173": "2026-12-10T09:06:00.193122+00:00",
         "1580562244587098173": "2026-12-10T12:36:01.916231+00:00",
-        "1580600006090690641": "2026-12-10T15:06:00.916047+00:00"
+        "1580600006090690641": "2026-12-10T15:06:00.916047+00:00",
+        "1580743430223568948": "2026-12-11T00:35:59.259965+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36201,6 +36238,11 @@
           "checked_at": "2026-12-10T21:17:04.118170+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/pevgw": {
+          "checked_at": "2026-12-11T00:36:28.232715+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -39961,6 +40003,12 @@
           "detected_at": "2026-12-10T15:06:02.458033+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-10T21:17:04.118170+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/pevgw": {
+          "detected_at": "2026-12-11T00:36:00.794613+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-11T00:36:28.232715+00:00",
           "http_status": null
         }
       },
@@ -51797,6 +51845,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/pevgw": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-11T00:36:28.232715+00:00",
+          "title_observed": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」(再販分)抽選販売",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -60770,6 +60829,19 @@
         },
         "https://livepocket.jp/e/0qpeh": {
           "checked_at": "2026-12-10T21:17:04.118170+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/pevgw": {
+          "checked_at": "2026-12-11T00:36:28.232715+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
