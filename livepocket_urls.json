@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-11T15:05:56.153383+00:00",
+  "collected_at": "2026-12-11T18:35:56.504879+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 989,
+  "unique_livepocket_urls": 990,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31597,33 +31597,69 @@
       "store_name": "TSUTAYA宇都宮竹林店",
       "prefecture": "栃木県",
       "result_announcement_date": "2026-12-14"
+    },
+    {
+      "url": "https://livepocket.jp/e/6s-nq",
+      "discord_message_id": "1581015377217978469",
+      "discord_posted_at": "2026-12-11T18:30:39.774000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\nTSUTAYABOOKSTOREそよら成田ニュータウン\n受付終了: 12/13 22:00（残り1日18時間）\nhttps://livepocket.jp/e/6s-nq",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/6s-nq",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ワンピースカードゲーム ブースター 各１種ずつ応募可",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-11T21:51:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYABOOKSTOREそよら成田ニュータウン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "TSUTAYABOOKSTOREそよら成田ニュータウン",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 789,
-    "no_structured_details": 200
+    "no_structured_details": 201
   },
   "field_counts": {
-    "store_name": 581,
-    "prefecture": 515,
-    "event_title": 686,
+    "store_name": 582,
+    "prefecture": 516,
+    "event_title": 687,
     "event_date": 1,
     "product_name": 169,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 950,
-    "application_start_at": 946,
-    "stores_events": 581
+    "application_end_at": 951,
+    "application_start_at": 947,
+    "stores_events": 582
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580962433424560312"
+      "1551580466266644552": "1581015377217978469"
     },
     "last_run": {
-      "checked_at": "2026-12-11T15:05:56.153383+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-11T18:35:56.504879+00:00",
+      "new_urls": 1,
       "original_urls": 989,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -32070,7 +32106,8 @@
         "1580781229375234089": "2026-12-11T03:05:58.975901+00:00",
         "1580783193475387483": "2026-12-11T03:16:01.362784+00:00",
         "1580813888633438319": "2026-12-11T05:16:03.666021+00:00",
-        "1580834026309161000": "2026-12-11T06:36:00.376150+00:00"
+        "1580834026309161000": "2026-12-11T06:36:00.376150+00:00",
+        "1581015377217978469": "2026-12-11T18:35:59.879801+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36560,6 +36597,11 @@
           "checked_at": "2026-12-11T12:46:39.890134+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/6s-nq": {
+          "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -40368,6 +40410,12 @@
           "detected_at": "2026-12-11T06:36:01.823041+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-11T12:46:39.890134+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/6s-nq": {
+          "detected_at": "2026-12-11T18:36:01.251398+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-11T18:36:32.482381+00:00",
           "http_status": null
         }
       },
@@ -52322,6 +52370,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/6s-nq": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "title_observed": "ワンピースカードゲーム ブースター 各１種ずつ応募可",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -61399,6 +61458,19 @@
         },
         "https://livepocket.jp/e/gqfm9": {
           "checked_at": "2026-12-11T12:46:39.890134+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/6s-nq": {
+          "checked_at": "2026-12-11T18:36:32.482381+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
