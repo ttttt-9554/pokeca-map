@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-11T01:35:55.493864+00:00",
+  "collected_at": "2026-12-11T03:05:54.975444+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 984,
+  "unique_livepocket_urls": 986,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31295,7 +31295,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/pevgw",
       "field_sources": {
@@ -31331,7 +31331,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/dniyj",
       "field_sources": {
@@ -31367,7 +31367,7 @@
       "product_name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION / ストームエメラルダ",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/8-k8cwdvyh",
       "field_sources": {
@@ -31418,34 +31418,107 @@
       ],
       "store_name": "イトーヨーカドー大和鶴間店",
       "prefecture": ""
+    },
+    {
+      "url": "https://livepocket.jp/e/oiaub",
+      "discord_message_id": "1580781229375234089",
+      "discord_posted_at": "2026-12-11T03:00:14.578000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 12時まとめ】\n\n📍千葉県\nふるいちイオンモール船橋店\n受付終了: 12/11 21:00（残り8時間59分）\nhttps://livepocket.jp/e/dniyj\n\n📍埼玉県\n古本市場蓮田店\n受付終了: 12/13 22:00（残り2日9時間）\nhttps://livepocket.jp/e/oiaub\n\n📍埼玉県\nTSUTAYA籠原店\n受付終了: 12/13 21:15（残り2日9時間）\nhttps://livepocket.jp/e/k26v4\n\n📍福島県\nブックエース小名浜住吉店\n受付終了: 12/13 22:00（残り2日9時間）\nhttps://livepocket.jp/e/pevgw\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/13 23:59（残り2日11時間）\nhttps://livepocket.jp/e/8-k8cwdvyh",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/oiaub",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場蓮田店】ポケカ抽選販売(30th CELEBRATION 9種セット)",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-11T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場蓮田店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場蓮田店",
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20"
+    },
+    {
+      "url": "https://livepocket.jp/e/k26v4",
+      "discord_message_id": "1580781229375234089",
+      "discord_posted_at": "2026-12-11T03:00:14.578000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 12時まとめ】\n\n📍千葉県\nふるいちイオンモール船橋店\n受付終了: 12/11 21:00（残り8時間59分）\nhttps://livepocket.jp/e/dniyj\n\n📍埼玉県\n古本市場蓮田店\n受付終了: 12/13 22:00（残り2日9時間）\nhttps://livepocket.jp/e/oiaub\n\n📍埼玉県\nTSUTAYA籠原店\n受付終了: 12/13 21:15（残り2日9時間）\nhttps://livepocket.jp/e/k26v4\n\n📍福島県\nブックエース小名浜住吉店\n受付終了: 12/13 22:00（残り2日9時間）\nhttps://livepocket.jp/e/pevgw\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/13 23:59（残り2日11時間）\nhttps://livepocket.jp/e/8-k8cwdvyh",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/k26v4",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "product_name": "v21_9_official_title_quoted_tcg_product",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "再入荷『ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』 抽選販売受付",
+      "application_end_at": "2026-12-13T21:00:00+09:00",
+      "application_start_at": "2026-12-11T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA籠原店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "TSUTAYA籠原店",
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-14",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-18"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 781,
-    "no_structured_details": 203
+    "parsed": 784,
+    "no_structured_details": 202
   },
   "field_counts": {
-    "store_name": 576,
-    "prefecture": 510,
-    "event_title": 681,
+    "store_name": 578,
+    "prefecture": 512,
+    "event_title": 683,
     "event_date": 1,
     "product_name": 168,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 945,
-    "application_start_at": 941,
-    "stores_events": 576
+    "application_end_at": 947,
+    "application_start_at": 943,
+    "stores_events": 578
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1580758555810734080"
+      "1551580466266644552": "1580781229375234089"
     },
     "last_run": {
-      "checked_at": "2026-12-11T01:35:55.493864+00:00",
+      "checked_at": "2026-12-11T03:05:54.975444+00:00",
       "new_urls": 2,
-      "original_urls": 982,
+      "original_urls": 984,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -31887,7 +31960,8 @@
         "1580562244587098173": "2026-12-10T12:36:01.916231+00:00",
         "1580600006090690641": "2026-12-10T15:06:00.916047+00:00",
         "1580743430223568948": "2026-12-11T00:35:59.259965+00:00",
-        "1580758551813423116": "2026-12-11T01:36:05.631461+00:00"
+        "1580758551813423116": "2026-12-11T01:36:05.631461+00:00",
+        "1580781229375234089": "2026-12-11T03:05:58.975901+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36352,6 +36426,16 @@
           "checked_at": "2026-12-11T01:36:36.960117+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/oiaub": {
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/k26v4": {
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -40130,6 +40214,18 @@
           "detected_at": "2026-12-11T01:36:07.021403+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-11T01:36:36.960117+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/k26v4": {
+          "detected_at": "2026-12-11T03:06:00.192814+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/oiaub": {
+          "detected_at": "2026-12-11T03:06:00.192814+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
           "http_status": null
         }
       },
@@ -51999,6 +52095,28 @@
           "product_origin": "v20_uniform_multi_shop_tickets",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/oiaub": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "title_observed": "【古本市場蓮田店】ポケカ抽選販売(30th CELEBRATION 9種セット)",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/k26v4": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "title_observed": "再入荷『ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」』 抽選販売受付",
+          "genre": "pokemon",
+          "product_origin": "v21_9_official_title_quoted_tcg_product",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -61011,6 +61129,32 @@
         },
         "https://livepocket.jp/e/8-k8cwdvyh": {
           "checked_at": "2026-12-11T01:36:36.960117+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/oiaub": {
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/k26v4": {
+          "checked_at": "2026-12-11T03:06:28.885164+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
