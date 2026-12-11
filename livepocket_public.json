@@ -18937,6 +18937,8 @@
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-26",
       "review_category": "onepiece",
+      "official_genre": "onepiece",
+      "official_event_title": "【ONE PIECEカードゲーム スタートデッキ(全2種)】麦わらストア お台場店 カードゲーム抽選販売受付",
       "first_detected_at": "2026-12-10T15:06:02.458033+00:00"
     },
     {
@@ -19093,30 +19095,29 @@
     },
     {
       "url": "https://livepocket.jp/e/dmed6",
-      "discord_posted_at": "2026-12-11T03:08:02.856000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/dmed6",
+      "store_name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+      "prefecture": "栃木県",
       "event_title": "PMMEGA『スタートデッキ100 バトルコレクション』抽選販売受付",
-      "application_end_at": "2026-12-14T19:30:00+09:00",
       "application_start_at": "2026-12-11T08:00:00+09:00",
+      "application_end_at": "2026-12-14T19:30:00+09:00",
+      "discord_posted_at": "2026-12-11T03:08:02.856000+00:00",
       "stores": [
         {
           "name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
           "prefecture": "栃木県"
         }
       ],
-      "store_name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
-      "prefecture": "栃木県",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/dmed6",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20",
       "review_category": "pokemon",
       "pokemon_map_match": "スタートデッキ100 バトルコレクション",
       "pokemon_map_type": "deck",
       "pokemon_map_evidence": "event_title",
-      "official_event_title": "PMMEGA『スタートデッキ100 バトルコレクション』抽選販売受付",
-      "result_announcement_date": "2026-12-15",
-      "purchase_start_date": "2026-12-18",
-      "purchase_end_date": "2026-12-20",
       "first_detected_at": "2026-12-11T03:16:02.733352+00:00"
     }
   ],
-  "updated_at": "2026-12-11T03:16:31.181449+00:00"
+  "updated_at": "2026-12-11T03:26:48.039394+00:00"
 }
