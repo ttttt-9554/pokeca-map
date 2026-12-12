@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-12T03:00:56.142452+00:00",
+  "collected_at": "2026-12-12T03:28:59.189875+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 994,
+  "unique_livepocket_urls": 995,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31776,33 +31776,69 @@
       "prefecture": "千葉県",
       "result_announcement_date": "2026-12-15",
       "purchase_start_date": "2026-12-18"
+    },
+    {
+      "url": "https://livepocket.jp/e/rozoj",
+      "discord_message_id": "1581150312549327013",
+      "discord_posted_at": "2026-12-12T03:26:50.864000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "TSUTAYAインパ\n30th celebration\n\nhttps://livepocket.jp/e/rozoj",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/rozoj",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "PMMEGA 拡張パック『30th CELEBRATION』抽選販売受付",
+      "application_end_at": "2026-12-14T19:30:00+09:00",
+      "application_start_at": "2026-12-10T15:54:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "TSUTAYA Trading Card 宇都宮インターパークビレッジ",
+      "prefecture": "栃木県",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 794,
-    "no_structured_details": 200
+    "no_structured_details": 201
   },
   "field_counts": {
-    "store_name": 586,
-    "prefecture": 520,
-    "event_title": 691,
+    "store_name": 587,
+    "prefecture": 521,
+    "event_title": 692,
     "event_date": 1,
     "product_name": 169,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 955,
-    "application_start_at": 951,
-    "stores_events": 586
+    "application_end_at": 956,
+    "application_start_at": 952,
+    "stores_events": 587
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581143583472230483"
+      "1551580466266644552": "1581150312549327013"
     },
     "last_run": {
-      "checked_at": "2026-12-12T03:00:56.142452+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-12T03:28:59.189875+00:00",
+      "new_urls": 1,
       "original_urls": 994,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -32254,7 +32290,8 @@
         "1581101027531165706": "2026-12-12T00:20:57.539078+00:00",
         "1581103564044898455": "2026-12-12T00:30:59.714087+00:00",
         "1581106553426284564": "2026-12-12T00:40:58.710199+00:00",
-        "1581112130315354194": "2026-12-12T01:00:58.783765+00:00"
+        "1581112130315354194": "2026-12-12T01:00:58.783765+00:00",
+        "1581150312549327013": "2026-12-12T03:29:00.411525+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36769,6 +36806,11 @@
           "checked_at": "2026-12-12T01:01:24.306716+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/rozoj": {
+          "checked_at": "2026-12-12T03:29:26.850970+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -40607,6 +40649,12 @@
           "detected_at": "2026-12-12T01:00:59.928161+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-12T01:01:24.306716+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/rozoj": {
+          "detected_at": "2026-12-12T03:29:01.419656+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T03:29:26.850970+00:00",
           "http_status": null
         }
       },
@@ -52621,6 +52669,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/rozoj": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-12T03:29:26.850970+00:00",
+          "title_observed": "PMMEGA 拡張パック『30th CELEBRATION』抽選販売受付",
+          "genre": "",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -61763,6 +61822,19 @@
         },
         "https://livepocket.jp/e/xry3d": {
           "checked_at": "2026-12-12T01:01:24.306716+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/rozoj": {
+          "checked_at": "2026-12-12T03:29:26.850970+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
