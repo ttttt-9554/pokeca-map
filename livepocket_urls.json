@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T01:00:55.008186+00:00",
+  "collected_at": "2026-12-12T03:00:56.142452+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -31608,7 +31608,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/6s-nq",
       "field_sources": {
@@ -31644,7 +31644,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/rjg-s",
       "field_sources": {
@@ -31680,7 +31680,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/jgn_g",
       "field_sources": {
@@ -31716,7 +31716,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/vbaf0",
       "field_sources": {
@@ -31752,7 +31752,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/xry3d",
       "field_sources": {
@@ -31780,8 +31780,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 789,
-    "no_structured_details": 205
+    "parsed": 794,
+    "no_structured_details": 200
   },
   "field_counts": {
     "store_name": 586,
@@ -31798,12 +31798,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581112130315354194"
+      "1551580466266644552": "1581143583472230483"
     },
     "last_run": {
-      "checked_at": "2026-12-12T01:00:55.008186+00:00",
-      "new_urls": 1,
-      "original_urls": 993,
+      "checked_at": "2026-12-12T03:00:56.142452+00:00",
+      "new_urls": 0,
+      "original_urls": 994,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
