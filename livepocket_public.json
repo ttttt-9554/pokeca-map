@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-12T11:00:56.437287+00:00",
-  "unique_livepocket_urls": 1004,
+  "collected_at": "2026-12-12T12:01:00.521219+00:00",
+  "unique_livepocket_urls": 1005,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19524,7 +19524,33 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-12T11:01:00.957343+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/kzwga",
+      "discord_posted_at": "2026-12-12T12:00:13.833000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/kzwga",
+      "event_title": "ポケモンカード『30thセレブレーションセット』抽選販売について",
+      "application_end_at": "2026-12-13T20:00:00+09:00",
+      "application_start_at": "2026-12-13T11:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "新宿マルイアネックス3階 FEWMANY",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "新宿マルイアネックス3階 FEWMANY",
+      "prefecture": "東京都",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカード『30thセレブレーションセット』抽選販売について",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-20",
+      "purchase_start_time": "10:30",
+      "purchase_end_date": "2026-12-20",
+      "purchase_end_time": "20:00",
+      "first_detected_at": "2026-12-12T12:01:06.985819+00:00"
     }
   ],
-  "updated_at": "2026-12-12T11:51:08.947525+00:00"
+  "updated_at": "2026-12-12T12:01:34.958048+00:00"
 }
