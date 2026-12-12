@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-12T12:20:56.548588+00:00",
+  "collected_at": "2026-12-12T14:01:02.795477+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1006,
+  "unique_livepocket_urls": 1007,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32205,34 +32205,70 @@
       "prefecture": "埼玉県",
       "purchase_start_date": "2026-12-18",
       "purchase_end_date": "2026-12-20"
+    },
+    {
+      "url": "https://livepocket.jp/e/y0wka",
+      "discord_message_id": "1581307433341423687",
+      "discord_posted_at": "2026-12-12T13:51:11.380000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/14 23:59（残り2日1時間）\nhttps://livepocket.jp/e/y0wka",
+      "details_source": null,
+      "product_name": "ドラゴンボールカードゲームFusionWorld",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/y0wka",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World「BRIGHTNES OF HOPE」購入券 抽選",
+      "application_end_at": "2026-12-14T23:59:00+09:00",
+      "application_start_at": "2026-12-12T10:00:00+09:00",
+      "store_name": "キデイランドららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランドららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-18",
+      "result_announcement_time": "18:00"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 801,
-    "no_structured_details": 205
+    "no_structured_details": 206
   },
   "field_counts": {
-    "store_name": 598,
-    "prefecture": 532,
-    "event_title": 703,
+    "store_name": 599,
+    "prefecture": 533,
+    "event_title": 704,
     "event_date": 1,
-    "product_name": 169,
+    "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 967,
-    "application_start_at": 963,
-    "stores_events": 598
+    "application_end_at": 968,
+    "application_start_at": 964,
+    "stores_events": 599
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581283489796333568"
+      "1551580466266644552": "1581307433341423687"
     },
     "last_run": {
-      "checked_at": "2026-12-12T12:20:56.548588+00:00",
+      "checked_at": "2026-12-12T14:01:02.795477+00:00",
       "new_urls": 1,
-      "original_urls": 1005,
+      "original_urls": 1006,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -32689,7 +32725,8 @@
         "1581247557194092645": "2026-12-12T10:01:05.464222+00:00",
         "1581262362483359764": "2026-12-12T11:00:59.758432+00:00",
         "1581279509565415597": "2026-12-12T12:01:04.772178+00:00",
-        "1581283489796333568": "2026-12-12T12:21:02.041318+00:00"
+        "1581283489796333568": "2026-12-12T12:21:02.041318+00:00",
+        "1581307433341423687": "2026-12-12T14:01:07.617657+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37264,6 +37301,11 @@
           "checked_at": "2026-12-12T12:21:34.387237+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/y0wka": {
+          "checked_at": "2026-12-12T14:01:51.217118+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
         }
       }
     },
@@ -41174,6 +41216,12 @@
           "detected_at": "2026-12-12T12:21:03.735512+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-12T12:21:34.387237+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/y0wka": {
+          "detected_at": "2026-12-12T14:01:08.762626+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-12T14:01:51.217118+00:00",
           "http_status": null
         }
       },
@@ -53345,6 +53393,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/y0wka": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-12T14:01:51.217118+00:00",
+          "title_observed": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World「BRIGHTNES OF HOPE」購入券 抽選",
+          "genre": "",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -62643,6 +62702,19 @@
         },
         "https://livepocket.jp/e/vuh12": {
           "checked_at": "2026-12-12T12:21:34.387237+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/y0wka": {
+          "checked_at": "2026-12-12T14:01:51.217118+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
