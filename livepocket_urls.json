@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-11T23:20:55.314635+00:00",
+  "collected_at": "2026-12-12T00:20:55.453870+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 990,
+  "unique_livepocket_urls": 991,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31633,33 +31633,69 @@
       "result_announcement_date": "2026-12-16",
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-20"
+    },
+    {
+      "url": "https://livepocket.jp/e/rjg-s",
+      "discord_message_id": "1581101027531165706",
+      "discord_posted_at": "2026-12-12T00:11:00.400000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍福岡県\nTSUTAYA積文館書店八女店\n受付終了: 12/13 22:45（残り1日13時間）\nhttps://livepocket.jp/e/rjg-s",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/rjg-s",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "「30th CELEBRATION」抽選販売受付",
+      "application_end_at": "2026-12-13T22:45:00+09:00",
+      "application_start_at": "2026-12-12T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA積文館書店八女店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "TSUTAYA積文館書店八女店",
+      "prefecture": "福岡県",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-27"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 789,
-    "no_structured_details": 201
+    "no_structured_details": 202
   },
   "field_counts": {
-    "store_name": 582,
-    "prefecture": 516,
-    "event_title": 687,
+    "store_name": 583,
+    "prefecture": 517,
+    "event_title": 688,
     "event_date": 1,
     "product_name": 169,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 951,
-    "application_start_at": 947,
-    "stores_events": 582
+    "application_end_at": 952,
+    "application_start_at": 948,
+    "stores_events": 583
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581088105245577239"
+      "1551580466266644552": "1581101027531165706"
     },
     "last_run": {
-      "checked_at": "2026-12-11T23:20:55.314635+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-12T00:20:55.453870+00:00",
+      "new_urls": 1,
       "original_urls": 990,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -32107,7 +32143,8 @@
         "1580783193475387483": "2026-12-11T03:16:01.362784+00:00",
         "1580813888633438319": "2026-12-11T05:16:03.666021+00:00",
         "1580834026309161000": "2026-12-11T06:36:00.376150+00:00",
-        "1581015377217978469": "2026-12-11T18:35:59.879801+00:00"
+        "1581015377217978469": "2026-12-11T18:35:59.879801+00:00",
+        "1581101027531165706": "2026-12-12T00:20:57.539078+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36602,6 +36639,11 @@
           "checked_at": "2026-12-11T18:36:32.482381+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/rjg-s": {
+          "checked_at": "2026-12-12T00:21:31.037203+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -40416,6 +40458,12 @@
           "detected_at": "2026-12-11T18:36:01.251398+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/rjg-s": {
+          "detected_at": "2026-12-12T00:20:59.088265+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T00:21:31.037203+00:00",
           "http_status": null
         }
       },
@@ -52381,6 +52429,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/rjg-s": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-12T00:21:31.037203+00:00",
+          "title_observed": "「30th CELEBRATION」抽選販売受付",
+          "genre": "",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -61471,6 +61530,19 @@
         },
         "https://livepocket.jp/e/6s-nq": {
           "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/rjg-s": {
+          "checked_at": "2026-12-12T00:21:31.037203+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
