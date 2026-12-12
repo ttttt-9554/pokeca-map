@@ -1,24 +1,24 @@
 {
   "schema_version": 1,
   "last_run": {
-    "run_id": "48982893075",
-    "run_number": "8220",
-    "completed_process_at": "2026-12-12T14:01:59Z",
+    "run_id": "48988786581",
+    "run_number": "8226",
+    "completed_process_at": "2026-12-12T15:01:13Z",
     "mode": "automatic",
     "stats": {
-      "new_attempted": 1,
-      "new_titles_added": 1,
-      "new_products_added": 1,
-      "new_stores_added": 1,
+      "new_attempted": 0,
+      "new_titles_added": 0,
+      "new_products_added": 0,
+      "new_stores_added": 0,
       "retry_attempted": 0,
       "retry_new_fields": 0,
       "retry_blocked": 0,
       "historical_attempted": 0,
       "registered_urls": 1007,
       "deadlines_known": 968,
-      "store_lists_added": 1,
+      "store_lists_added": 0,
       "multi_store_urls": 38,
-      "stores_from_pages": 1,
+      "stores_from_pages": 0,
       "stores_from_discord": 0,
       "ticket_products_added": 0,
       "verified_products_added": 0,
@@ -42,14 +42,14 @@
       "manual_verified_title_conflicts": 0
     },
     "updates": {
-      "title_updated": 1,
-      "product_updated": 1,
-      "deadline_updated": 1,
-      "store_updated": 8,
+      "title_updated": 0,
+      "product_updated": 0,
+      "deadline_updated": 0,
+      "store_updated": 7,
       "genre_updated": 28,
       "new_urls": 0
     },
-    "page_check_attempts": 1,
+    "page_check_attempts": 0,
     "manual_page_check_attempts": 0
   },
   "last_manual": {
@@ -141,13 +141,13 @@
     "manual_page_check_attempts": 4
   },
   "daily_additions": {
-    "date_jst": "2026-12-12",
-    "today": 18,
-    "yesterday": 9,
-    "last_7_days": 51,
+    "date_jst": "2026-12-13",
+    "today": 0,
+    "yesterday": 18,
+    "last_7_days": 44,
     "registered_total": 1007,
     "tracked_since_jst": "2026-10-17",
-    "as_of": "2026-12-12T14:01:59Z",
+    "as_of": "2026-12-12T15:01:13Z",
     "source": "v14_first_detected_urls"
   },
   "review_progress": {
@@ -168,6 +168,6 @@
     "next_batch_size": 4,
     "status": "ok",
     "source": "v21_65_manual_selector",
-    "as_of": "2026-12-12T14:02:01Z"
+    "as_of": "2026-12-12T15:01:15Z"
   }
 }

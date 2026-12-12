@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-12T14:01:02.795477+00:00",
+  "collected_at": "2026-12-12T15:00:56.554220+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -32181,7 +32181,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/vuh12",
       "field_sources": {
@@ -32216,7 +32216,7 @@
       "product_name": "ドラゴンボールカードゲームFusionWorld",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/y0wka",
       "field_sources": {
@@ -32245,8 +32245,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 801,
-    "no_structured_details": 206
+    "parsed": 803,
+    "no_structured_details": 204
   },
   "field_counts": {
     "store_name": 599,
@@ -32263,12 +32263,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581307433341423687"
+      "1551580466266644552": "1581324823454421043"
     },
     "last_run": {
-      "checked_at": "2026-12-12T14:01:02.795477+00:00",
-      "new_urls": 1,
-      "original_urls": 1006,
+      "checked_at": "2026-12-12T15:00:56.554220+00:00",
+      "new_urls": 0,
+      "original_urls": 1007,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
