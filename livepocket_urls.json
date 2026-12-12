@@ -36803,8 +36803,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/xry3d": {
-          "checked_at": "2026-12-12T01:01:24.306716+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T07:11:27.606244+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/rozoj": {
@@ -40647,8 +40647,8 @@
         },
         "https://livepocket.jp/e/xry3d": {
           "detected_at": "2026-12-12T01:00:59.928161+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-12T01:01:24.306716+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-12T07:11:27.606244+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/rozoj": {
@@ -43416,6 +43416,11 @@
         "https://livepocket.jp/e/vbaf0": {
           "attempts": 1,
           "last_attempt_at": "2026-12-12T06:51:39.195056+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/xry3d": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-12T07:11:27.606244+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -52678,7 +52683,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-12T01:01:24.306716+00:00",
+          "checked_at": "2026-12-12T07:11:27.606244+00:00",
           "title_observed": "（再入荷分）ポケモン『30thCELEBRATION』抽選販売",
           "genre": "",
           "product_origin": "",
@@ -61836,7 +61841,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/xry3d": {
-          "checked_at": "2026-12-12T01:01:24.306716+00:00",
+          "checked_at": "2026-12-12T07:11:27.606244+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
