@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-12T12:01:00.521219+00:00",
-  "unique_livepocket_urls": 1005,
+  "collected_at": "2026-12-12T12:20:56.548588+00:00",
+  "unique_livepocket_urls": 1006,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19548,7 +19548,33 @@
       "purchase_end_time": "20:00",
       "review_category": "pokemon",
       "first_detected_at": "2026-12-12T12:01:06.985819+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/vuh12",
+      "discord_posted_at": "2026-12-12T12:16:02.794000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/vuh12",
+      "event_title": "【ふるいち八潮中央店】ポケカ店頭抽選販売(30th CELEBRATION)",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-12T20:38:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいち八潮中央店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "ふるいち八潮中央店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいち八潮中央店】ポケカ店頭抽選販売(30th CELEBRATION)",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20",
+      "first_detected_at": "2026-12-12T12:21:03.735512+00:00"
     }
   ],
-  "updated_at": "2026-12-12T12:11:02.750031+00:00"
+  "updated_at": "2026-12-12T12:21:34.387237+00:00"
 }

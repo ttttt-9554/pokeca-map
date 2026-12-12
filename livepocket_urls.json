@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-12T12:01:00.521219+00:00",
+  "collected_at": "2026-12-12T12:20:56.548588+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1005,
+  "unique_livepocket_urls": 1006,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32170,34 +32170,69 @@
       "purchase_start_time": "10:30",
       "purchase_end_date": "2026-12-20",
       "purchase_end_time": "20:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/vuh12",
+      "discord_message_id": "1581283489796333568",
+      "discord_posted_at": "2026-12-12T12:16:02.794000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\nふるいち八潮中央店\n受付終了: 12/13 22:00（残り1日0時間）\nhttps://livepocket.jp/e/vuh12",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/vuh12",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいち八潮中央店】ポケカ店頭抽選販売(30th CELEBRATION)",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-12T20:38:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいち八潮中央店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "ふるいち八潮中央店",
+      "prefecture": "埼玉県",
+      "purchase_start_date": "2026-12-18",
+      "purchase_end_date": "2026-12-20"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 801,
-    "no_structured_details": 204
+    "no_structured_details": 205
   },
   "field_counts": {
-    "store_name": 597,
-    "prefecture": 531,
-    "event_title": 702,
+    "store_name": 598,
+    "prefecture": 532,
+    "event_title": 703,
     "event_date": 1,
     "product_name": 169,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 966,
-    "application_start_at": 962,
-    "stores_events": 597
+    "application_end_at": 967,
+    "application_start_at": 963,
+    "stores_events": 598
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581279509565415597"
+      "1551580466266644552": "1581283489796333568"
     },
     "last_run": {
-      "checked_at": "2026-12-12T12:01:00.521219+00:00",
+      "checked_at": "2026-12-12T12:20:56.548588+00:00",
       "new_urls": 1,
-      "original_urls": 1004,
+      "original_urls": 1005,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -32653,7 +32688,8 @@
         "1581246539278458953": "2026-12-12T09:50:59.315747+00:00",
         "1581247557194092645": "2026-12-12T10:01:05.464222+00:00",
         "1581262362483359764": "2026-12-12T11:00:59.758432+00:00",
-        "1581279509565415597": "2026-12-12T12:01:04.772178+00:00"
+        "1581279509565415597": "2026-12-12T12:01:04.772178+00:00",
+        "1581283489796333568": "2026-12-12T12:21:02.041318+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37223,6 +37259,11 @@
           "checked_at": "2026-12-12T12:01:34.958048+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/vuh12": {
+          "checked_at": "2026-12-12T12:21:34.387237+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -41127,6 +41168,12 @@
           "detected_at": "2026-12-12T12:01:06.985819+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-12T12:01:34.958048+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/vuh12": {
+          "detected_at": "2026-12-12T12:21:03.735512+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T12:21:34.387237+00:00",
           "http_status": null
         }
       },
@@ -53287,6 +53334,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/vuh12": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-12T12:21:34.387237+00:00",
+          "title_observed": "【ふるいち八潮中央店】ポケカ店頭抽選販売(30th CELEBRATION)",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -62572,6 +62630,19 @@
         },
         "https://livepocket.jp/e/kzwga": {
           "checked_at": "2026-12-12T12:01:34.958048+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/vuh12": {
+          "checked_at": "2026-12-12T12:21:34.387237+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
