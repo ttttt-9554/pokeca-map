@@ -19181,8 +19181,6 @@
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-20",
       "review_category": "onepiece",
-      "official_genre": "onepiece",
-      "official_event_title": "ワンピースカードゲーム ブースター 各１種ずつ応募可",
       "first_detected_at": "2026-12-11T18:36:01.251398+00:00"
     },
     {
@@ -19237,31 +19235,29 @@
     },
     {
       "url": "https://livepocket.jp/e/vbaf0",
-      "discord_posted_at": "2026-12-12T00:32:57.876000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/vbaf0",
+      "store_name": "トレカエース春日部店",
+      "prefecture": "埼玉県",
       "event_title": "【再販④】ポケモンカードゲーム MEGA 拡張パック 『30th CELEBRATION』抽選販売受付",
-      "application_end_at": "2026-12-13T23:00:00+09:00",
       "application_start_at": "2026-12-12T09:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-13T23:00:00+09:00",
+      "discord_posted_at": "2026-12-12T00:32:57.876000+00:00",
       "stores": [
         {
           "name": "トレカエース春日部店",
           "prefecture": "埼玉県"
         }
       ],
-      "store_name": "トレカエース春日部店",
-      "prefecture": "埼玉県",
-      "pokemon_map_match": "30th CELEBRATION",
-      "pokemon_map_type": "pack",
-      "pokemon_map_evidence": "event_title",
-      "official_genre": "pokemon",
-      "official_event_title": "【再販④】ポケモンカードゲーム MEGA 拡張パック 『30th CELEBRATION』抽選販売受付",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/vbaf0",
       "result_announcement_date": "2026-12-14",
       "purchase_start_date": "2026-12-17",
       "purchase_end_date": "2026-12-18",
+      "review_category": "pokemon",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-12T00:41:00.186035+00:00"
     }
   ],
-  "updated_at": "2026-12-12T00:41:29.146286+00:00"
+  "updated_at": "2026-12-12T00:51:02.415139+00:00"
 }
