@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-12T00:20:55.453870+00:00",
-  "unique_livepocket_urls": 991,
+  "collected_at": "2026-12-12T00:30:56.263368+00:00",
+  "unique_livepocket_urls": 992,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19185,30 +19185,56 @@
     },
     {
       "url": "https://livepocket.jp/e/rjg-s",
-      "discord_posted_at": "2026-12-12T00:11:00.400000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/rjg-s",
+      "store_name": "TSUTAYA積文館書店八女店",
+      "prefecture": "福岡県",
       "event_title": "「30th CELEBRATION」抽選販売受付",
-      "application_end_at": "2026-12-13T22:45:00+09:00",
       "application_start_at": "2026-12-12T09:00:00+09:00",
+      "application_end_at": "2026-12-13T22:45:00+09:00",
+      "discord_posted_at": "2026-12-12T00:11:00.400000+00:00",
       "stores": [
         {
           "name": "TSUTAYA積文館書店八女店",
           "prefecture": "福岡県"
         }
       ],
-      "store_name": "TSUTAYA積文館書店八女店",
-      "prefecture": "福岡県",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/rjg-s",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-27",
       "review_category": "pokemon",
       "pokemon_map_match": "30th CELEBRATION",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
-      "official_event_title": "「30th CELEBRATION」抽選販売受付",
-      "result_announcement_date": "2026-12-23",
-      "purchase_start_date": "2026-12-26",
-      "purchase_end_date": "2026-12-27",
       "first_detected_at": "2026-12-12T00:20:59.088265+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/jgn_g",
+      "discord_posted_at": "2026-12-12T00:21:05.152000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/jgn_g",
+      "event_title": "再販分抽選 拡張パック「30th CELEBRATION」 ポケモンカードゲーム",
+      "application_end_at": "2026-12-13T22:00:00+09:00",
+      "application_start_at": "2026-12-12T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ブックエース上荒川店",
+          "prefecture": "福島県"
+        }
+      ],
+      "store_name": "ブックエース上荒川店",
+      "prefecture": "福島県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "再販分抽選 拡張パック「30th CELEBRATION」 ポケモンカードゲーム",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20",
+      "first_detected_at": "2026-12-12T00:31:01.265440+00:00"
     }
   ],
-  "updated_at": "2026-12-12T00:21:31.037203+00:00"
+  "updated_at": "2026-12-12T00:31:30.916327+00:00"
 }
