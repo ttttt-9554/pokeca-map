@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-12T00:30:56.263368+00:00",
+  "collected_at": "2026-12-12T00:40:55.222932+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 992,
+  "unique_livepocket_urls": 993,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -31705,34 +31705,70 @@
       "result_announcement_date": "2026-12-16",
       "purchase_start_date": "2026-12-19",
       "purchase_end_date": "2026-12-20"
+    },
+    {
+      "url": "https://livepocket.jp/e/vbaf0",
+      "discord_message_id": "1581106553426284564",
+      "discord_posted_at": "2026-12-12T00:32:57.876000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\nトレカエース春日部店\n受付終了: 12/13 23:00（残り1日13時間）\nhttps://livepocket.jp/e/vbaf0",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/vbaf0",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【再販④】ポケモンカードゲーム MEGA 拡張パック 『30th CELEBRATION』抽選販売受付",
+      "application_end_at": "2026-12-13T23:00:00+09:00",
+      "application_start_at": "2026-12-12T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "トレカエース春日部店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "トレカエース春日部店",
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-14",
+      "purchase_start_date": "2026-12-17",
+      "purchase_end_date": "2026-12-18"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 789,
-    "no_structured_details": 203
+    "no_structured_details": 204
   },
   "field_counts": {
-    "store_name": 584,
-    "prefecture": 518,
-    "event_title": 689,
+    "store_name": 585,
+    "prefecture": 519,
+    "event_title": 690,
     "event_date": 1,
     "product_name": 169,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 953,
-    "application_start_at": 949,
-    "stores_events": 584
+    "application_end_at": 954,
+    "application_start_at": 950,
+    "stores_events": 585
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581103564044898455"
+      "1551580466266644552": "1581106553426284564"
     },
     "last_run": {
-      "checked_at": "2026-12-12T00:30:56.263368+00:00",
+      "checked_at": "2026-12-12T00:40:55.222932+00:00",
       "new_urls": 1,
-      "original_urls": 991,
+      "original_urls": 992,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -32181,7 +32217,8 @@
         "1580834026309161000": "2026-12-11T06:36:00.376150+00:00",
         "1581015377217978469": "2026-12-11T18:35:59.879801+00:00",
         "1581101027531165706": "2026-12-12T00:20:57.539078+00:00",
-        "1581103564044898455": "2026-12-12T00:30:59.714087+00:00"
+        "1581103564044898455": "2026-12-12T00:30:59.714087+00:00",
+        "1581106553426284564": "2026-12-12T00:40:58.710199+00:00"
       },
       "checked_search_urls": {}
     },
@@ -36673,8 +36710,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/6s-nq": {
-          "checked_at": "2026-12-11T18:36:32.482381+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/rjg-s": {
@@ -36684,6 +36721,11 @@
         },
         "https://livepocket.jp/e/jgn_g": {
           "checked_at": "2026-12-12T00:31:30.916327+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/vbaf0": {
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
           "status": "checked_title_deadline",
           "http_status": null
         }
@@ -40498,8 +40540,8 @@
         },
         "https://livepocket.jp/e/6s-nq": {
           "detected_at": "2026-12-11T18:36:01.251398+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/rjg-s": {
@@ -40512,6 +40554,12 @@
           "detected_at": "2026-12-12T00:31:01.265440+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-12T00:31:30.916327+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/vbaf0": {
+          "detected_at": "2026-12-12T00:41:00.186035+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
           "http_status": null
         }
       },
@@ -43253,6 +43301,11 @@
         "https://livepocket.jp/e/gqfm9": {
           "attempts": 2,
           "last_attempt_at": "2026-12-11T18:57:09.038696+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/6s-nq": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-12T00:41:29.146286+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -52471,7 +52524,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
           "title_observed": "ワンピースカードゲーム ブースター 各１種ずつ応募可",
           "genre": "onepiece",
           "product_origin": "",
@@ -52495,6 +52548,17 @@
           "http_status": "",
           "checked_at": "2026-12-12T00:31:30.916327+00:00",
           "title_observed": "再販分抽選 拡張パック「30th CELEBRATION」 ポケモンカードゲーム",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/vbaf0": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
+          "title_observed": "【再販④】ポケモンカードゲーム MEGA 拡張パック 『30th CELEBRATION』抽選販売受付",
           "genre": "pokemon",
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
@@ -61588,7 +61652,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/6s-nq": {
-          "checked_at": "2026-12-11T18:36:32.482381+00:00",
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -61615,6 +61679,19 @@
         },
         "https://livepocket.jp/e/jgn_g": {
           "checked_at": "2026-12-12T00:31:30.916327+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/vbaf0": {
+          "checked_at": "2026-12-12T00:41:29.146286+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
