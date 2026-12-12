@@ -37268,13 +37268,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ajvfo": {
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/3ma7z": {
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/3g24f": {
@@ -37283,8 +37283,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/cz6rf": {
-          "checked_at": "2026-12-12T10:01:47.804794+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/79fgh": {
@@ -41160,14 +41160,14 @@
         },
         "https://livepocket.jp/e/3ma7z": {
           "detected_at": "2026-12-12T09:51:00.744048+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ajvfo": {
           "detected_at": "2026-12-12T09:51:00.744048+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/dworq": {
@@ -41196,8 +41196,8 @@
         },
         "https://livepocket.jp/e/cz6rf": {
           "detected_at": "2026-12-12T10:01:06.711824+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-12T10:01:47.804794+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/79fgh": {
@@ -44008,6 +44008,21 @@
         "https://livepocket.jp/e/g76ar": {
           "attempts": 1,
           "last_attempt_at": "2026-12-12T16:01:22.254703+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/cz6rf": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-12T16:12:00.036081+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ajvfo": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-12T16:12:00.036081+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/3ma7z": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-12T16:12:00.036081+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -53336,7 +53351,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "title_observed": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -53347,7 +53362,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "title_observed": "(再入荷分）ポケモン ハドウシーカー抽選販売",
           "genre": "",
           "product_origin": "",
@@ -53369,7 +53384,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-12T10:01:47.804794+00:00",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "title_observed": "【イオンモール福岡店】ポケモンカードMEGA拡張「30th CELEBRATION」抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -62638,7 +62653,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ajvfo": {
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -62651,7 +62666,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/3ma7z": {
-          "checked_at": "2026-12-12T09:51:42.979979+00:00",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -62677,7 +62692,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/cz6rf": {
-          "checked_at": "2026-12-12T10:01:47.804794+00:00",
+          "checked_at": "2026-12-12T16:12:00.036081+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
