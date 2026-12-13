@@ -37466,13 +37466,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/sk93u": {
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/tkeel": {
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -41406,14 +41406,14 @@
         },
         "https://livepocket.jp/e/tkeel": {
           "detected_at": "2026-12-13T13:41:01.108607+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/sk93u": {
           "detected_at": "2026-12-13T13:41:01.108607+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
           "http_status": null
         }
       },
@@ -44245,6 +44245,16 @@
         "https://livepocket.jp/e/xo5nm": {
           "attempts": 1,
           "last_attempt_at": "2026-12-13T19:21:39.143751+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/tkeel": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-13T19:51:46.172625+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/sk93u": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-13T19:51:46.172625+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -53683,7 +53693,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
           "title_observed": "【抽選】ワンピースカードゲーム スタートデッキ【バロックワークス】",
           "genre": "onepiece",
           "product_origin": "",
@@ -53694,7 +53704,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
           "title_observed": "【抽選】ワンピースカードゲーム スタートデッキ【砂漠の王女と海賊たち】",
           "genre": "onepiece",
           "product_origin": "",
@@ -63049,7 +63059,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/sk93u": {
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -63062,7 +63072,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/tkeel": {
-          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "checked_at": "2026-12-13T19:51:46.172625+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
