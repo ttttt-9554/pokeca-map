@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-13T13:10:54.856201+00:00",
+  "collected_at": "2026-12-13T13:40:56.028819+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1009,
+  "unique_livepocket_urls": 1011,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32313,34 +32313,106 @@
       "result_announcement_date": "2026-12-21",
       "purchase_start_date": "2026-12-25",
       "purchase_end_date": "2026-12-27"
+    },
+    {
+      "url": "https://livepocket.jp/e/sk93u",
+      "discord_message_id": "1581666009385799680",
+      "discord_posted_at": "2026-12-13T13:36:02.571000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\nCARDWINGS八王子駅前店\n受付終了: 12/15 23:59（残り2日1時間）\nhttps://livepocket.jp/e/sk93u",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/sk93u",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【抽選】ワンピースカードゲーム スタートデッキ【バロックワークス】",
+      "application_end_at": "2026-12-15T23:59:00+09:00",
+      "application_start_at": "2026-12-13T14:00:00+09:00",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20"
+    },
+    {
+      "url": "https://livepocket.jp/e/tkeel",
+      "discord_message_id": "1581665496510504983",
+      "discord_posted_at": "2026-12-13T13:34:00.292000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\nCARDWINGS八王子駅前店\n受付終了: 12/15 23:59（残り2日1時間）\nhttps://livepocket.jp/e/tkeel",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/tkeel",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【抽選】ワンピースカードゲーム スタートデッキ【砂漠の王女と海賊たち】",
+      "application_end_at": "2026-12-15T23:59:00+09:00",
+      "application_start_at": "2026-12-13T14:00:00+09:00",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 804,
-    "no_structured_details": 205
+    "no_structured_details": 207
   },
   "field_counts": {
-    "store_name": 601,
-    "prefecture": 535,
-    "event_title": 706,
+    "store_name": 603,
+    "prefecture": 537,
+    "event_title": 708,
     "event_date": 1,
     "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 970,
-    "application_start_at": 966,
-    "stores_events": 601
+    "application_end_at": 972,
+    "application_start_at": 968,
+    "stores_events": 603
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581659209085231156"
+      "1551580466266644552": "1581666009385799680"
     },
     "last_run": {
-      "checked_at": "2026-12-13T13:10:54.856201+00:00",
-      "new_urls": 1,
-      "original_urls": 1008,
+      "checked_at": "2026-12-13T13:40:56.028819+00:00",
+      "new_urls": 2,
+      "original_urls": 1009,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -32800,7 +32872,9 @@
         "1581283489796333568": "2026-12-12T12:21:02.041318+00:00",
         "1581307433341423687": "2026-12-12T14:01:07.617657+00:00",
         "1581621972888981514": "2026-12-13T10:41:11.273694+00:00",
-        "1581659209085231156": "2026-12-13T13:10:58.757783+00:00"
+        "1581659209085231156": "2026-12-13T13:10:58.757783+00:00",
+        "1581666009385799680": "2026-12-13T13:40:59.190396+00:00",
+        "1581665496510504983": "2026-12-13T13:40:59.190396+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37390,6 +37464,16 @@
           "checked_at": "2026-12-13T13:11:35.926680+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/sk93u": {
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/tkeel": {
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -41318,6 +41402,18 @@
           "detected_at": "2026-12-13T13:11:00.270414+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-13T13:11:35.926680+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/tkeel": {
+          "detected_at": "2026-12-13T13:41:01.108607+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/sk93u": {
+          "detected_at": "2026-12-13T13:41:01.108607+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
           "http_status": null
         }
       },
@@ -53572,6 +53668,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/sk93u": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "title_observed": "【抽選】ワンピースカードゲーム スタートデッキ【バロックワークス】",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/tkeel": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "title_observed": "【抽選】ワンピースカードゲーム スタートデッキ【砂漠の王女と海賊たち】",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -62909,6 +63027,32 @@
         },
         "https://livepocket.jp/e/xo5nm": {
           "checked_at": "2026-12-13T13:11:35.926680+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/sk93u": {
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/tkeel": {
+          "checked_at": "2026-12-13T13:41:30.965420+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
