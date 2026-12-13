@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-13T13:40:56.028819+00:00",
-  "unique_livepocket_urls": 1011,
+  "collected_at": "2026-12-13T23:40:56.606415+00:00",
+  "unique_livepocket_urls": 1012,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19684,7 +19684,29 @@
       "purchase_end_date": "2026-12-20",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-13T13:41:01.108607+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/n0pjo",
+      "discord_posted_at": "2026-12-13T23:40:02.011000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/n0pjo",
+      "event_title": "【抽選】デュエルマスターズ 【逆札篇 第４弾 邪神vs邪神Ⅲ ～ピース・オブ・ジ・アビス～】",
+      "application_end_at": "2026-12-15T23:59:00+09:00",
+      "application_start_at": "2026-12-13T14:00:00+09:00",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "official_event_title": "【抽選】デュエルマスターズ 【逆札篇 第４弾 邪神vs邪神Ⅲ ～ピース・オブ・ジ・アビス～】",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20",
+      "first_detected_at": "2026-12-13T23:41:01.504013+00:00"
     }
   ],
-  "updated_at": "2026-12-13T23:31:01.969235+00:00"
+  "updated_at": "2026-12-13T23:41:30.192206+00:00"
 }
