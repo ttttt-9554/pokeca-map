@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-13T09:00:55.932392+00:00",
-  "unique_livepocket_urls": 1007,
+  "collected_at": "2026-12-13T10:41:04.601064+00:00",
+  "unique_livepocket_urls": 1008,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19593,7 +19593,31 @@
       "result_announcement_date": "2026-12-18",
       "result_announcement_time": "18:00",
       "first_detected_at": "2026-12-12T14:01:08.762626+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/i714l",
+      "discord_posted_at": "2026-12-13T10:41:03.452000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/i714l",
+      "event_title": "【抽選】Yu-Gi-Oh!【THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX】",
+      "application_end_at": "2026-12-15T23:59:00+09:00",
+      "application_start_at": "2026-12-13T14:00:00+09:00",
+      "review_category": "yugioh",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "official_genre": "yugioh",
+      "official_event_title": "【抽選】Yu-Gi-Oh!【THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX】",
+      "result_announcement_date": "2026-12-15",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-20",
+      "first_detected_at": "2026-12-13T10:41:12.469294+00:00"
     }
   ],
-  "updated_at": "2026-12-13T10:31:18.889217+00:00"
+  "updated_at": "2026-12-13T10:41:55.759241+00:00"
 }
