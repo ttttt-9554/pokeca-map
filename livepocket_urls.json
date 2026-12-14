@@ -37754,8 +37754,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ow2uj": {
-          "checked_at": "2026-12-14T05:31:29.295171+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-14T11:36:21.867748+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/yedvu": {
@@ -41735,8 +41735,8 @@
         },
         "https://livepocket.jp/e/ow2uj": {
           "detected_at": "2026-12-14T05:31:01.910680+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-14T05:31:29.295171+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-14T11:36:21.867748+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/4b7oy": {
@@ -44610,6 +44610,11 @@
         "https://livepocket.jp/e/ktha0": {
           "attempts": 1,
           "last_attempt_at": "2026-12-14T11:06:55.419107+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ow2uj": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-14T11:36:21.867748+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -54114,7 +54119,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-14T05:31:29.295171+00:00",
+          "checked_at": "2026-12-14T11:36:21.867748+00:00",
           "title_observed": "BIGMAGIC 池袋店 初売り入場事前抽選",
           "genre": "",
           "product_origin": "",
@@ -63569,7 +63574,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ow2uj": {
-          "checked_at": "2026-12-14T05:31:29.295171+00:00",
+          "checked_at": "2026-12-14T11:36:21.867748+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
