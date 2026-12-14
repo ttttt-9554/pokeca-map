@@ -37749,8 +37749,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ktha0": {
-          "checked_at": "2026-12-14T05:01:22.686019+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-14T11:06:55.419107+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/ow2uj": {
@@ -41729,8 +41729,8 @@
         },
         "https://livepocket.jp/e/ktha0": {
           "detected_at": "2026-12-14T05:00:58.026699+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-14T05:01:22.686019+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-14T11:06:55.419107+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ow2uj": {
@@ -44605,6 +44605,11 @@
         "https://livepocket.jp/e/87icg": {
           "attempts": 1,
           "last_attempt_at": "2026-12-14T08:41:33.439271+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ktha0": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-14T11:06:55.419107+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -54098,7 +54103,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-14T05:01:22.686019+00:00",
+          "checked_at": "2026-12-14T11:06:55.419107+00:00",
           "title_observed": "ポケモンカードゲーム スタートデッキ100 抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -63551,7 +63556,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ktha0": {
-          "checked_at": "2026-12-14T05:01:22.686019+00:00",
+          "checked_at": "2026-12-14T11:06:55.419107+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
