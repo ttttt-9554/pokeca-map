@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-14T12:05:55.582781+00:00",
+  "collected_at": "2026-12-14T13:05:56.803449+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1018,
+  "unique_livepocket_urls": 1019,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32637,33 +32637,67 @@
       "purchase_start_date": "2026-12-21",
       "purchase_end_date": "2026-12-27",
       "purchase_end_time": "21:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/2cyxf",
+      "discord_message_id": "1582019525006598295",
+      "discord_posted_at": "2026-12-14T13:00:47.263000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\n文教堂行徳店\n受付終了: 12/15 20:30（残り22時間29分）\nhttps://livepocket.jp/e/2cyxf",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/2cyxf",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+      "application_end_at": "2026-12-15T20:30:00+09:00",
+      "application_start_at": "2026-12-01T17:22:00+09:00",
+      "stores": [
+        {
+          "name": "文教堂行徳店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "文教堂行徳店",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2026-12-18"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 812,
-    "no_structured_details": 206
+    "no_structured_details": 207
   },
   "field_counts": {
-    "store_name": 610,
-    "prefecture": 544,
-    "event_title": 715,
+    "store_name": 611,
+    "prefecture": 545,
+    "event_title": 716,
     "event_date": 1,
     "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 979,
-    "application_start_at": 975,
-    "stores_events": 610
+    "application_end_at": 980,
+    "application_start_at": 976,
+    "stores_events": 611
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582004281756745748"
+      "1551580466266644552": "1582019525006598295"
     },
     "last_run": {
-      "checked_at": "2026-12-14T12:05:55.582781+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-14T13:05:56.803449+00:00",
+      "new_urls": 1,
       "original_urls": 1018,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -33132,7 +33166,8 @@
         "1581858557379350551": "2026-12-14T02:31:01.540172+00:00",
         "1581897560338202746": "2026-12-14T05:00:56.718025+00:00",
         "1581905629428326450": "2026-12-14T05:31:00.351790+00:00",
-        "1581984877480517774": "2026-12-14T10:50:58.182734+00:00"
+        "1581984877480517774": "2026-12-14T10:50:58.182734+00:00",
+        "1582019525006598295": "2026-12-14T13:06:00.366374+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37767,6 +37802,11 @@
           "checked_at": "2026-12-14T10:51:24.479231+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/2cyxf": {
+          "checked_at": "2026-12-14T13:06:29.564108+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -41749,6 +41789,12 @@
           "detected_at": "2026-12-14T10:50:59.468829+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-14T10:51:24.479231+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/2cyxf": {
+          "detected_at": "2026-12-14T13:06:01.901115+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-14T13:06:29.564108+00:00",
           "http_status": null
         }
       },
@@ -54147,6 +54193,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/2cyxf": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-14T13:06:29.564108+00:00",
+          "title_observed": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
+          "genre": "yugioh",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -63601,6 +63658,19 @@
         },
         "https://livepocket.jp/e/4b7oy": {
           "checked_at": "2026-12-14T10:51:24.479231+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/2cyxf": {
+          "checked_at": "2026-12-14T13:06:29.564108+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
