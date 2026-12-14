@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-14T09:00:56.241777+00:00",
-  "unique_livepocket_urls": 1016,
+  "collected_at": "2026-12-14T10:50:54.877669+00:00",
+  "unique_livepocket_urls": 1018,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19796,7 +19796,57 @@
       "store_location_url": "https://livepocket.jp/e/ow2uj",
       "result_announcement_date": "2026-12-28",
       "first_detected_at": "2026-12-14T05:31:01.910680+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/yedvu",
+      "discord_posted_at": "2026-12-14T10:43:06.649000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/yedvu",
+      "event_title": "ワンピースカード ブースターパック『神の支配』再入荷 抽選販売受付",
+      "application_end_at": "2026-12-17T21:00:00+09:00",
+      "application_start_at": "2026-12-15T10:30:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "TSUTAYA TRADING CARD錦糸町",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "TSUTAYA TRADING CARD錦糸町",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "ワンピースカード ブースターパック『神の支配』再入荷 抽選販売受付",
+      "result_announcement_date": "2026-12-18",
+      "purchase_start_date": "2026-12-21",
+      "purchase_end_date": "2026-12-27",
+      "purchase_end_time": "21:00",
+      "first_detected_at": "2026-12-14T10:50:59.468829+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/4b7oy",
+      "discord_posted_at": "2026-12-14T10:43:06.649000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/4b7oy",
+      "event_title": "ワンピースカード 再入荷分『世界最強の戦士』 抽選販売受付",
+      "application_end_at": "2026-12-17T21:00:00+09:00",
+      "application_start_at": "2026-12-15T10:30:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "TSUTAYA TRADING CARD錦糸町",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "TSUTAYA TRADING CARD錦糸町",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "ワンピースカード 再入荷分『世界最強の戦士』 抽選販売受付",
+      "result_announcement_date": "2026-12-18",
+      "purchase_start_date": "2026-12-21",
+      "purchase_end_date": "2026-12-27",
+      "purchase_end_time": "21:00",
+      "first_detected_at": "2026-12-14T10:50:59.468829+00:00"
     }
   ],
-  "updated_at": "2026-12-14T10:41:03.386013+00:00"
+  "updated_at": "2026-12-14T10:51:24.479231+00:00"
 }
