@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-14T20:15:56.701089+00:00",
-  "unique_livepocket_urls": 1021,
+  "collected_at": "2026-12-14T22:36:04.022133+00:00",
+  "unique_livepocket_urls": 1022,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19912,7 +19912,31 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-14T20:16:01.113448+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/7rj8j",
+      "discord_posted_at": "2026-12-14T22:30:03.587000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/7rj8j",
+      "event_title": "ポケモンカードゲーム 30th CEREBRATION 抽選販売",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-14T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "トレカエース日立鮎川店",
+          "prefecture": "茨城県"
+        }
+      ],
+      "store_name": "トレカエース日立鮎川店",
+      "prefecture": "茨城県",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカードゲーム 30th CEREBRATION 抽選販売",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-27",
+      "first_detected_at": "2026-12-14T22:36:11.298538+00:00"
     }
   ],
-  "updated_at": "2026-12-14T22:26:16.151750+00:00"
+  "updated_at": "2026-12-14T22:36:55.667937+00:00"
 }
