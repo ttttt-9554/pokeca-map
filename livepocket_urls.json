@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-14T15:05:55.901458+00:00",
+  "collected_at": "2026-12-14T20:15:56.701089+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1020,
+  "unique_livepocket_urls": 1021,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32707,33 +32707,69 @@
       "result_announcement_date": "2026-12-22",
       "purchase_start_date": "2026-12-24",
       "purchase_end_date": "2026-12-25"
+    },
+    {
+      "url": "https://livepocket.jp/e/i8s5g",
+      "discord_message_id": "1582128825712509029",
+      "discord_posted_at": "2026-12-14T20:15:06.582000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍茨城県\nトレカエース新取手店\n受付終了: 12/20 22:00（残り5日16時間）\nhttps://livepocket.jp/e/i8s5g",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/i8s5g",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION/ニンジャスピナー",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-14T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "トレカエース新取手店",
+          "prefecture": "茨城県"
+        }
+      ],
+      "store_name": "トレカエース新取手店",
+      "prefecture": "茨城県",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-25",
+      "purchase_end_date": "2026-12-27"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 814,
-    "no_structured_details": 206
+    "no_structured_details": 207
   },
   "field_counts": {
-    "store_name": 612,
-    "prefecture": 546,
-    "event_title": 717,
+    "store_name": 613,
+    "prefecture": 547,
+    "event_title": 718,
     "event_date": 1,
     "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 981,
-    "application_start_at": 977,
-    "stores_events": 612
+    "application_end_at": 982,
+    "application_start_at": 978,
+    "stores_events": 613
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582049578167832787"
+      "1551580466266644552": "1582128825712509029"
     },
     "last_run": {
-      "checked_at": "2026-12-14T15:05:55.901458+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-14T20:15:56.701089+00:00",
+      "new_urls": 1,
       "original_urls": 1020,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -33204,7 +33240,8 @@
         "1581905629428326450": "2026-12-14T05:31:00.351790+00:00",
         "1581984877480517774": "2026-12-14T10:50:58.182734+00:00",
         "1582019525006598295": "2026-12-14T13:06:00.366374+00:00",
-        "1582044509884260502": "2026-12-14T14:45:58.344360+00:00"
+        "1582044509884260502": "2026-12-14T14:45:58.344360+00:00",
+        "1582128825712509029": "2026-12-14T20:15:59.947196+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37849,6 +37886,11 @@
           "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/i8s5g": {
+          "checked_at": "2026-12-14T20:16:26.098938+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -41843,6 +41885,12 @@
           "detected_at": "2026-12-14T14:45:59.478883+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-14T14:47:30.345107+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/i8s5g": {
+          "detected_at": "2026-12-14T20:16:01.113448+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-14T20:16:26.098938+00:00",
           "http_status": null
         }
       },
@@ -54278,6 +54326,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/i8s5g": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-14T20:16:26.098938+00:00",
+          "title_observed": "ポケモンカードゲーム MEGA 拡張パック 30th CELEBRATION/ニンジャスピナー",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -63758,6 +63817,19 @@
         },
         "https://livepocket.jp/e/ab7s4": {
           "checked_at": "2026-12-14T14:47:30.345107+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/i8s5g": {
+          "checked_at": "2026-12-14T20:16:26.098938+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
