@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-14T10:50:54.877669+00:00",
+  "collected_at": "2026-12-14T12:05:55.582781+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -32574,7 +32574,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/yedvu",
       "field_sources": {
@@ -32611,7 +32611,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/4b7oy",
       "field_sources": {
@@ -32641,8 +32641,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 810,
-    "no_structured_details": 208
+    "parsed": 812,
+    "no_structured_details": 206
   },
   "field_counts": {
     "store_name": 610,
@@ -32659,12 +32659,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1581984877480517774"
+      "1551580466266644552": "1582004281756745748"
     },
     "last_run": {
-      "checked_at": "2026-12-14T10:50:54.877669+00:00",
-      "new_urls": 2,
-      "original_urls": 1016,
+      "checked_at": "2026-12-14T12:05:55.582781+00:00",
+      "new_urls": 0,
+      "original_urls": 1018,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
