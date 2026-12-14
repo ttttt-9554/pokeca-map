@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-14T13:05:56.803449+00:00",
+  "collected_at": "2026-12-14T14:45:55.885835+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1019,
+  "unique_livepocket_urls": 1020,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32671,34 +32671,70 @@
       "store_name": "文教堂行徳店",
       "prefecture": "千葉県",
       "result_announcement_date": "2026-12-18"
+    },
+    {
+      "url": "https://livepocket.jp/e/ab7s4",
+      "discord_message_id": "1582044509884260502",
+      "discord_posted_at": "2026-12-14T14:40:04.122000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍茨城県\nトレカエース下館店\n受付終了: 12/19 22:00（残り4日22時間）\nhttps://livepocket.jp/e/ab7s4",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ab7s4",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」再販分抽選販売",
+      "application_end_at": "2026-12-19T22:00:00+09:00",
+      "application_start_at": "2026-12-14T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "トレカエース下館店",
+          "prefecture": "茨城県"
+        }
+      ],
+      "store_name": "トレカエース下館店",
+      "prefecture": "茨城県",
+      "result_announcement_date": "2026-12-22",
+      "purchase_start_date": "2026-12-24",
+      "purchase_end_date": "2026-12-25"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 812,
-    "no_structured_details": 207
+    "no_structured_details": 208
   },
   "field_counts": {
-    "store_name": 611,
-    "prefecture": 545,
-    "event_title": 716,
+    "store_name": 612,
+    "prefecture": 546,
+    "event_title": 717,
     "event_date": 1,
     "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 980,
-    "application_start_at": 976,
-    "stores_events": 611
+    "application_end_at": 981,
+    "application_start_at": 977,
+    "stores_events": 612
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582019525006598295"
+      "1551580466266644552": "1582044509884260502"
     },
     "last_run": {
-      "checked_at": "2026-12-14T13:05:56.803449+00:00",
+      "checked_at": "2026-12-14T14:45:55.885835+00:00",
       "new_urls": 1,
-      "original_urls": 1018,
+      "original_urls": 1019,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -33167,7 +33203,8 @@
         "1581897560338202746": "2026-12-14T05:00:56.718025+00:00",
         "1581905629428326450": "2026-12-14T05:31:00.351790+00:00",
         "1581984877480517774": "2026-12-14T10:50:58.182734+00:00",
-        "1582019525006598295": "2026-12-14T13:06:00.366374+00:00"
+        "1582019525006598295": "2026-12-14T13:06:00.366374+00:00",
+        "1582044509884260502": "2026-12-14T14:45:58.344360+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37779,7 +37816,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/87icg": {
-          "checked_at": "2026-12-14T08:41:33.439271+00:00",
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -37805,6 +37842,11 @@
         },
         "https://livepocket.jp/e/2cyxf": {
           "checked_at": "2026-12-14T13:06:29.564108+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ab7s4": {
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "status": "checked_title_deadline",
           "http_status": null
         }
@@ -41758,7 +41800,7 @@
         "https://livepocket.jp/e/87icg": {
           "detected_at": "2026-12-14T02:31:03.332295+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-14T08:41:33.439271+00:00",
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/lf4jk": {
@@ -41795,6 +41837,12 @@
           "detected_at": "2026-12-14T13:06:01.901115+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-14T13:06:29.564108+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ab7s4": {
+          "detected_at": "2026-12-14T14:45:59.478883+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "http_status": null
         }
       },
@@ -44649,8 +44697,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/87icg": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-14T08:41:33.439271+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-14T14:47:30.345107+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/ktha0": {
@@ -54143,7 +54191,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-14T08:41:33.439271+00:00",
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "title_observed": "ポケモンカードゲーム 拡張パック 30th CELEBRATION 再販分 抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -54201,6 +54249,17 @@
           "checked_at": "2026-12-14T13:06:29.564108+00:00",
           "title_observed": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
           "genre": "yugioh",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/ab7s4": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
+          "title_observed": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」再販分抽選販売",
+          "genre": "pokemon",
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
@@ -63605,7 +63664,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/87icg": {
-          "checked_at": "2026-12-14T08:41:33.439271+00:00",
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -63671,6 +63730,19 @@
         },
         "https://livepocket.jp/e/2cyxf": {
           "checked_at": "2026-12-14T13:06:29.564108+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/ab7s4": {
+          "checked_at": "2026-12-14T14:47:30.345107+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
