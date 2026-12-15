@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-15T08:15:56.233564+00:00",
+  "collected_at": "2026-12-15T09:01:04.295133+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -32888,7 +32888,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/b7mmi",
       "field_sources": {
@@ -32924,7 +32924,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/z5k4d",
       "field_sources": {
@@ -32960,7 +32960,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/mzbj7",
       "field_sources": {
@@ -32989,8 +32989,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 818,
-    "no_structured_details": 210
+    "parsed": 821,
+    "no_structured_details": 207
   },
   "field_counts": {
     "store_name": 619,
@@ -33007,12 +33007,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582308247761584229"
+      "1551580466266644552": "1582321375186780160"
     },
     "last_run": {
-      "checked_at": "2026-12-15T08:15:56.233564+00:00",
-      "new_urls": 1,
-      "original_urls": 1027,
+      "checked_at": "2026-12-15T09:01:04.295133+00:00",
+      "new_urls": 0,
+      "original_urls": 1028,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
