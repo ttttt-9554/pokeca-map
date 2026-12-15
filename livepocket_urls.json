@@ -38152,7 +38152,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/cktkt": {
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -38172,8 +38172,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/mzbj7": {
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -42192,7 +42192,7 @@
         "https://livepocket.jp/e/cktkt": {
           "detected_at": "2026-12-15T02:06:01.444774+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/4b2ri": {
@@ -42215,8 +42215,8 @@
         },
         "https://livepocket.jp/e/mzbj7": {
           "detected_at": "2026-12-15T08:16:01.461174+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "http_status": null
         }
       },
@@ -45121,8 +45121,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/cktkt": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-15T08:16:28.320918+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-15T14:26:59.618610+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/4b2ri": {
@@ -45138,6 +45138,11 @@
         "https://livepocket.jp/e/z5k4d": {
           "attempts": 1,
           "last_attempt_at": "2026-12-15T13:36:32.898641+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/mzbj7": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T14:26:59.618610+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -54730,7 +54735,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "title_observed": "｛ふるいちイオンモール大和店｝ポケカ抽選販売（30th CELEBRATION）",
           "genre": "pokemon",
           "product_origin": "",
@@ -54774,7 +54779,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "title_observed": "【抽選販売】UNION ARENA ブースターパック ウマ娘 プリティーダービー【UA59BT】定価BOX 店頭受け取り",
           "genre": "",
           "product_origin": "",
@@ -64311,7 +64316,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/cktkt": {
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -64363,7 +64368,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/mzbj7": {
-          "checked_at": "2026-12-15T08:16:28.320918+00:00",
+          "checked_at": "2026-12-15T14:26:59.618610+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
