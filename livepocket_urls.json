@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-15T03:05:54.771400+00:00",
+  "collected_at": "2026-12-15T03:15:55.147343+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1024,
+  "unique_livepocket_urls": 1025,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32851,33 +32851,59 @@
       "result_announcement_date": "2026-12-18",
       "purchase_start_date": "2026-12-21",
       "purchase_end_date": "2026-12-22"
+    },
+    {
+      "url": "https://livepocket.jp/e/4b2ri",
+      "discord_message_id": "1582233014891708547",
+      "discord_posted_at": "2026-12-15T03:09:07.218000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "ホビーステーション\n30th celebration\n\nhttps://livepocket.jp/e/4b2ri",
+      "details_source": null,
+      "product_name": "ポケモンカードゲームMEGA 拡張パック 30th CELEBRATION（再販）",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_page_required",
+      "store_location_url": "https://livepocket.jp/e/4b2ri",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v21_9_official_title_quoted_tcg_product"
+      },
+      "event_title": "ホビーステーション「ポケモンカードゲームMEGA 拡張パック 30th CELEBRATION（再販）」抽選販売",
+      "application_end_at": "2026-12-17T23:59:00+09:00",
+      "application_start_at": "2026-12-15T12:00:00+09:00",
+      "result_announcement_date": "2026-12-24",
+      "purchase_start_date": "2026-12-28",
+      "purchase_end_date": "2027-01-07"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 818,
-    "no_structured_details": 206
+    "no_structured_details": 207
   },
   "field_counts": {
     "store_name": 616,
     "prefecture": 550,
-    "event_title": 721,
+    "event_title": 722,
     "event_date": 1,
     "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 985,
-    "application_start_at": 981,
+    "application_end_at": 986,
+    "application_start_at": 982,
     "stores_events": 616
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582230767533297705"
+      "1551580466266644552": "1582233014891708547"
     },
     "last_run": {
-      "checked_at": "2026-12-15T03:05:54.771400+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-15T03:15:55.147343+00:00",
+      "new_urls": 1,
       "original_urls": 1024,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -33352,7 +33378,8 @@
         "1582128825712509029": "2026-12-14T20:15:59.947196+00:00",
         "1582162787013103636": "2026-12-14T22:36:10.125336+00:00",
         "1582203592155078656": "2026-12-15T01:15:59.187561+00:00",
-        "1582215760024174633": "2026-12-15T02:05:59.240745+00:00"
+        "1582215760024174633": "2026-12-15T02:05:59.240745+00:00",
+        "1582233014891708547": "2026-12-15T03:15:59.953948+00:00"
       },
       "checked_search_urls": {}
     },
@@ -38017,6 +38044,11 @@
           "checked_at": "2026-12-15T02:06:30.253303+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/4b2ri": {
+          "checked_at": "2026-12-15T03:16:23.750517+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -42035,6 +42067,12 @@
           "detected_at": "2026-12-15T02:06:01.444774+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-15T02:06:30.253303+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/4b2ri": {
+          "detected_at": "2026-12-15T03:16:01.000516+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-15T03:16:23.750517+00:00",
           "http_status": null
         }
       },
@@ -54524,6 +54562,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/4b2ri": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-15T03:16:23.750517+00:00",
+          "title_observed": "ホビーステーション「ポケモンカードゲームMEGA 拡張パック 30th CELEBRATION（再販）」抽選販売",
+          "genre": "pokemon",
+          "product_origin": "v21_9_official_title_quoted_tcg_product",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -64056,6 +64105,19 @@
         },
         "https://livepocket.jp/e/cktkt": {
           "checked_at": "2026-12-15T02:06:30.253303+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/4b2ri": {
+          "checked_at": "2026-12-15T03:16:23.750517+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
