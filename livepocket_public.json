@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-15T07:25:55.842114+00:00",
-  "unique_livepocket_urls": 1027,
+  "collected_at": "2026-12-15T08:15:56.233564+00:00",
+  "unique_livepocket_urls": 1028,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19980,6 +19980,8 @@
       "pokemon_map_match": "30th CELEBRATION",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "｛ふるいちイオンモール大和店｝ポケカ抽選販売（30th CELEBRATION）",
       "first_detected_at": "2026-12-15T02:06:01.444774+00:00"
     },
     {
@@ -20049,7 +20051,29 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-15T07:25:58.278439+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/mzbj7",
+      "discord_posted_at": "2026-12-15T08:08:04.132000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/mzbj7",
+      "event_title": "【抽選販売】UNION ARENA ブースターパック ウマ娘 プリティーダービー【UA59BT】定価BOX 店頭受け取り",
+      "application_end_at": "2026-12-19T23:59:00+09:00",
+      "application_start_at": "2026-12-15T15:01:00+09:00",
+      "stores": [
+        {
+          "name": "トレカオーシャン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "トレカオーシャン",
+      "prefecture": "千葉県",
+      "official_event_title": "【抽選販売】UNION ARENA ブースターパック ウマ娘 プリティーダービー【UA59BT】定価BOX 店頭受け取り",
+      "result_announcement_date": "2026-12-20",
+      "purchase_start_date": "2026-12-23",
+      "purchase_end_date": "2026-12-27",
+      "first_detected_at": "2026-12-15T08:16:01.461174+00:00"
     }
   ],
-  "updated_at": "2026-12-15T08:06:02.304968+00:00"
+  "updated_at": "2026-12-15T08:16:28.320918+00:00"
 }
