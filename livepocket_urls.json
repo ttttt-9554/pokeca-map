@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-15T02:05:55.896175+00:00",
+  "collected_at": "2026-12-15T03:05:54.771400+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -32718,7 +32718,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/i8s5g",
       "field_sources": {
@@ -32754,7 +32754,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/7rj8j",
       "field_sources": {
@@ -32790,7 +32790,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/9xjhk",
       "field_sources": {
@@ -32826,7 +32826,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/cktkt",
       "field_sources": {
@@ -32855,8 +32855,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 814,
-    "no_structured_details": 210
+    "parsed": 818,
+    "no_structured_details": 206
   },
   "field_counts": {
     "store_name": 616,
@@ -32873,12 +32873,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582215760024174633"
+      "1551580466266644552": "1582230767533297705"
     },
     "last_run": {
-      "checked_at": "2026-12-15T02:05:55.896175+00:00",
-      "new_urls": 1,
-      "original_urls": 1023,
+      "checked_at": "2026-12-15T03:05:54.771400+00:00",
+      "new_urls": 0,
+      "original_urls": 1024,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -37994,7 +37994,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ab7s4": {
-          "checked_at": "2026-12-14T20:56:29.894230+00:00",
+          "checked_at": "2026-12-15T03:06:19.349200+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -42010,7 +42010,7 @@
         "https://livepocket.jp/e/ab7s4": {
           "detected_at": "2026-12-14T14:45:59.478883+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-14T20:56:29.894230+00:00",
+          "checked_at": "2026-12-15T03:06:19.349200+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/i8s5g": {
@@ -44919,8 +44919,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/ab7s4": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-14T20:56:29.894230+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-15T03:06:19.349200+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/i8s5g": {
@@ -54474,7 +54474,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-14T20:56:29.894230+00:00",
+          "checked_at": "2026-12-15T03:06:19.349200+00:00",
           "title_observed": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」再販分抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -64003,7 +64003,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ab7s4": {
-          "checked_at": "2026-12-14T20:56:29.894230+00:00",
+          "checked_at": "2026-12-15T03:06:19.349200+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
