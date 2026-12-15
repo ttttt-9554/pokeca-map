@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-15T06:05:59.060190+00:00",
-  "unique_livepocket_urls": 1025,
+  "collected_at": "2026-12-15T07:05:57.422140+00:00",
+  "unique_livepocket_urls": 1026,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19999,7 +19999,34 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-15T03:16:01.000516+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/b7mmi",
+      "discord_posted_at": "2026-12-15T07:00:34.130000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/b7mmi",
+      "event_title": "【抽選販売】ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」定価BOX 店頭受け取り",
+      "application_end_at": "2026-12-19T23:59:00+09:00",
+      "application_start_at": "2026-12-15T15:45:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "トレカオーシャン",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "トレカオーシャン",
+      "prefecture": "千葉県",
+      "pokemon_map_match": "ハドウシーカー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【抽選販売】ポケモンカードゲーム MEGA 拡張パック「ハドウシーカー」定価BOX 店頭受け取り",
+      "result_announcement_date": "2026-12-20",
+      "purchase_start_date": "2026-12-23",
+      "purchase_end_date": "2026-12-27",
+      "first_detected_at": "2026-12-15T07:06:04.028265+00:00"
     }
   ],
-  "updated_at": "2026-12-15T06:56:02.659656+00:00"
+  "updated_at": "2026-12-15T07:06:31.281308+00:00"
 }
