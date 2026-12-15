@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-14T22:36:04.022133+00:00",
+  "collected_at": "2026-12-15T01:15:55.716295+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1022,
+  "unique_livepocket_urls": 1023,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -32779,34 +32779,70 @@
       "result_announcement_date": "2026-12-23",
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-27"
+    },
+    {
+      "url": "https://livepocket.jp/e/9xjhk",
+      "discord_message_id": "1582203592155078656",
+      "discord_posted_at": "2026-12-15T01:12:12.291000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍神奈川県\nふるいちイオンモール座間店\n受付終了: 12/15 21:01（残り10時間48分）\nhttps://livepocket.jp/e/9xjhk",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/9xjhk",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ふるいちイオンモール座間店ポケカ抽選販売「30thセレブレーション」",
+      "application_end_at": "2026-12-15T21:01:00+09:00",
+      "application_start_at": "2026-12-15T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール座間店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール座間店",
+      "prefecture": "神奈川県",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-25"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 814,
-    "no_structured_details": 208
+    "no_structured_details": 209
   },
   "field_counts": {
-    "store_name": 614,
-    "prefecture": 548,
-    "event_title": 719,
+    "store_name": 615,
+    "prefecture": 549,
+    "event_title": 720,
     "event_date": 1,
     "product_name": 170,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 983,
-    "application_start_at": 979,
-    "stores_events": 614
+    "application_end_at": 984,
+    "application_start_at": 980,
+    "stores_events": 615
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582162787013103636"
+      "1551580466266644552": "1582203592155078656"
     },
     "last_run": {
-      "checked_at": "2026-12-14T22:36:04.022133+00:00",
+      "checked_at": "2026-12-15T01:15:55.716295+00:00",
       "new_urls": 1,
-      "original_urls": 1021,
+      "original_urls": 1022,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -33278,7 +33314,8 @@
         "1582019525006598295": "2026-12-14T13:06:00.366374+00:00",
         "1582044509884260502": "2026-12-14T14:45:58.344360+00:00",
         "1582128825712509029": "2026-12-14T20:15:59.947196+00:00",
-        "1582162787013103636": "2026-12-14T22:36:10.125336+00:00"
+        "1582162787013103636": "2026-12-14T22:36:10.125336+00:00",
+        "1582203592155078656": "2026-12-15T01:15:59.187561+00:00"
       },
       "checked_search_urls": {}
     },
@@ -37915,7 +37952,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/2cyxf": {
-          "checked_at": "2026-12-14T19:16:30.487096+00:00",
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -37931,6 +37968,11 @@
         },
         "https://livepocket.jp/e/7rj8j": {
           "checked_at": "2026-12-14T22:36:55.667937+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/9xjhk": {
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "status": "checked_title_deadline",
           "http_status": null
         }
@@ -41920,7 +41962,7 @@
         "https://livepocket.jp/e/2cyxf": {
           "detected_at": "2026-12-14T13:06:01.901115+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-14T19:16:30.487096+00:00",
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ab7s4": {
@@ -41939,6 +41981,12 @@
           "detected_at": "2026-12-14T22:36:11.298538+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-14T22:36:55.667937+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/9xjhk": {
+          "detected_at": "2026-12-15T01:16:00.447640+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "http_status": null
         }
       },
@@ -44818,8 +44866,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/2cyxf": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-14T19:16:30.487096+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-15T01:16:35.007898+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/ab7s4": {
@@ -54362,7 +54410,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-14T19:16:30.487096+00:00",
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "title_observed": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
           "genre": "yugioh",
           "product_origin": "",
@@ -54397,6 +54445,17 @@
           "http_status": "",
           "checked_at": "2026-12-14T22:36:55.667937+00:00",
           "title_observed": "ポケモンカードゲーム 30th CEREBRATION 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/9xjhk": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
+          "title_observed": "ふるいちイオンモール座間店ポケカ抽選販売「30thセレブレーション」",
           "genre": "pokemon",
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
@@ -63867,7 +63926,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/2cyxf": {
-          "checked_at": "2026-12-14T19:16:30.487096+00:00",
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -63907,6 +63966,19 @@
         },
         "https://livepocket.jp/e/7rj8j": {
           "checked_at": "2026-12-14T22:36:55.667937+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/9xjhk": {
+          "checked_at": "2026-12-15T01:16:35.007898+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

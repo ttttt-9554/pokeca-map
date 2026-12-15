@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-14T22:36:04.022133+00:00",
-  "unique_livepocket_urls": 1022,
+  "collected_at": "2026-12-15T01:15:55.716295+00:00",
+  "unique_livepocket_urls": 1023,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -19861,6 +19861,8 @@
       "store_location_url": "https://livepocket.jp/e/2cyxf",
       "result_announcement_date": "2026-12-18",
       "review_category": "yugioh",
+      "official_genre": "yugioh",
+      "official_event_title": "Yu-Gi-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX",
       "first_detected_at": "2026-12-14T13:06:01.901115+00:00"
     },
     {
@@ -19934,7 +19936,31 @@
       "purchase_end_date": "2026-12-27",
       "review_category": "pokemon",
       "first_detected_at": "2026-12-14T22:36:11.298538+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/9xjhk",
+      "discord_posted_at": "2026-12-15T01:12:12.291000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/9xjhk",
+      "event_title": "ふるいちイオンモール座間店ポケカ抽選販売「30thセレブレーション」",
+      "application_end_at": "2026-12-15T21:01:00+09:00",
+      "application_start_at": "2026-12-15T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール座間店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール座間店",
+      "prefecture": "神奈川県",
+      "official_genre": "pokemon",
+      "official_event_title": "ふるいちイオンモール座間店ポケカ抽選販売「30thセレブレーション」",
+      "result_announcement_date": "2026-12-16",
+      "purchase_start_date": "2026-12-19",
+      "purchase_end_date": "2026-12-25",
+      "first_detected_at": "2026-12-15T01:16:00.447640+00:00"
     }
   ],
-  "updated_at": "2026-12-15T01:06:01.734923+00:00"
+  "updated_at": "2026-12-15T01:16:35.007898+00:00"
 }
