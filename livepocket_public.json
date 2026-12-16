@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-16T03:06:04.223880+00:00",
-  "unique_livepocket_urls": 1029,
+  "collected_at": "2026-12-16T03:35:55.786455+00:00",
+  "unique_livepocket_urls": 1030,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20095,7 +20095,33 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-16T01:36:00.792665+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/en8jc",
+      "discord_posted_at": "2026-12-16T03:30:30.582000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/en8jc",
+      "event_title": "【ふるいちイオンモール幕張新都心店】ポケカ抽選販売（30th CELEBRATION）",
+      "application_end_at": "2026-12-16T18:01:00+09:00",
+      "application_start_at": "2026-12-16T12:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール幕張新都心店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール幕張新都心店",
+      "prefecture": "千葉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいちイオンモール幕張新都心店】ポケカ抽選販売（30th CELEBRATION）",
+      "purchase_start_date": "2026-12-22",
+      "purchase_end_date": "2026-12-24",
+      "first_detected_at": "2026-12-16T03:36:02.331751+00:00"
     }
   ],
-  "updated_at": "2026-12-16T03:26:04.434240+00:00"
+  "updated_at": "2026-12-16T03:36:35.541517+00:00"
 }
