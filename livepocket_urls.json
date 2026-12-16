@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-16T09:01:03.020240+00:00",
+  "collected_at": "2026-12-16T11:10:56.761046+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1034,
+  "unique_livepocket_urls": 1035,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33197,33 +33197,66 @@
       "store_name": "古本市場志木店",
       "prefecture": "埼玉県",
       "result_announcement_date": "2026-12-23"
+    },
+    {
+      "url": "https://livepocket.jp/e/gui4p",
+      "discord_message_id": "1582716432867795006",
+      "discord_posted_at": "2026-12-16T11:10:03.045000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\n古本市場志木店\n受付終了: 12/20 22:00（残り4日1時間）\nhttps://livepocket.jp/e/gui4p",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/gui4p",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【抽選販売】ONE PIECEカード Heroines Edition vol.2",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-16T16:57:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場志木店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場志木店",
+      "prefecture": "埼玉県"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 827,
-    "no_structured_details": 207
+    "no_structured_details": 208
   },
   "field_counts": {
-    "store_name": 625,
-    "prefecture": 559,
-    "event_title": 731,
+    "store_name": 626,
+    "prefecture": 560,
+    "event_title": 732,
     "event_date": 1,
     "product_name": 173,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 995,
-    "application_start_at": 991,
-    "stores_events": 625
+    "application_end_at": 996,
+    "application_start_at": 992,
+    "stores_events": 626
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582683761072537783"
+      "1551580466266644552": "1582716432867795006"
     },
     "last_run": {
-      "checked_at": "2026-12-16T09:01:03.020240+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-16T11:10:56.761046+00:00",
+      "new_urls": 1,
       "original_urls": 1034,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -33708,7 +33741,8 @@
         "1582630973907140638": "2026-12-16T05:30:56.873180+00:00",
         "1582656545005764669": "2026-12-16T07:20:58.512239+00:00",
         "1582662807558819942": "2026-12-16T07:41:11.308746+00:00",
-        "1582680475766358026": "2026-12-16T08:50:59.680020+00:00"
+        "1582680475766358026": "2026-12-16T08:50:59.680020+00:00",
+        "1582716432867795006": "2026-12-16T11:10:59.574668+00:00"
       },
       "checked_search_urls": {}
     },
@@ -38423,6 +38457,11 @@
           "checked_at": "2026-12-16T08:51:29.409600+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/gui4p": {
+          "checked_at": "2026-12-16T11:11:23.967368+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -42501,6 +42540,12 @@
           "detected_at": "2026-12-16T08:51:01.061421+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-16T08:51:29.409600+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/gui4p": {
+          "detected_at": "2026-12-16T11:11:00.721349+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-16T11:11:23.967368+00:00",
           "http_status": null
         }
       },
@@ -55140,6 +55185,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/gui4p": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-16T11:11:23.967368+00:00",
+          "title_observed": "【抽選販売】ONE PIECEカード Heroines Edition vol.2",
+          "genre": "",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -64802,6 +64858,19 @@
         },
         "https://livepocket.jp/e/tqd-_": {
           "checked_at": "2026-12-16T08:51:29.409600+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/gui4p": {
+          "checked_at": "2026-12-16T11:11:23.967368+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
