@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-16T01:35:55.864022+00:00",
+  "collected_at": "2026-12-16T03:06:04.223880+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -32996,7 +32996,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/hjpoo",
       "field_sources": {
@@ -33025,8 +33025,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 821,
-    "no_structured_details": 208
+    "parsed": 822,
+    "no_structured_details": 207
   },
   "field_counts": {
     "store_name": 620,
@@ -33043,12 +33043,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582570332584288316"
+      "1551580466266644552": "1582593148075380838"
     },
     "last_run": {
-      "checked_at": "2026-12-16T01:35:55.864022+00:00",
-      "new_urls": 1,
-      "original_urls": 1028,
+      "checked_at": "2026-12-16T03:06:04.223880+00:00",
+      "new_urls": 0,
+      "original_urls": 1029,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
