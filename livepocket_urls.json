@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-16T06:00:56.848370+00:00",
+  "collected_at": "2026-12-16T07:20:55.091381+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1031,
+  "unique_livepocket_urls": 1032,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33092,33 +33092,67 @@
       "result_announcement_date": "2026-12-21",
       "purchase_start_date": "2026-12-24",
       "purchase_end_date": "2026-12-25"
+    },
+    {
+      "url": "https://livepocket.jp/e/klc-f",
+      "discord_message_id": "1582656545005764669",
+      "discord_posted_at": "2026-12-16T07:12:04.666000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\nトレカラウンジ秋葉原本店・トレカラウンジ別館買取センター・ホビーラウンジ・ポケタウン秋葉原\n受付終了: 12/19 23:59（残り3日7時間）\nhttps://livepocket.jp/e/klc-f",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック「ストームエメラルダ」",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/klc-f",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "product_name": "v14_livepocket_explicit_product_label",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "★トレカラウンジグループ★ ポケモンカードゲーム MEGA 拡張パック「ストームエメラルダ」購入券 抽選",
+      "application_end_at": "2026-12-19T23:59:00+09:00",
+      "application_start_at": "2026-12-17T10:00:00+09:00",
+      "store_name": "トレカラウンジ秋葉原本店・トレカラウンジ別館買取センター・ホビーラウンジ・ポケタウン秋葉原",
+      "stores": [
+        {
+          "name": "トレカラウンジ秋葉原本店・トレカラウンジ別館買取センター・ホビーラウンジ・ポケタウン秋葉原",
+          "prefecture": "東京都"
+        }
+      ],
+      "prefecture": "東京都"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 824,
-    "no_structured_details": 207
+    "no_structured_details": 208
   },
   "field_counts": {
-    "store_name": 622,
-    "prefecture": 556,
-    "event_title": 728,
+    "store_name": 623,
+    "prefecture": 557,
+    "event_title": 729,
     "event_date": 1,
-    "product_name": 171,
+    "product_name": 172,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 992,
-    "application_start_at": 988,
-    "stores_events": 622
+    "application_end_at": 993,
+    "application_start_at": 989,
+    "stores_events": 623
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582638441340993626"
+      "1551580466266644552": "1582656545005764669"
     },
     "last_run": {
-      "checked_at": "2026-12-16T06:00:56.848370+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-16T07:20:55.091381+00:00",
+      "new_urls": 1,
       "original_urls": 1031,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -33600,7 +33634,8 @@
         "1582308247761584229": "2026-12-15T08:15:59.994962+00:00",
         "1582570332584288316": "2026-12-16T01:35:59.299794+00:00",
         "1582600785575813162": "2026-12-16T03:36:01.045886+00:00",
-        "1582630973907140638": "2026-12-16T05:30:56.873180+00:00"
+        "1582630973907140638": "2026-12-16T05:30:56.873180+00:00",
+        "1582656545005764669": "2026-12-16T07:20:58.512239+00:00"
       },
       "checked_search_urls": {}
     },
@@ -38300,6 +38335,11 @@
           "checked_at": "2026-12-16T05:31:32.424332+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/klc-f": {
+          "checked_at": "2026-12-16T07:21:27.093608+00:00",
+          "status": "checked_title_product_deadline_store",
+          "http_status": null
         }
       }
     },
@@ -42360,6 +42400,12 @@
           "detected_at": "2026-12-16T05:30:58.234786+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-16T05:31:32.424332+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/klc-f": {
+          "detected_at": "2026-12-16T07:21:00.369083+00:00",
+          "status": "checked_title_product_deadline_store",
+          "checked_at": "2026-12-16T07:21:27.093608+00:00",
           "http_status": null
         }
       },
@@ -54961,6 +55007,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/klc-f": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-16T07:21:27.093608+00:00",
+          "title_observed": "★トレカラウンジグループ★ ポケモンカードゲーム MEGA 拡張パック「ストームエメラルダ」購入券 抽選",
+          "genre": "pokemon",
+          "product_origin": "v14_livepocket_explicit_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -64584,6 +64641,19 @@
         },
         "https://livepocket.jp/e/tr90y": {
           "checked_at": "2026-12-16T05:31:32.424332+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/klc-f": {
+          "checked_at": "2026-12-16T07:21:27.093608+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
