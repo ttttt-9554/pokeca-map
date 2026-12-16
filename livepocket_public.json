@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-16T03:35:55.786455+00:00",
-  "unique_livepocket_urls": 1030,
+  "collected_at": "2026-12-16T05:30:55.505004+00:00",
+  "unique_livepocket_urls": 1031,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20119,7 +20119,34 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-16T03:36:02.331751+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/tr90y",
+      "discord_posted_at": "2026-12-16T05:30:28.041000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/tr90y",
+      "event_title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選販売",
+      "application_end_at": "2026-12-17T23:59:00+09:00",
+      "application_start_at": "2026-12-16T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "TSUTAYA西五反田店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "TSUTAYA西五反田店",
+      "prefecture": "東京都",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選販売",
+      "result_announcement_date": "2026-12-21",
+      "purchase_start_date": "2026-12-24",
+      "purchase_end_date": "2026-12-25",
+      "first_detected_at": "2026-12-16T05:30:58.234786+00:00"
     }
   ],
-  "updated_at": "2026-12-16T05:21:11.623691+00:00"
+  "updated_at": "2026-12-16T05:31:32.424332+00:00"
 }
