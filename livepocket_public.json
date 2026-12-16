@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-15T15:05:56.083381+00:00",
-  "unique_livepocket_urls": 1028,
+  "collected_at": "2026-12-16T01:35:55.864022+00:00",
+  "unique_livepocket_urls": 1029,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20070,7 +20070,34 @@
       "purchase_start_date": "2026-12-23",
       "purchase_end_date": "2026-12-27",
       "first_detected_at": "2026-12-15T08:16:01.461174+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/hjpoo",
+      "discord_posted_at": "2026-12-16T01:29:30.023000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/hjpoo",
+      "event_title": "【古本市場川口伊刈店】ポケモンカード抽選販売（30th CELEBRATION）",
+      "application_end_at": "2026-12-19T22:00:00+09:00",
+      "application_start_at": "2026-12-16T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "古本市場川口伊刈店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場川口伊刈店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【古本市場川口伊刈店】ポケモンカード抽選販売（30th CELEBRATION）",
+      "result_announcement_date": "2026-12-20",
+      "purchase_start_date": "2026-12-23",
+      "purchase_end_date": "2026-12-24",
+      "first_detected_at": "2026-12-16T01:36:00.792665+00:00"
     }
   ],
-  "updated_at": "2026-12-16T01:26:02.783638+00:00"
+  "updated_at": "2026-12-16T01:36:36.767356+00:00"
 }
