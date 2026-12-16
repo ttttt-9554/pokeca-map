@@ -1,6 +1,6 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-16T08:50:56.769095+00:00",
+  "collected_at": "2026-12-16T09:01:03.020240+00:00",
   "unique_livepocket_urls": 1034,
   "items": [
     {
@@ -20196,24 +20196,23 @@
     },
     {
       "url": "https://livepocket.jp/e/tqd-_",
-      "discord_posted_at": "2026-12-16T08:47:10.204000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/tqd-_",
+      "store_name": "古本市場志木店",
+      "prefecture": "埼玉県",
       "event_title": "古本市場志木店 ワンピカード抽選販売(世界最強の戦士)",
-      "application_end_at": "2026-12-20T22:00:00+09:00",
       "application_start_at": "2026-12-16T17:06:00+09:00",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "discord_posted_at": "2026-12-16T08:47:10.204000+00:00",
       "stores": [
         {
           "name": "古本市場志木店",
           "prefecture": "埼玉県"
         }
       ],
-      "store_name": "古本市場志木店",
-      "prefecture": "埼玉県",
-      "official_event_title": "古本市場志木店 ワンピカード抽選販売(世界最強の戦士)",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/tqd-_",
       "result_announcement_date": "2026-12-23",
       "first_detected_at": "2026-12-16T08:51:01.061421+00:00"
     }
   ],
-  "updated_at": "2026-12-16T08:51:29.409600+00:00"
+  "updated_at": "2026-12-16T09:01:13.881761+00:00"
 }
