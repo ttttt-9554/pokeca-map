@@ -38454,8 +38454,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/tqd-_": {
-          "checked_at": "2026-12-16T08:51:29.409600+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-16T14:58:10.460277+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/gui4p": {
@@ -42538,8 +42538,8 @@
         },
         "https://livepocket.jp/e/tqd-_": {
           "detected_at": "2026-12-16T08:51:01.061421+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-16T08:51:29.409600+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-16T14:58:10.460277+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/gui4p": {
@@ -45482,6 +45482,11 @@
         "https://livepocket.jp/e/tr90y": {
           "attempts": 1,
           "last_attempt_at": "2026-12-16T11:41:34.740698+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/tqd-_": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-16T14:58:10.460277+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -55184,7 +55189,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-16T08:51:29.409600+00:00",
+          "checked_at": "2026-12-16T14:58:10.460277+00:00",
           "title_observed": "古本市場志木店 ワンピカード抽選販売(世界最強の戦士)",
           "genre": "",
           "product_origin": "",
@@ -64862,7 +64867,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/tqd-_": {
-          "checked_at": "2026-12-16T08:51:29.409600+00:00",
+          "checked_at": "2026-12-16T14:58:10.460277+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
