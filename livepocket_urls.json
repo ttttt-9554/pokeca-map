@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-17T02:16:00.071216+00:00",
+  "collected_at": "2026-12-17T02:56:04.273750+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1036,
+  "unique_livepocket_urls": 1037,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33266,34 +33266,70 @@
       "result_announcement_date": "2026-12-22",
       "purchase_start_date": "2026-12-25",
       "purchase_end_date": "2026-12-27"
+    },
+    {
+      "url": "https://livepocket.jp/e/uprnw",
+      "discord_message_id": "1582953266218795130",
+      "discord_posted_at": "2026-12-17T02:51:08.516000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍福岡県\nふるいちイオンモール福津店\n受付終了: 12/20 21:00（残り3日9時間）\nhttps://livepocket.jp/e/uprnw",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/uprnw",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいちイオンモール福津店】ポケカ抽選販売（30th CELEBRATION BOX）",
+      "application_end_at": "2026-12-20T21:00:00+09:00",
+      "application_start_at": "2026-12-17T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール福津店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール福津店",
+      "prefecture": "福岡県",
+      "result_announcement_date": "2026-12-22",
+      "purchase_start_date": "2026-12-25",
+      "purchase_end_date": "2026-12-27"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 828,
-    "no_structured_details": 208
+    "no_structured_details": 209
   },
   "field_counts": {
-    "store_name": 627,
-    "prefecture": 561,
-    "event_title": 733,
+    "store_name": 628,
+    "prefecture": 562,
+    "event_title": 734,
     "event_date": 1,
     "product_name": 173,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 997,
-    "application_start_at": 993,
-    "stores_events": 627
+    "application_end_at": 998,
+    "application_start_at": 994,
+    "stores_events": 628
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1582942689434009693"
+      "1551580466266644552": "1582953266218795130"
     },
     "last_run": {
-      "checked_at": "2026-12-17T02:16:00.071216+00:00",
+      "checked_at": "2026-12-17T02:56:04.273750+00:00",
       "new_urls": 1,
-      "original_urls": 1035,
+      "original_urls": 1036,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -33779,7 +33815,8 @@
         "1582662807558819942": "2026-12-16T07:41:11.308746+00:00",
         "1582680475766358026": "2026-12-16T08:50:59.680020+00:00",
         "1582716432867795006": "2026-12-16T11:10:59.574668+00:00",
-        "1582942689434009693": "2026-12-17T02:16:03.479350+00:00"
+        "1582942689434009693": "2026-12-17T02:16:03.479350+00:00",
+        "1582953266218795130": "2026-12-17T02:56:09.382310+00:00"
       },
       "checked_search_urls": {}
     },
@@ -38504,6 +38541,11 @@
           "checked_at": "2026-12-17T02:16:31.806527+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/uprnw": {
+          "checked_at": "2026-12-17T02:56:57.494402+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -42594,6 +42636,12 @@
           "detected_at": "2026-12-17T02:16:05.060260+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-17T02:16:31.806527+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/uprnw": {
+          "detected_at": "2026-12-17T02:56:10.577176+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-17T02:56:57.494402+00:00",
           "http_status": null
         }
       },
@@ -55270,6 +55318,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/uprnw": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-17T02:56:57.494402+00:00",
+          "title_observed": "【ふるいちイオンモール福津店】ポケカ抽選販売（30th CELEBRATION BOX）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -64958,6 +65017,19 @@
         },
         "https://livepocket.jp/e/znlhf": {
           "checked_at": "2026-12-17T02:16:31.806527+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/uprnw": {
+          "checked_at": "2026-12-17T02:56:57.494402+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
