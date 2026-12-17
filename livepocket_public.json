@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-16T15:05:57.721523+00:00",
-  "unique_livepocket_urls": 1035,
+  "collected_at": "2026-12-17T02:16:00.071216+00:00",
+  "unique_livepocket_urls": 1036,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20231,7 +20231,34 @@
       "store_location_url": "https://livepocket.jp/e/gui4p",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-16T11:11:00.721349+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/znlhf",
+      "discord_posted_at": "2026-12-17T02:09:06.814000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/znlhf",
+      "event_title": "【ふるいちイオンモール福津店】ポケカ抽選販売（30th CELEBRATION プレミアムデッキセット エーフィー・ブラッキー）",
+      "application_end_at": "2026-12-20T21:00:00+09:00",
+      "application_start_at": "2026-12-17T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール福津店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール福津店",
+      "prefecture": "福岡県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいちイオンモール福津店】ポケカ抽選販売（30th CELEBRATION プレミアムデッキセット エーフィー・ブラッキー）",
+      "result_announcement_date": "2026-12-22",
+      "purchase_start_date": "2026-12-25",
+      "purchase_end_date": "2026-12-27",
+      "first_detected_at": "2026-12-17T02:16:05.060260+00:00"
     }
   ],
-  "updated_at": "2026-12-17T02:06:06.405574+00:00"
+  "updated_at": "2026-12-17T02:16:31.806527+00:00"
 }
