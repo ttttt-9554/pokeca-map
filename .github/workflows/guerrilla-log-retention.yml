@@ -3,6 +3,7 @@ name: Guerrilla Log Retention Regression
   push:
     paths:
       - 'supabase/guerrilla_run_log_compaction_v1.sql'
+      - 'supabase/cron_run_log_retention_v2.sql'
       - 'scripts/test_guerrilla_log_retention.sql'
       - '.github/workflows/guerrilla-log-retention.yml'
   workflow_dispatch:
