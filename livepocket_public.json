@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-18T07:01:01.411083+00:00",
-  "unique_livepocket_urls": 1050,
+  "collected_at": "2026-12-18T07:21:01.392227+00:00",
+  "unique_livepocket_urls": 1051,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20644,7 +20644,21 @@
       "purchase_start_date": "2026-12-25",
       "purchase_end_date": "2026-12-28",
       "first_detected_at": "2026-12-18T07:01:13.712512+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/k76n7",
+      "discord_posted_at": "2026-12-18T07:17:18.926000+00:00",
+      "store_location_source": "livepocket_page_required",
+      "store_location_url": "https://livepocket.jp/e/k76n7",
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
+      "review_category": "pokemon",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
+      "first_detected_at": "2026-12-18T07:21:06.924649+00:00"
     }
   ],
-  "updated_at": "2026-12-18T07:11:14.037689+00:00"
+  "updated_at": "2026-12-18T07:21:33.892759+00:00"
 }

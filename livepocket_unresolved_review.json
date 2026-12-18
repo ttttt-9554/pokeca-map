@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "v21_97_manual_review_queue",
-  "as_of": "2026-12-18T07:11:24Z",
-  "total": 5,
+  "as_of": "2026-12-18T07:21:48Z",
+  "total": 6,
   "items": [
     {
       "url": "https://livepocket.jp/e/2a9e4",
@@ -67,6 +67,22 @@
       "last_checked_at": "2026-12-04T14:46:33.383310+00:00",
       "next_retry_at": "2026-12-05T14:46:33.383310+00:00",
       "queue": "ready"
+    },
+    {
+      "url": "https://livepocket.jp/e/k76n7",
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
+      "store_name": "",
+      "prefecture": "",
+      "application_end_at": "",
+      "missing": [
+        "store",
+        "deadline"
+      ],
+      "last_check_status": "ok",
+      "last_http_status": null,
+      "last_checked_at": "2026-12-18T07:21:33.892759+00:00",
+      "next_retry_at": "2026-12-19T07:21:33.892759+00:00",
+      "queue": "retry_wait"
     },
     {
       "url": "https://livepocket.jp/e/ob4te",
