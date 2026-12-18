@@ -39168,8 +39168,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/k76n7": {
-          "checked_at": "2026-12-18T07:21:33.892759+00:00",
-          "status": "checked_title",
+          "checked_at": "2026-12-18T13:31:32.495392+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -43349,8 +43349,8 @@
         },
         "https://livepocket.jp/e/k76n7": {
           "detected_at": "2026-12-18T07:21:06.924649+00:00",
-          "status": "checked_title",
-          "checked_at": "2026-12-18T07:21:33.892759+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-18T13:31:32.495392+00:00",
           "http_status": null
         }
       },
@@ -46352,6 +46352,11 @@
         "https://livepocket.jp/e/leuru": {
           "attempts": 1,
           "last_attempt_at": "2026-12-18T12:51:52.956573+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/k76n7": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-18T13:31:32.495392+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -56241,7 +56246,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-18T07:21:33.892759+00:00",
+          "checked_at": "2026-12-18T13:31:32.495392+00:00",
           "title_observed": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
           "genre": "pokemon",
           "product_origin": "",
@@ -66129,7 +66134,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/k76n7": {
-          "checked_at": "2026-12-18T07:21:33.892759+00:00",
+          "checked_at": "2026-12-18T13:31:32.495392+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
