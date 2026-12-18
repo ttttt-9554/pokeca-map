@@ -1,6 +1,6 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-18T06:41:01.140447+00:00",
+  "collected_at": "2026-12-18T06:50:59.950360+00:00",
   "unique_livepocket_urls": 1047,
   "items": [
     {
@@ -20532,13 +20532,12 @@
     },
     {
       "url": "https://livepocket.jp/e/leuru",
-      "discord_posted_at": "2026-12-18T06:40:42.686000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/leuru",
+      "store_name": "フルコンプ八王子本店",
+      "prefecture": "",
       "event_title": "【フルコンプ】12/26販売開始 ポケモンカード再販【抽選受付】",
-      "application_end_at": "2026-12-20T23:59:00+09:00",
       "application_start_at": "2026-12-18T13:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-20T23:59:00+09:00",
+      "discord_posted_at": "2026-12-18T06:40:42.686000+00:00",
       "stores": [
         {
           "name": "フルコンプ八王子本店",
@@ -20573,18 +20572,14 @@
           "prefecture": "北海道"
         }
       ],
-      "store_name": "フルコンプ八王子本店",
-      "prefecture": "",
-      "official_genre": "pokemon",
-      "official_event_title": "【フルコンプ】12/26販売開始 ポケモンカード再販【抽選受付】",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/leuru",
       "result_announcement_date": "2026-12-23",
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-28",
-      "first_detected_at": "2026-12-18T06:41:05.895580+00:00",
-      "field_sources": {
-        "stores_prefectures": "store_master_unique_exact_name_v21_146"
-      }
+      "review_category": "pokemon",
+      "first_detected_at": "2026-12-18T06:41:05.895580+00:00"
     }
   ],
-  "updated_at": "2026-12-18T06:41:40.858819+00:00"
+  "updated_at": "2026-12-18T06:51:08.056970+00:00"
 }
