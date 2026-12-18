@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-18T01:21:13.355884+00:00",
-  "unique_livepocket_urls": 1042,
+  "collected_at": "2026-12-18T02:00:54.485759+00:00",
+  "unique_livepocket_urls": 1043,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20404,7 +20404,67 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-17T12:26:00.274418+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/n2fb2izzyk",
+      "discord_posted_at": "2026-12-18T01:59:15.680000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/n2fb2izzyk",
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
+      "application_end_at": "2026-12-20T23:59:00+09:00",
+      "application_start_at": "2026-12-09T11:47:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "イトーヨーカドー大和鶴間店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ蘇我店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ亀有店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーららぽーと横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ西新井店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ北砂店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ橋本店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーあべの店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イトーヨーカドー グランツリー武蔵小杉店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "イトーヨーカドー大和鶴間店",
+      "prefecture": "",
+      "product_name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "product_name",
+      "official_genre": "pokemon",
+      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
+      "first_detected_at": "2026-12-18T02:01:02.486769+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     }
   ],
-  "updated_at": "2026-12-18T01:51:08.021093+00:00"
+  "updated_at": "2026-12-18T02:01:34.034966+00:00"
 }
