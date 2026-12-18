@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-18T06:00:59.059146+00:00",
+  "collected_at": "2026-12-18T06:41:01.140447+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1046,
+  "unique_livepocket_urls": 1047,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33650,33 +33650,97 @@
       "result_announcement_date": "2026-12-23",
       "purchase_start_date": "2026-12-24",
       "purchase_end_date": "2026-12-26"
+    },
+    {
+      "url": "https://livepocket.jp/e/leuru",
+      "discord_message_id": "1583373427140464700",
+      "discord_posted_at": "2026-12-18T06:40:42.686000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "https://livepocket.jp/e/leuru\n\n【フルコンプ】12/26販売開...のチケット情報｜LiveP...\n【フルコンプ】12/26販売開始　ポケモンカード再販【抽選受付】のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月28日(月)：フルコンプ【八王子、立川、町田、吉祥寺、新宿、仙台、福岡天神、札幌】(全国各地)：\nhttps://livepocket.jp/e/leuru",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/leuru",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      },
+      "event_title": "【フルコンプ】12/26販売開始 ポケモンカード再販【抽選受付】",
+      "application_end_at": "2026-12-20T23:59:00+09:00",
+      "application_start_at": "2026-12-18T13:00:00+09:00",
+      "stores": [
+        {
+          "name": "フルコンプ八王子本店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ立川南口店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ町田店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ吉祥寺店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ新宿南口店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ仙台駅前店",
+          "prefecture": "宮城県"
+        },
+        {
+          "name": "フルコンプ福岡天神店",
+          "prefecture": "福岡県"
+        },
+        {
+          "name": "フルコンプ札幌駅前店",
+          "prefecture": "北海道"
+        }
+      ],
+      "store_name": "フルコンプ八王子本店",
+      "prefecture": "",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-28"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 839,
-    "no_structured_details": 207
+    "no_structured_details": 208
   },
   "field_counts": {
-    "store_name": 637,
+    "store_name": 638,
     "prefecture": 570,
-    "event_title": 743,
+    "event_title": 744,
     "event_date": 1,
     "product_name": 174,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1006,
-    "application_start_at": 1002,
-    "stores_events": 637
+    "application_end_at": 1007,
+    "application_start_at": 1003,
+    "stores_events": 638
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583363252006682725"
+      "1551580466266644552": "1583373427140464700"
     },
     "last_run": {
-      "checked_at": "2026-12-18T06:00:59.059146+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-18T06:41:01.140447+00:00",
+      "new_urls": 1,
       "original_urls": 1046,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -34173,7 +34237,8 @@
         "1583302597903777944": "2026-12-18T02:01:01.338048+00:00",
         "1583313393396220024": "2026-12-18T02:42:12.500308+00:00",
         "1583320962466717807": "2026-12-18T03:21:03.035265+00:00",
-        "1583320704558964776": "2026-12-18T03:21:03.035265+00:00"
+        "1583320704558964776": "2026-12-18T03:21:03.035265+00:00",
+        "1583373427140464700": "2026-12-18T06:41:04.522302+00:00"
       },
       "checked_search_urls": {}
     },
@@ -38948,6 +39013,11 @@
           "checked_at": "2026-12-18T03:21:31.360555+00:00",
           "status": "checked_title",
           "http_status": null
+        },
+        "https://livepocket.jp/e/leuru": {
+          "checked_at": "2026-12-18T06:41:31.923856+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -43098,6 +43168,12 @@
           "detected_at": "2026-12-18T03:21:04.787263+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/leuru": {
+          "detected_at": "2026-12-18T06:41:05.895580+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-18T06:41:31.923856+00:00",
           "http_status": null
         }
       },
@@ -55919,6 +55995,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/leuru": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-18T06:41:31.923856+00:00",
+          "title_observed": "【フルコンプ】12/26販売開始 ポケモンカード再販【抽選受付】",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -65737,6 +65824,19 @@
         },
         "https://livepocket.jp/e/ob4te": {
           "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/leuru": {
+          "checked_at": "2026-12-18T06:41:31.923856+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
