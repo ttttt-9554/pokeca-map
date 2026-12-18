@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-18T02:00:54.485759+00:00",
-  "unique_livepocket_urls": 1043,
+  "collected_at": "2026-12-18T02:42:10.384372+00:00",
+  "unique_livepocket_urls": 1044,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20459,7 +20459,34 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-18T02:01:02.486769+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/6yzcy",
+      "discord_posted_at": "2026-12-18T02:42:09.526000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/6yzcy",
+      "event_title": "【古本市場与野本町店】ポケカ抽選販売（拡張パック 30th CELEBRATION）",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-18T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "古本市場与野本町店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場与野本町店",
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【古本市場与野本町店】ポケカ抽選販売（拡張パック 30th CELEBRATION）",
+      "result_announcement_date": "2026-12-22",
+      "purchase_start_date": "2026-12-25",
+      "purchase_end_date": "2026-12-27",
+      "first_detected_at": "2026-12-18T02:42:14.058259+00:00"
     }
   ],
-  "updated_at": "2026-12-18T02:41:10.931485+00:00"
+  "updated_at": "2026-12-18T02:42:44.334440+00:00"
 }
