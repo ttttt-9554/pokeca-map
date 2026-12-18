@@ -20578,7 +20578,12 @@
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-28",
       "review_category": "pokemon",
-      "first_detected_at": "2026-12-18T06:41:05.895580+00:00"
+      "official_genre": "pokemon",
+      "official_event_title": "【フルコンプ】12/26販売開始 ポケモンカード再販【抽選受付】",
+      "first_detected_at": "2026-12-18T06:41:05.895580+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     },
     {
       "url": "https://livepocket.jp/e/6zvru",
@@ -20658,5 +20663,5 @@
       "first_detected_at": "2026-12-18T07:21:06.924649+00:00"
     }
   ],
-  "updated_at": "2026-12-18T12:41:10.998866+00:00"
+  "updated_at": "2026-12-18T12:51:59.941295+00:00"
 }
