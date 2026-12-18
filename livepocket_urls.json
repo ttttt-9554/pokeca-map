@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-18T14:21:01.513432+00:00",
+  "collected_at": "2026-12-18T15:01:03.879976+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -33867,10 +33867,10 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583486999451672637"
+      "1551580466266644552": "1583499133849837578"
     },
     "last_run": {
-      "checked_at": "2026-12-18T14:21:01.513432+00:00",
+      "checked_at": "2026-12-18T15:01:03.879976+00:00",
       "new_urls": 0,
       "original_urls": 1051,
       "suspect_legacy_store_names": 0,
@@ -39133,7 +39133,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/6yzcy": {
-          "checked_at": "2026-12-18T08:51:36.257155+00:00",
+          "checked_at": "2026-12-18T15:01:34.501891+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -43308,7 +43308,7 @@
         "https://livepocket.jp/e/6yzcy": {
           "detected_at": "2026-12-18T02:42:14.058259+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-18T08:51:36.257155+00:00",
+          "checked_at": "2026-12-18T15:01:34.501891+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ob4te": {
@@ -46335,8 +46335,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/6yzcy": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-18T08:51:36.257155+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-18T15:01:34.501891+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/ob4te": {
@@ -56169,7 +56169,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-18T08:51:36.257155+00:00",
+          "checked_at": "2026-12-18T15:01:34.501891+00:00",
           "title_observed": "【古本市場与野本町店】ポケカ抽選販売（拡張パック 30th CELEBRATION）",
           "genre": "pokemon",
           "product_origin": "",
@@ -66043,7 +66043,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/6yzcy": {
-          "checked_at": "2026-12-18T08:51:36.257155+00:00",
+          "checked_at": "2026-12-18T15:01:34.501891+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
