@@ -10,6 +10,17 @@
     return Number.isFinite(n)&&n>=0?n:0;
   };
   const integer=value=>Number.isSafeInteger(Number(value))&&Number(value)>=0?Number(value):0;
+  const runCount=value=>Number.isSafeInteger(value)&&value>=0?value+'回':'未取得';
+  function describeError(error,status){
+    const code=error?.code;
+    if(status===401||code==='PGRST301'||code==='PGRST303')
+      return {clearData:true,message:'ログイン状態を確認できません。Discordで再ログインしてください。'};
+    if(status===403||code==='42501')
+      return {clearData:true,message:'使用状況を確認するには開発者権限が必要です。'};
+    if(code==='57014'||error?.name==='TimeoutError'||status===504)
+      return {message:'集計がタイムアウトしました。「最新の使用状況」で再試行してください。'};
+    return {message:'使用状況を取得できませんでした。少し待って「最新の使用状況」を押してください。'};
+  }
   const safe=value=>String(value??'').replace(/[&<>"']/g,c=>({
     '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
   })[c]);
@@ -51,9 +62,9 @@
         'バケット '+integer(data.storage_buckets)+'個')+
       stat('定期ジョブ',integer(data.cron_active)+' / '+integer(data.cron_jobs),
         '有効 / 登録済み')+
-      stat('Cron実行／24時間',integer(data.cron_runs_24h)+'回',
+      stat('Cron実行／24時間',runCount(data.cron_runs_24h),
         'Cronの実行記録')+
-      stat('Cron失敗／24時間',integer(data.cron_failed_24h)+'回',
+      stat('Cron失敗／24時間',runCount(data.cron_failed_24h),
         'Cronの失敗記録（外部API成功とは別）');
     const rows=Array.isArray(data.top_tables)?data.top_tables.slice(0,8):[];
     const top=Math.max(1,...rows.map(r=>safeN(r.bytes)));
@@ -67,14 +78,20 @@
     }).join(''):'<p class="hint">テーブル情報がありません。</p>';
     panel.hidden=false;
     const date=Date.parse(data.observed_at);
-    $('sbUsageStatus').textContent='✅ 最終取得：'+(Number.isFinite(date)
+    const partial=data.cron_runs_24h==null||data.cron_failed_24h==null;
+    $('sbUsageStatus').textContent=(partial?'⚠ ':'✅ ')+'最終取得：'+(Number.isFinite(date)
       ?new Date(date).toLocaleString('ja-JP',{timeZone:'Asia/Tokyo',
         year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'})
-      :'時刻未確認')+'（日本時間）';
+      :'時刻未確認')+'（日本時間）'+(partial
+        ?'　直近24時間のCron集計が間に合いませんでした。「最新の使用状況」で再試行できます。':'');
   }
   function clear(){
     ++generation;lastLoaded=0;busy=null;
     const box=$('sbUsageContent');if(box)box.hidden=true;
+    for(const id of ['sbUsageCapacity','sbUsageStats','sbUsageTables']){
+      const el=$(id);if(el)el.innerHTML='';
+    }
+    const button=$('sbUsageReload');if(button)button.disabled=false;
     const status=$('sbUsageStatus');if(status)status.textContent='開くと使用状況を読み込みます。';
   }
   function onAuthChanged(){
@@ -91,22 +108,30 @@
     if(button)button.disabled=true;
     if(status)status.textContent='🔄 使用量を取得しています…';
     const task=(async()=>{
+      let response;
       try{
-        const {data,error}=await options.getClient().rpc(RPC);
+        response=await options.getClient().rpc(RPC);
+        const {data,error}=response;
         if(error)throw error;
         if(!allow()||uid!==String(options.getUserId())||seq!==generation)return false;
         if(data?.schema_version!==1||!Array.isArray(data.top_tables)||
-           !Number.isFinite(Number(data.database_bytes)))throw Error('Invalid usage response');
+           data.database_bytes==null||!Number.isFinite(Number(data.database_bytes)))throw Error('Invalid usage response');
         render(data);lastLoaded=Date.now();return true;
       }catch(e){
-        if(allow()&&seq===generation&&status)
-          status.textContent='⚠ 使用量を取得できません。ログイン状態かRPCの権限を確認してください。';
+        if(allow()&&seq===generation&&uid===String(options.getUserId())){
+          const {message,clearData}=describeError(e,response?.status);
+          if(clearData)clear();
+          lastLoaded=0;
+          if(status)status.textContent='⚠ '+message+($('sbUsageContent')?.hidden===false
+            ?'　前回取得した値を表示しています。':'');
+        }
         return false;
-      }finally{
-        if(button)button.disabled=false;
-        if(busy===task)busy=null;
       }
-    })();
+    })().finally(()=>{
+      if(busy!==task)return;
+      if(button)button.disabled=false;
+      busy=null;
+    });
     busy=task;return task;
   }
   function init(config){

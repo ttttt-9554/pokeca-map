@@ -15,6 +15,12 @@ assert.match(sql,/Developer access required/);
 assert.match(sql,/REVOKE ALL ON FUNCTION public\.toreca_developer_usage_v1/);
 assert.match(sql,/pg_database_size/);
 assert.match(sql,/cron_failed_24h/);
+assert.equal((sql.match(/FROM\s+cron\.job_run_details\b/gi)||[]).length,1,
+  'Count runs and failures in the same pass');
+assert.match(sql,/ORDER BY d\.runid DESC\s+LIMIT batch_size/i);
+assert.match(sql,/last_id := batch\.first_id - 1/);
+assert.match(sql,/r\.start_time >= cutoff AND r\.status='failed'/);
+assert.match(sql,/runs_24h := NULL;\s+failures_24h := NULL;/);
 function node(){
   const handlers={};
   return {handlers,hidden:true,disabled:false,innerHTML:'',textContent:'',
@@ -36,11 +42,12 @@ const context={window:{},document:{getElementById:id=>nodes[id]||null},
 vm.runInNewContext(js,context,{timeout:1000});
 const usage=context.window.TorecaSupabaseUsage;
 assert.equal(typeof usage?.init,'function');
+let response={data:mock,error:null};
 usage.init({isDev:()=>developer,getUserId:()=>user,
   getClient:()=>({rpc:async name=>{
     assert.equal(name,'toreca_developer_usage_v1');
     rpcCalls++;
-    return {data:mock,error:null};
+    return response;
   }})});
 (async()=>{
   assert.equal(await usage.refresh(true),false,'Guest must not fetch usage');
@@ -53,15 +60,50 @@ usage.init({isDev:()=>developer,getUserId:()=>user,
   assert.match(nodes.sbUsageCapacity.innerHTML,/9\.5%/);
   assert.match(nodes.sbUsageStats.innerHTML,/定期ジョブ/);
   assert.match(nodes.sbUsageStats.innerHTML,/Cron失敗/);
+  assert.match(nodes.sbUsageStats.innerHTML,/>0回</);
   assert.doesNotMatch(nodes.sbUsageTables.innerHTML,/<script>/);
   assert.match(nodes.sbUsageTables.innerHTML,/&lt;script&gt;/);
   assert.equal(await usage.refresh(),true,'Cache the snapshot for 60 seconds');
   assert.equal(rpcCalls,1);
   assert.equal(await usage.refresh(true),true,'Manual refresh must fetch');
   assert.equal(rpcCalls,2);
-  user='';developer=false;usage.onAuthChanged();
-  assert.equal(nodes.sbUsageContent.hidden,true,'Clear sensitive stats on logout');
+  response={error:{code:'57014',message:'internal SQL error'},status:500};
   assert.equal(await usage.refresh(true),false);
-  assert.equal(rpcCalls,2);
-  console.log('Supabase usage: developer only, quota bars, safe rendering, cache and logout passed');
+  assert.match(nodes.sbUsageStatus.textContent,/タイムアウト.*前回/);
+  assert.doesNotMatch(nodes.sbUsageStatus.textContent,/ログイン|権限|SQL/);
+  assert.equal(nodes.sbUsageReload.disabled,false);
+  response={data:{...mock,cron_runs_24h:null,cron_failed_24h:null}};
+  assert.equal(await usage.refresh(),true,'An error invalidates the cache');
+  assert.equal(nodes.sbUsageContent.hidden,false);
+  assert.match(nodes.sbUsageCapacity.innerHTML,/9\.5%/);
+  assert.equal(nodes.sbUsageStats.innerHTML.match(/未取得/g).length,2);
+  assert.doesNotMatch(nodes.sbUsageStats.innerHTML,/>0回</);
+  assert.match(nodes.sbUsageStatus.textContent,/Cron.*再試行/);
+  response={error:{code:'42501'}};
+  assert.equal(await usage.refresh(true),false);
+  assert.match(nodes.sbUsageStatus.textContent,/開発者権限/);
+  assert.equal(nodes.sbUsageContent.hidden,true);
+  assert.equal(nodes.sbUsageStats.innerHTML,'');
+  response={error:{},status:401};
+  assert.equal(await usage.refresh(true),false);
+  assert.match(nodes.sbUsageStatus.textContent,/再ログイン/);
+  response={error:{},status:503};
+  assert.equal(await usage.refresh(true),false);
+  assert.doesNotMatch(nodes.sbUsageStatus.textContent,/ログイン|権限/);
+  response={data:mock};
+  assert.equal(await usage.refresh(true),true);
+  let finish;
+  response=new Promise(resolve=>{finish=resolve;});
+  const pending=usage.refresh(true);
+  assert.equal(usage.refresh(true),pending,'A double click shares a request');
+  const callsBeforeLogout=rpcCalls;
+  user='';developer=false;usage.onAuthChanged();
+  finish({data:mock});
+  assert.equal(await pending,false);
+  assert.equal(nodes.sbUsageContent.hidden,true,'Clear sensitive stats on logout');
+  assert.equal(nodes.sbUsageReload.disabled,false);
+  assert.equal(nodes.sbUsageTables.innerHTML,'');
+  assert.equal(await usage.refresh(true),false);
+  assert.equal(rpcCalls,callsBeforeLogout);
+  console.log('Supabase usage: access control, rendering, partial counts, timeouts, retries and logout passed');
 })().catch(e=>{console.error(e);process.exitCode=1});
