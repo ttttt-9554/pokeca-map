@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-18T03:10:54.318490+00:00",
+  "collected_at": "2026-12-18T03:20:59.739226+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1044,
+  "unique_livepocket_urls": 1046,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33582,33 +33582,101 @@
       "result_announcement_date": "2026-12-22",
       "purchase_start_date": "2026-12-25",
       "purchase_end_date": "2026-12-27"
+    },
+    {
+      "url": "https://livepocket.jp/e/b8-bc",
+      "discord_message_id": "1583320962466717807",
+      "discord_posted_at": "2026-12-18T03:12:14.133000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\n古本市場新小岩店\n受付終了: 12/19 22:00（残り1日9時間）\nhttps://livepocket.jp/e/b8-bc\n\n【古本市場新小岩店】ポケカ抽選...のチケット情...\n【古本市場新小岩店】ポケカ抽選販売（拡張パック 30th CELEBRATION）のチケット情報・予約・購入はライブポケットで。|2026年12月24日(木)〜2026年12月26日(土)：古本市場新小岩店(東京都)：\nhttps://livepocket.jp/e/b8-bc",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/b8-bc",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場新小岩店】ポケカ抽選販売（拡張パック 30th CELEBRATION）",
+      "application_end_at": "2026-12-19T22:00:00+09:00",
+      "application_start_at": "2026-12-18T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場新小岩店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "古本市場新小岩店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-21",
+      "purchase_start_date": "2026-12-24",
+      "purchase_end_date": "2026-12-26"
+    },
+    {
+      "url": "https://livepocket.jp/e/ob4te",
+      "discord_message_id": "1583320704558964776",
+      "discord_posted_at": "2026-12-18T03:11:12.643000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍東京都\n古本市場西大島駅前店\n受付終了: 12/19 20:05（残り1日7時間）\nhttps://livepocket.jp/e/ob4te\n\n【古本市場西大島駅前店】　ポケ...のチケット情...\n【古本市場西大島駅前店】　ポケカ店頭抽選販売（30thセレブレーション）のチケット情報・予約・購入はライブポケットで。|2026年12月24日(木)〜2026年12月26日(土)：古本市場西大島駅前店(東京都)：\nhttps://livepocket.jp/e/ob4te",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ob4te",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場西大島駅前店】 ポケカ店頭抽選販売（30thセレブレーション）",
+      "stores": [
+        {
+          "name": "古本市場西大島駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "古本市場西大島駅前店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-24",
+      "purchase_end_date": "2026-12-26"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 837,
-    "no_structured_details": 207
+    "no_structured_details": 209
   },
   "field_counts": {
-    "store_name": 635,
-    "prefecture": 568,
-    "event_title": 741,
+    "store_name": 637,
+    "prefecture": 570,
+    "event_title": 743,
     "event_date": 1,
     "product_name": 174,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1005,
-    "application_start_at": 1001,
-    "stores_events": 635
+    "application_end_at": 1006,
+    "application_start_at": 1002,
+    "stores_events": 637
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583319198913003541"
+      "1551580466266644552": "1583320962466717807"
     },
     "last_run": {
-      "checked_at": "2026-12-18T03:10:54.318490+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-18T03:20:59.739226+00:00",
+      "new_urls": 2,
       "original_urls": 1044,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -34103,7 +34171,9 @@
         "1583074060923834459": "2026-12-17T10:55:58.590228+00:00",
         "1583095965177352283": "2026-12-17T12:25:58.949050+00:00",
         "1583302597903777944": "2026-12-18T02:01:01.338048+00:00",
-        "1583313393396220024": "2026-12-18T02:42:12.500308+00:00"
+        "1583313393396220024": "2026-12-18T02:42:12.500308+00:00",
+        "1583320962466717807": "2026-12-18T03:21:03.035265+00:00",
+        "1583320704558964776": "2026-12-18T03:21:03.035265+00:00"
       },
       "checked_search_urls": {}
     },
@@ -38868,6 +38938,16 @@
           "checked_at": "2026-12-18T02:42:44.334440+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/b8-bc": {
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ob4te": {
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "status": "checked_title",
+          "http_status": null
         }
       }
     },
@@ -43006,6 +43086,18 @@
           "detected_at": "2026-12-18T02:42:14.058259+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-18T02:42:44.334440+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/ob4te": {
+          "detected_at": "2026-12-18T03:21:04.787263+00:00",
+          "status": "checked_title",
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/b8-bc": {
+          "detected_at": "2026-12-18T03:21:04.787263+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
           "http_status": null
         }
       },
@@ -55805,6 +55897,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/b8-bc": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "title_observed": "【古本市場新小岩店】ポケカ抽選販売（拡張パック 30th CELEBRATION）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/ob4te": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "title_observed": "【古本市場西大島駅前店】 ポケカ店頭抽選販売（30thセレブレーション）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -65597,6 +65711,32 @@
         },
         "https://livepocket.jp/e/6yzcy": {
           "checked_at": "2026-12-18T02:42:44.334440+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/b8-bc": {
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/ob4te": {
+          "checked_at": "2026-12-18T03:21:31.360555+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "v21_97_manual_review_queue",
-  "as_of": "2026-12-18T03:11:15Z",
-  "total": 4,
+  "as_of": "2026-12-18T03:21:53Z",
+  "total": 5,
   "items": [
     {
       "url": "https://livepocket.jp/e/2a9e4",
@@ -67,6 +67,21 @@
       "last_checked_at": "2026-12-04T14:46:33.383310+00:00",
       "next_retry_at": "2026-12-05T14:46:33.383310+00:00",
       "queue": "ready"
+    },
+    {
+      "url": "https://livepocket.jp/e/ob4te",
+      "event_title": "【古本市場西大島駅前店】 ポケカ店頭抽選販売（30thセレブレーション）",
+      "store_name": "古本市場西大島駅前店",
+      "prefecture": "東京都",
+      "application_end_at": "",
+      "missing": [
+        "deadline"
+      ],
+      "last_check_status": "ok",
+      "last_http_status": null,
+      "last_checked_at": "2026-12-18T03:21:31.360555+00:00",
+      "next_retry_at": "2026-12-19T03:21:31.360555+00:00",
+      "queue": "retry_wait"
     }
   ]
 }
