@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-19T01:06:00.639317+00:00",
+  "collected_at": "2026-12-19T01:25:58.526119+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1052,
+  "unique_livepocket_urls": 1053,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33881,34 +33881,68 @@
       "result_announcement_date": "2026-12-23",
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-27"
+    },
+    {
+      "url": "https://livepocket.jp/e/pn1k3",
+      "discord_message_id": "1583654950309728367",
+      "discord_posted_at": "2026-12-19T01:19:23.040000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\n古本市場三芳店\n受付終了: 12/19 21:00（残り10時間40分）\nhttps://livepocket.jp/e/pn1k3\n\n【古本市場三芳店】抽選販売ポケ...のチケット情...\n【古本市場三芳店】抽選販売ポケモンカードゲーム 「30th CELEBRATION カードセット」のチケット情報・予約・購入はライブポケットで。|2026年12月24日(木)〜2026年12月27日(日)：古本市場三芳店(埼玉県)：\nhttps://livepocket.jp/e/pn1k3",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/pn1k3",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場三芳店】抽選販売ポケモンカードゲーム 「30th CELEBRATION カードセット」",
+      "application_end_at": "2026-12-19T21:00:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場三芳店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場三芳店",
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-22"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 841,
-    "no_structured_details": 211
+    "no_structured_details": 212
   },
   "field_counts": {
-    "store_name": 642,
-    "prefecture": 574,
-    "event_title": 749,
+    "store_name": 643,
+    "prefecture": 575,
+    "event_title": 750,
     "event_date": 1,
     "product_name": 176,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1011,
-    "application_start_at": 1007,
-    "stores_events": 642
+    "application_end_at": 1012,
+    "application_start_at": 1008,
+    "stores_events": 643
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583651088563707936"
+      "1551580466266644552": "1583654950309728367"
     },
     "last_run": {
-      "checked_at": "2026-12-19T01:06:00.639317+00:00",
+      "checked_at": "2026-12-19T01:25:58.526119+00:00",
       "new_urls": 1,
-      "original_urls": 1051,
+      "original_urls": 1052,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -34408,7 +34442,8 @@
         "1583373427140464700": "2026-12-18T06:41:04.522302+00:00",
         "1583376211500077176": "2026-12-18T07:01:12.063413+00:00",
         "1583382638838808606": "2026-12-18T07:21:05.022542+00:00",
-        "1583651088563707936": "2026-12-19T01:06:04.697621+00:00"
+        "1583651088563707936": "2026-12-19T01:06:04.697621+00:00",
+        "1583654950309728367": "2026-12-19T01:26:00.280280+00:00"
       },
       "checked_search_urls": {}
     },
@@ -39213,6 +39248,11 @@
           "checked_at": "2026-12-19T01:06:33.870613+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/pn1k3": {
+          "checked_at": "2026-12-19T01:26:24.619930+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -43399,6 +43439,12 @@
           "detected_at": "2026-12-19T01:06:06.452937+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-19T01:06:33.870613+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/pn1k3": {
+          "detected_at": "2026-12-19T01:26:01.810041+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-19T01:26:24.619930+00:00",
           "http_status": null
         }
       },
@@ -56311,6 +56357,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/pn1k3": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-19T01:26:24.619930+00:00",
+          "title_observed": "【古本市場三芳店】抽選販売ポケモンカードゲーム 「30th CELEBRATION カードセット」",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -66207,6 +66264,19 @@
         },
         "https://livepocket.jp/e/w5_hy": {
           "checked_at": "2026-12-19T01:06:33.870613+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/pn1k3": {
+          "checked_at": "2026-12-19T01:26:24.619930+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
