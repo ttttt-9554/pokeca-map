@@ -39925,7 +39925,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/zbxfr": {
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -39985,8 +39985,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/sniy8": {
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/ilcg6": {
@@ -44212,7 +44212,7 @@
         "https://livepocket.jp/e/zbxfr": {
           "detected_at": "2026-12-19T03:06:04.406399+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/g5yz9": {
@@ -44277,8 +44277,8 @@
         },
         "https://livepocket.jp/e/sniy8": {
           "detected_at": "2026-12-19T09:06:06.586992+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/ilcg6": {
@@ -47316,8 +47316,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/zbxfr": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-19T09:06:35.435139+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-19T15:11:37.984067+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/gw6de": {
@@ -47353,6 +47353,11 @@
         "https://livepocket.jp/e/g6udf": {
           "attempts": 1,
           "last_attempt_at": "2026-12-19T14:07:08.428966+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/sniy8": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-19T15:11:37.984067+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -57286,7 +57291,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "title_observed": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
           "genre": "pokemon",
           "product_origin": "",
@@ -57418,7 +57423,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "title_observed": "【古本市場戸田店】ポケカ抽選販売（30th CELEBRATION）",
           "genre": "pokemon",
           "product_origin": "",
@@ -67391,7 +67396,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/zbxfr": {
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -67547,7 +67552,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/sniy8": {
-          "checked_at": "2026-12-19T09:06:35.435139+00:00",
+          "checked_at": "2026-12-19T15:11:37.984067+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,

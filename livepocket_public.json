@@ -20789,7 +20789,12 @@
       "purchase_start_date": "2026-12-27",
       "purchase_end_date": "2026-12-29",
       "review_category": "pokemon",
-      "first_detected_at": "2026-12-19T03:06:04.406399+00:00"
+      "official_genre": "pokemon",
+      "official_event_title": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
+      "first_detected_at": "2026-12-19T03:06:04.406399+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     },
     {
       "url": "https://livepocket.jp/e/ewvk0",
@@ -21069,6 +21074,8 @@
       "pokemon_map_match": "30th CELEBRATION",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "【古本市場戸田店】ポケカ抽選販売（30th CELEBRATION）",
       "first_detected_at": "2026-12-19T09:06:06.586992+00:00"
     },
     {
@@ -21116,26 +21123,25 @@
     },
     {
       "url": "https://livepocket.jp/e/4rny6",
-      "discord_posted_at": "2026-12-19T15:00:24.281000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/4rny6",
-      "event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「進化の境地」購入券 抽選",
-      "application_end_at": "2026-12-21T23:59:00+09:00",
-      "application_start_at": "2026-12-19T10:00:00+09:00",
-      "product_name": "ドラゴンボールカードゲームFusionWorld スタートデッキex",
       "store_name": "キデイランドららぽーと富士見店",
+      "prefecture": "埼玉県",
+      "product_name": "ドラゴンボールカードゲームFusionWorld スタートデッキex",
+      "event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「進化の境地」購入券 抽選",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "discord_posted_at": "2026-12-19T15:00:24.281000+00:00",
       "stores": [
         {
           "name": "キデイランドららぽーと富士見店",
           "prefecture": "埼玉県"
         }
       ],
-      "prefecture": "埼玉県",
-      "official_event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「進化の境地」購入券 抽選",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/4rny6",
       "result_announcement_date": "2026-12-25",
       "result_announcement_time": "18:00",
       "first_detected_at": "2026-12-19T15:01:07.801972+00:00"
     }
   ],
-  "updated_at": "2026-12-19T15:01:33.793340+00:00"
+  "updated_at": "2026-12-19T15:11:51.581263+00:00"
 }
