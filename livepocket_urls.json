@@ -39950,12 +39950,12 @@
           "http_status": null
         },
         "https://livepocket.jp/e/gw6de": {
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/gv6ja": {
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -44236,13 +44236,13 @@
         "https://livepocket.jp/e/gv6ja": {
           "detected_at": "2026-12-19T04:36:07.139878+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/gw6de": {
           "detected_at": "2026-12-19T04:36:07.139878+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/92wo-": {
@@ -47321,13 +47321,13 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/gw6de": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-19T10:46:25.326271+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-19T16:51:30.638309+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/gv6ja": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-19T10:46:25.326271+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-19T16:51:30.638309+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/92wo-": {
@@ -57351,7 +57351,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "title_observed": "【ふるいちイオンモール土浦店】ポケカ抽選販売（拡張パック30th CELEBRATION）",
           "genre": "pokemon",
           "product_origin": "",
@@ -57362,7 +57362,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "title_observed": "店頭販売分抽選 PM MEGA 拡張パック「30th CELEBRATION」",
           "genre": "",
           "product_origin": "",
@@ -67466,7 +67466,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/gw6de": {
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -67479,7 +67479,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/gv6ja": {
-          "checked_at": "2026-12-19T10:46:25.326271+00:00",
+          "checked_at": "2026-12-19T16:51:30.638309+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
