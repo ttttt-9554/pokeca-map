@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-19T06:05:56.983027+00:00",
-  "unique_livepocket_urls": 1063,
+  "collected_at": "2026-12-19T06:36:02.634342+00:00",
+  "unique_livepocket_urls": 1064,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20973,7 +20973,34 @@
       "purchase_end_date": "2026-12-30",
       "review_category": "pokemon",
       "first_detected_at": "2026-12-19T05:56:16.154229+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/p8dcj",
+      "discord_posted_at": "2026-12-19T06:28:13.549000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/p8dcj",
+      "event_title": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 抽選販売",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-18T08:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ＴＳＵＴＡＹＡ真岡店",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "ＴＳＵＴＡＹＡ真岡店",
+      "prefecture": "栃木県",
+      "pokemon_map_match": "スタートデッキ100 バトルコレクション",
+      "pokemon_map_type": "deck",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 抽選販売",
+      "result_announcement_date": "2026-12-22",
+      "purchase_start_date": "2026-12-24",
+      "purchase_end_date": "2026-12-28",
+      "first_detected_at": "2026-12-19T06:36:08.354153+00:00"
     }
   ],
-  "updated_at": "2026-12-19T06:26:06.220554+00:00"
+  "updated_at": "2026-12-19T06:36:40.458083+00:00"
 }

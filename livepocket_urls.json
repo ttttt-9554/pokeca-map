@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-19T06:05:56.983027+00:00",
+  "collected_at": "2026-12-19T06:36:02.634342+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1063,
+  "unique_livepocket_urls": 1064,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -34313,33 +34313,69 @@
       "result_announcement_date": "2026-12-23",
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-30"
+    },
+    {
+      "url": "https://livepocket.jp/e/p8dcj",
+      "discord_message_id": "1583732672897884300",
+      "discord_posted_at": "2026-12-19T06:28:13.549000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "https://livepocket.jp/e/p8dcj\n\nポケモンカードゲーム MEGA...のチケット情報｜LiveP...\nポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 抽選販売のチケット情報・予約・購入はライブポケットで。|2026年12月24日(木)〜2026年12月28日(月)：ＴＳＵＴＡＹＡ真岡店(栃木県)：\nhttps://livepocket.jp/e/p8dcj",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/p8dcj",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 抽選販売",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-18T08:00:00+09:00",
+      "stores": [
+        {
+          "name": "ＴＳＵＴＡＹＡ真岡店",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "ＴＳＵＴＡＹＡ真岡店",
+      "prefecture": "栃木県",
+      "result_announcement_date": "2026-12-22",
+      "purchase_start_date": "2026-12-24",
+      "purchase_end_date": "2026-12-28"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 848,
-    "no_structured_details": 215
+    "no_structured_details": 216
   },
   "field_counts": {
-    "store_name": 653,
-    "prefecture": 584,
-    "event_title": 760,
+    "store_name": 654,
+    "prefecture": 585,
+    "event_title": 761,
     "event_date": 1,
     "product_name": 181,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1022,
-    "application_start_at": 1018,
-    "stores_events": 653
+    "application_end_at": 1023,
+    "application_start_at": 1019,
+    "stores_events": 654
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583725651817402400"
+      "1551580466266644552": "1583732672897884300"
     },
     "last_run": {
-      "checked_at": "2026-12-19T06:05:56.983027+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-19T06:36:02.634342+00:00",
+      "new_urls": 1,
       "original_urls": 1063,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -34850,7 +34886,8 @@
         "1583702254345658448": "2026-12-19T04:36:05.420429+00:00",
         "1583701994760048690": "2026-12-19T04:36:05.420429+00:00",
         "1583716317268279296": "2026-12-19T05:26:01.880002+00:00",
-        "1583723355188625551": "2026-12-19T05:56:14.614182+00:00"
+        "1583723355188625551": "2026-12-19T05:56:14.614182+00:00",
+        "1583732672897884300": "2026-12-19T06:36:06.959240+00:00"
       },
       "checked_search_urls": {}
     },
@@ -39710,6 +39747,11 @@
           "checked_at": "2026-12-19T05:56:54.210395+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/p8dcj": {
+          "checked_at": "2026-12-19T06:36:40.458083+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -43962,6 +44004,12 @@
           "detected_at": "2026-12-19T05:56:16.154229+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-19T05:56:54.210395+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/p8dcj": {
+          "detected_at": "2026-12-19T06:36:08.354153+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-19T06:36:40.458083+00:00",
           "http_status": null
         }
       },
@@ -56995,6 +57043,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/p8dcj": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-19T06:36:40.458083+00:00",
+          "title_observed": "ポケモンカードゲーム MEGA スタートデッキ100 バトルコレクション 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -67034,6 +67093,19 @@
         },
         "https://livepocket.jp/e/l_n-m": {
           "checked_at": "2026-12-19T05:56:54.210395+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/p8dcj": {
+          "checked_at": "2026-12-19T06:36:40.458083+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
