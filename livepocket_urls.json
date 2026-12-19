@@ -39990,8 +39990,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/ilcg6": {
-          "checked_at": "2026-12-19T09:56:32.204050+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-19T16:01:29.980665+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/s_wdh": {
@@ -44283,8 +44283,8 @@
         },
         "https://livepocket.jp/e/ilcg6": {
           "detected_at": "2026-12-19T09:56:04.066317+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-19T09:56:32.204050+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-19T16:01:29.980665+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/s_wdh": {
@@ -47358,6 +47358,11 @@
         "https://livepocket.jp/e/sniy8": {
           "attempts": 1,
           "last_attempt_at": "2026-12-19T15:11:37.984067+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/ilcg6": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-19T16:01:29.980665+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -57434,7 +57439,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-19T09:56:32.204050+00:00",
+          "checked_at": "2026-12-19T16:01:29.980665+00:00",
           "title_observed": "ポケカ抽選販売(30th)",
           "genre": "pokemon",
           "product_origin": "",
@@ -67565,7 +67570,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/ilcg6": {
-          "checked_at": "2026-12-19T09:56:32.204050+00:00",
+          "checked_at": "2026-12-19T16:01:29.980665+00:00",
           "reason": "official_title_detected",
           "candidate_count": 2,
           "valid_candidate_count": 1,
