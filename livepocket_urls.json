@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-18T15:01:03.879976+00:00",
+  "collected_at": "2026-12-19T01:06:00.639317+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1051,
+  "unique_livepocket_urls": 1052,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -33845,33 +33845,69 @@
         "event_title": "v14_livepocket_page_title"
       },
       "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売"
+    },
+    {
+      "url": "https://livepocket.jp/e/w5_hy",
+      "discord_message_id": "1583651088563707936",
+      "discord_posted_at": "2026-12-19T01:04:02.328000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍茨城県\nふるいちイオンモール水戸内原店\n受付終了: 12/20 21:01（残り1日10時間）\nhttps://livepocket.jp/e/w5_hy\n\n【ふるいちイオンモール水戸内原...のチケット情...\n【ふるいちイオンモール水戸内原店】　ポケカ店頭抽選販売（ポケモンＭ　拡張　３０ｔｈ　ＣＥＬＥＢＲＡＴＩＯＮ）のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月27日(日)：ふるいちイオンモール水戸内原店(茨城県)：\nhttps://livepocket.jp/e/w5_hy",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/w5_hy",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいちイオンモール水戸内原店】 ポケカ店頭抽選販売（ポケモンＭ 拡張 ３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）",
+      "application_end_at": "2026-12-20T21:01:00+09:00",
+      "application_start_at": "2026-12-18T21:45:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール水戸内原店",
+          "prefecture": "茨城県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール水戸内原店",
+      "prefecture": "茨城県",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-27"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 841,
-    "no_structured_details": 210
+    "no_structured_details": 211
   },
   "field_counts": {
-    "store_name": 641,
-    "prefecture": 573,
-    "event_title": 748,
+    "store_name": 642,
+    "prefecture": 574,
+    "event_title": 749,
     "event_date": 1,
     "product_name": 176,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1010,
-    "application_start_at": 1006,
-    "stores_events": 641
+    "application_end_at": 1011,
+    "application_start_at": 1007,
+    "stores_events": 642
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583499133849837578"
+      "1551580466266644552": "1583651088563707936"
     },
     "last_run": {
-      "checked_at": "2026-12-18T15:01:03.879976+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-19T01:06:00.639317+00:00",
+      "new_urls": 1,
       "original_urls": 1051,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -34371,7 +34407,8 @@
         "1583320704558964776": "2026-12-18T03:21:03.035265+00:00",
         "1583373427140464700": "2026-12-18T06:41:04.522302+00:00",
         "1583376211500077176": "2026-12-18T07:01:12.063413+00:00",
-        "1583382638838808606": "2026-12-18T07:21:05.022542+00:00"
+        "1583382638838808606": "2026-12-18T07:21:05.022542+00:00",
+        "1583651088563707936": "2026-12-19T01:06:04.697621+00:00"
       },
       "checked_search_urls": {}
     },
@@ -39171,6 +39208,11 @@
           "checked_at": "2026-12-18T19:41:32.070000+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/w5_hy": {
+          "checked_at": "2026-12-19T01:06:33.870613+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -43351,6 +43393,12 @@
           "detected_at": "2026-12-18T07:21:06.924649+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-18T19:41:32.070000+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/w5_hy": {
+          "detected_at": "2026-12-19T01:06:06.452937+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-19T01:06:33.870613+00:00",
           "http_status": null
         }
       },
@@ -56252,6 +56300,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/w5_hy": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-19T01:06:33.870613+00:00",
+          "title_observed": "【ふるいちイオンモール水戸内原店】 ポケカ店頭抽選販売（ポケモンＭ 拡張 ３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -66135,6 +66194,19 @@
         },
         "https://livepocket.jp/e/k76n7": {
           "checked_at": "2026-12-18T19:41:32.070000+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/w5_hy": {
+          "checked_at": "2026-12-19T01:06:33.870613+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
