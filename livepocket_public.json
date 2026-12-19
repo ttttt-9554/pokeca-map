@@ -20972,8 +20972,6 @@
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-30",
       "review_category": "pokemon",
-      "official_genre": "pokemon",
-      "official_event_title": "【古本市場上尾店】ポケカ抽選販売（30th CEREBRATION）",
       "first_detected_at": "2026-12-19T05:56:16.154229+00:00"
     },
     {
@@ -21097,27 +21095,25 @@
     },
     {
       "url": "https://livepocket.jp/e/s_wdh",
-      "discord_posted_at": "2026-12-19T12:00:26.233000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/s_wdh",
-      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP18 神の支配」購入券 抽選",
-      "application_end_at": "2026-12-21T23:59:00+09:00",
-      "application_start_at": "2026-12-19T10:00:00+09:00",
-      "review_category": "onepiece",
-      "product_name": "ワンピースカードゲーム",
       "store_name": "キデイランド ららぽーと富士見店",
+      "prefecture": "埼玉県",
+      "product_name": "ワンピースカードゲーム",
+      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP18 神の支配」購入券 抽選",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "discord_posted_at": "2026-12-19T12:00:26.233000+00:00",
       "stores": [
         {
           "name": "キデイランド ららぽーと富士見店",
           "prefecture": "埼玉県"
         }
       ],
-      "prefecture": "埼玉県",
-      "official_genre": "onepiece",
-      "official_event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP18 神の支配」購入券 抽選",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/s_wdh",
       "result_announcement_date": "2026-12-25",
+      "review_category": "onepiece",
       "first_detected_at": "2026-12-19T12:06:02.038987+00:00"
     }
   ],
-  "updated_at": "2026-12-19T12:06:21.743879+00:00"
+  "updated_at": "2026-12-19T12:16:24.575817+00:00"
 }
