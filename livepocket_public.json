@@ -1,6 +1,6 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-19T05:56:07.128084+00:00",
+  "collected_at": "2026-12-19T06:05:56.983027+00:00",
   "unique_livepocket_urls": 1063,
   "items": [
     {
@@ -20954,28 +20954,26 @@
     },
     {
       "url": "https://livepocket.jp/e/l_n-m",
-      "discord_posted_at": "2026-12-19T05:51:12.034000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/l_n-m",
+      "store_name": "古本市場上尾店",
+      "prefecture": "埼玉県",
       "event_title": "【古本市場上尾店】ポケカ抽選販売（30th CEREBRATION）",
-      "application_end_at": "2026-12-20T22:00:00+09:00",
       "application_start_at": "2026-12-17T22:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "discord_posted_at": "2026-12-19T05:51:12.034000+00:00",
       "stores": [
         {
           "name": "古本市場上尾店",
           "prefecture": "埼玉県"
         }
       ],
-      "store_name": "古本市場上尾店",
-      "prefecture": "埼玉県",
-      "official_genre": "pokemon",
-      "official_event_title": "【古本市場上尾店】ポケカ抽選販売（30th CEREBRATION）",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/l_n-m",
       "result_announcement_date": "2026-12-23",
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-30",
+      "review_category": "pokemon",
       "first_detected_at": "2026-12-19T05:56:16.154229+00:00"
     }
   ],
-  "updated_at": "2026-12-19T05:56:54.210395+00:00"
+  "updated_at": "2026-12-19T06:06:05.143984+00:00"
 }
