@@ -8375,7 +8375,11 @@
       "review_category": "unknown",
       "application_start_at": null,
       "application_end_at": null,
-      "external_url_unverified": true
+      "external_url_unverified": true,
+      "online_shop_checked_at": "2026-12-19T04:06:26.536Z",
+      "online_shop_parser_version": 2,
+      "online_shop_last_error": "source_region_redirect",
+      "online_shop_retry_after": "2026-12-20T04:06:26.536Z"
     },
     {
       "url": "https://oretan.membercard.jp/lottery",
