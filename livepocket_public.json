@@ -20789,12 +20789,7 @@
       "purchase_start_date": "2026-12-27",
       "purchase_end_date": "2026-12-29",
       "review_category": "pokemon",
-      "official_genre": "pokemon",
-      "official_event_title": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
-      "first_detected_at": "2026-12-19T03:06:04.406399+00:00",
-      "field_sources": {
-        "stores_prefectures": "store_master_unique_exact_name_v21_146"
-      }
+      "first_detected_at": "2026-12-19T03:06:04.406399+00:00"
     },
     {
       "url": "https://livepocket.jp/e/ewvk0",
@@ -21074,8 +21069,6 @@
       "pokemon_map_match": "30th CELEBRATION",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
-      "official_genre": "pokemon",
-      "official_event_title": "【古本市場戸田店】ポケカ抽選販売（30th CELEBRATION）",
       "first_detected_at": "2026-12-19T09:06:06.586992+00:00"
     },
     {
@@ -21143,5 +21136,5 @@
       "first_detected_at": "2026-12-19T15:01:07.801972+00:00"
     }
   ],
-  "updated_at": "2026-12-19T15:11:51.581263+00:00"
+  "updated_at": "2026-12-19T15:21:05.775128+00:00"
 }
