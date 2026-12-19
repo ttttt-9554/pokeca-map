@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-19T07:56:10.148274+00:00",
-  "unique_livepocket_urls": 1065,
+  "collected_at": "2026-12-19T08:06:07.220250+00:00",
+  "unique_livepocket_urls": 1066,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21001,31 +21001,53 @@
     },
     {
       "url": "https://livepocket.jp/e/g6udf",
-      "discord_posted_at": "2026-12-19T07:51:13.051000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/g6udf",
+      "store_name": "ふるいちイオンモール羽生店",
+      "prefecture": "埼玉県",
       "event_title": "【ふるいちイオンモール羽生店】ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選販売受付",
-      "application_end_at": "2026-12-20T21:00:00+09:00",
       "application_start_at": "2026-12-19T09:00:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-20T21:00:00+09:00",
+      "discord_posted_at": "2026-12-19T07:51:13.051000+00:00",
       "stores": [
         {
           "name": "ふるいちイオンモール羽生店",
           "prefecture": "埼玉県"
         }
       ],
-      "store_name": "ふるいちイオンモール羽生店",
-      "prefecture": "埼玉県",
-      "pokemon_map_match": "30th CELEBRATION",
-      "pokemon_map_type": "pack",
-      "pokemon_map_evidence": "event_title",
-      "official_genre": "pokemon",
-      "official_event_title": "【ふるいちイオンモール羽生店】ポケモンカードゲーム MEGA 拡張パック「30th CELEBRATION」抽選販売受付",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/g6udf",
       "result_announcement_date": "2026-12-25",
       "purchase_start_date": "2026-12-26",
       "purchase_end_date": "2026-12-27",
+      "review_category": "pokemon",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-19T07:56:17.507828+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/ftzh4",
+      "discord_posted_at": "2026-12-19T07:57:19.538000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ftzh4",
+      "event_title": "TSUTAYA東仙台店 ポケモンカードゲーム 抽選販売",
+      "application_end_at": "2026-12-21T22:00:00+09:00",
+      "application_start_at": "2026-12-19T17:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "TSUTAYA東仙台店 ２階トレカコーナー",
+          "prefecture": "宮城県"
+        }
+      ],
+      "store_name": "TSUTAYA東仙台店 ２階トレカコーナー",
+      "prefecture": "宮城県",
+      "official_genre": "pokemon",
+      "official_event_title": "TSUTAYA東仙台店 ポケモンカードゲーム 抽選販売",
+      "result_announcement_date": "2026-12-24",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-29",
+      "first_detected_at": "2026-12-19T08:06:12.548602+00:00"
     }
   ],
-  "updated_at": "2026-12-19T07:57:03.737231+00:00"
+  "updated_at": "2026-12-19T08:06:41.149483+00:00"
 }
