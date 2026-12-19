@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-19T02:55:58.934180+00:00",
-  "unique_livepocket_urls": 1054,
+  "collected_at": "2026-12-19T03:05:59.468411+00:00",
+  "unique_livepocket_urls": 1056,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20707,10 +20707,101 @@
     },
     {
       "url": "https://livepocket.jp/e/sn_it",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "prefecture": "埼玉県",
+      "product_name": "ワンピースカードゲーム",
+      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「世界最強の戦士」購入券 抽選",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
       "discord_posted_at": "2026-12-19T02:52:19.626000+00:00",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/sn_it",
-      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「世界最強の戦士」購入券 抽選",
+      "result_announcement_date": "2026-12-25",
+      "review_category": "onepiece",
+      "first_detected_at": "2026-12-19T02:56:02.646325+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/zbxfr",
+      "discord_posted_at": "2026-12-19T03:03:37.468000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/zbxfr",
+      "event_title": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
+      "application_end_at": "2026-12-20T23:59:00+09:00",
+      "application_start_at": "2026-12-19T11:50:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "PAO青梅店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "PAO堀之内店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO八王子店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO立川店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO町田店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO中野店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO大宮店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "竜星のPAO千葉中央店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "竜星のPAO横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "竜星のPAO多摩境店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO池袋店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "竜星のPAO秋葉原ロケット無線店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "PAO青梅店",
+      "prefecture": "",
+      "official_genre": "pokemon",
+      "official_event_title": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
+      "purchase_start_date": "2026-12-27",
+      "purchase_end_date": "2026-12-29",
+      "first_detected_at": "2026-12-19T03:06:04.406399+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
+    },
+    {
+      "url": "https://livepocket.jp/e/ewvk0",
+      "discord_posted_at": "2026-12-19T03:00:12.265000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ewvk0",
+      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「Heroines Edition vol.2」購入券 抽選",
       "application_end_at": "2026-12-21T23:59:00+09:00",
       "application_start_at": "2026-12-19T10:00:00+09:00",
       "review_category": "onepiece",
@@ -20724,10 +20815,10 @@
       ],
       "prefecture": "埼玉県",
       "official_genre": "onepiece",
-      "official_event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「世界最強の戦士」購入券 抽選",
+      "official_event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「Heroines Edition vol.2」購入券 抽選",
       "result_announcement_date": "2026-12-25",
-      "first_detected_at": "2026-12-19T02:56:02.646325+00:00"
+      "first_detected_at": "2026-12-19T03:06:04.406399+00:00"
     }
   ],
-  "updated_at": "2026-12-19T02:56:27.273778+00:00"
+  "updated_at": "2026-12-19T03:06:43.179382+00:00"
 }
