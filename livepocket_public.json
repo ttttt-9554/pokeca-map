@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-19T03:05:59.468411+00:00",
-  "unique_livepocket_urls": 1056,
+  "collected_at": "2026-12-19T03:56:00.148130+00:00",
+  "unique_livepocket_urls": 1059,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -20811,7 +20811,78 @@
       "result_announcement_date": "2026-12-25",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-19T03:06:04.406399+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/f_ts_",
+      "discord_posted_at": "2026-12-19T03:47:16.870000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/f_ts_",
+      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP16 決戦の時」購入券 抽選",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "review_category": "onepiece",
+      "product_name": "ワンピースカードゲーム",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "official_genre": "onepiece",
+      "official_event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP16 決戦の時」購入券 抽選",
+      "result_announcement_date": "2026-12-25",
+      "first_detected_at": "2026-12-19T03:56:06.301071+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/mshw4",
+      "discord_posted_at": "2026-12-19T03:46:14.892000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/mshw4",
+      "event_title": "キデイランド ららぽーと富士見店 ポケモンカードゲームMEGA スターターセット「ゾロア＆ゾロアーク」購入券 抽選",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "review_category": "pokemon",
+      "product_name": "ポケモンカードゲーム MEGA",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "pokemon_map_match": "スターターパック",
+      "pokemon_map_type": "deck",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "キデイランド ららぽーと富士見店 ポケモンカードゲームMEGA スターターセット「ゾロア＆ゾロアーク」購入券 抽選",
+      "result_announcement_date": "2026-12-25",
+      "first_detected_at": "2026-12-19T03:56:06.301071+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/g5yz9",
+      "discord_posted_at": "2026-12-19T03:46:14.892000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/g5yz9",
+      "event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「気の躍動」購入券 抽選",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "product_name": "ドラゴンボールカードゲームFusionWorld スタートデッキex",
+      "store_name": "キデイランドららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランドららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "official_event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「気の躍動」購入券 抽選",
+      "result_announcement_date": "2026-12-25",
+      "result_announcement_time": "18:00",
+      "first_detected_at": "2026-12-19T03:56:06.301071+00:00"
     }
   ],
-  "updated_at": "2026-12-19T03:46:09.343363+00:00"
+  "updated_at": "2026-12-19T03:56:33.201888+00:00"
 }

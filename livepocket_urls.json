@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-19T03:05:59.468411+00:00",
+  "collected_at": "2026-12-19T03:56:00.148130+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1056,
+  "unique_livepocket_urls": 1059,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -34064,34 +34064,140 @@
       ],
       "prefecture": "埼玉県",
       "result_announcement_date": "2026-12-25"
+    },
+    {
+      "url": "https://livepocket.jp/e/f_ts_",
+      "discord_message_id": "1583692169850523668",
+      "discord_posted_at": "2026-12-19T03:47:16.870000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/21 23:59（残り2日11時間）\nhttps://livepocket.jp/e/f_ts_\n\nキデイランドららぽーと富士見店...のチケット情...\nキデイランドららぽーと富士見店　ワンピースカードゲーム　拡張パック「OP16 決戦の時」購入券 抽選のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月28日(月)：キデイランドららぽーと富士見店(埼玉県)：\nhttps://livepocket.jp/e/f_ts_",
+      "details_source": null,
+      "product_name": "ワンピースカードゲーム",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/f_ts_",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP16 決戦の時」購入券 抽選",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-25"
+    },
+    {
+      "url": "https://livepocket.jp/e/mshw4",
+      "discord_message_id": "1583691909895815169",
+      "discord_posted_at": "2026-12-19T03:46:14.892000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/21 23:59（残り2日11時間）\nhttps://livepocket.jp/e/mshw4\n\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/21 23:59（残り2日11時間）\nhttps://livepocket.jp/e/g5yz9\n\nキデイランド ららぽーと富士見...のチケット情報...\nキデイランド ららぽーと富士見店　ポケモンカードゲームMEGA　スターターセット「ゾロア＆ゾロアーク」購入券 抽選のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月28日(月)：キデイランド ららぽーと富士見店(埼玉県)：\nhttps://livepocket.jp/e/mshw4\n\nキデイランドららぽーと富士見店...のチケット情...\nキデイランドららぽーと富士見店　ドラゴンボールカードゲームFusion World スタートデッキex「気の躍動」購入券 抽選のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月28日(月)：キデイランドららぽーと富士見店(埼玉県)：\nhttps://livepocket.jp/e/g5yz9",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/mshw4",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランド ららぽーと富士見店 ポケモンカードゲームMEGA スターターセット「ゾロア＆ゾロアーク」購入券 抽選",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-25"
+    },
+    {
+      "url": "https://livepocket.jp/e/g5yz9",
+      "discord_message_id": "1583691909895815169",
+      "discord_posted_at": "2026-12-19T03:46:14.892000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍埼玉県\nキデイランド ららぽーと富士見店\n受付終了: 12/21 23:59（残り2日11時間）\nhttps://livepocket.jp/e/mshw4\n\n📍埼玉県\nキデイランドららぽーと富士見店\n受付終了: 12/21 23:59（残り2日11時間）\nhttps://livepocket.jp/e/g5yz9\n\nキデイランド ららぽーと富士見...のチケット情報...\nキデイランド ららぽーと富士見店　ポケモンカードゲームMEGA　スターターセット「ゾロア＆ゾロアーク」購入券 抽選のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月28日(月)：キデイランド ららぽーと富士見店(埼玉県)：\nhttps://livepocket.jp/e/mshw4\n\nキデイランドららぽーと富士見店...のチケット情...\nキデイランドららぽーと富士見店　ドラゴンボールカードゲームFusion World スタートデッキex「気の躍動」購入券 抽選のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月28日(月)：キデイランドららぽーと富士見店(埼玉県)：\nhttps://livepocket.jp/e/g5yz9",
+      "details_source": null,
+      "product_name": "ドラゴンボールカードゲームFusionWorld スタートデッキex",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/g5yz9",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "product_name": "v15_page_product_label",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "event_title": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「気の躍動」購入券 抽選",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "store_name": "キデイランドららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランドららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-25",
+      "result_announcement_time": "18:00"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 844,
-    "no_structured_details": 212
+    "no_structured_details": 215
   },
   "field_counts": {
-    "store_name": 646,
-    "prefecture": 577,
-    "event_title": 753,
+    "store_name": 649,
+    "prefecture": 580,
+    "event_title": 756,
     "event_date": 1,
-    "product_name": 178,
+    "product_name": 181,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1015,
-    "application_start_at": 1011,
-    "stores_events": 646
+    "application_end_at": 1018,
+    "application_start_at": 1014,
+    "stores_events": 649
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1583681183282110466"
+      "1551580466266644552": "1583692169850523668"
     },
     "last_run": {
-      "checked_at": "2026-12-19T03:05:59.468411+00:00",
-      "new_urls": 2,
-      "original_urls": 1054,
+      "checked_at": "2026-12-19T03:56:00.148130+00:00",
+      "new_urls": 3,
+      "original_urls": 1056,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -34595,7 +34701,9 @@
         "1583654950309728367": "2026-12-19T01:26:00.280280+00:00",
         "1583678340206694555": "2026-12-19T02:56:00.871815+00:00",
         "1583681183282110466": "2026-12-19T03:06:02.702857+00:00",
-        "1583680322598338601": "2026-12-19T03:06:02.702857+00:00"
+        "1583680322598338601": "2026-12-19T03:06:02.702857+00:00",
+        "1583692169850523668": "2026-12-19T03:56:04.516813+00:00",
+        "1583691909895815169": "2026-12-19T03:56:04.516813+00:00"
       },
       "checked_search_urls": {}
     },
@@ -39420,6 +39528,21 @@
           "checked_at": "2026-12-19T03:06:30.966184+00:00",
           "status": "checked_title_deadline_product_store",
           "http_status": null
+        },
+        "https://livepocket.jp/e/f_ts_": {
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/mshw4": {
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/g5yz9": {
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "status": "checked_title_deadline_product_store",
+          "http_status": null
         }
       }
     },
@@ -43630,6 +43753,24 @@
           "detected_at": "2026-12-19T03:06:04.406399+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-19T03:06:30.966184+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/g5yz9": {
+          "detected_at": "2026-12-19T03:56:06.301071+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/mshw4": {
+          "detected_at": "2026-12-19T03:56:06.301071+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/f_ts_": {
+          "detected_at": "2026-12-19T03:56:06.301071+00:00",
+          "status": "checked_title_deadline_product_store",
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
           "http_status": null
         }
       },
@@ -56586,6 +56727,39 @@
           "product_origin": "v15_page_product_label",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/f_ts_": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "title_observed": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「OP16 決戦の時」購入券 抽選",
+          "genre": "onepiece",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/mshw4": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "title_observed": "キデイランド ららぽーと富士見店 ポケモンカードゲームMEGA スターターセット「ゾロア＆ゾロアーク」購入券 抽選",
+          "genre": "pokemon",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/g5yz9": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "title_observed": "キデイランドららぽーと富士見店 ドラゴンボールカードゲームFusion World スタートデッキex「気の躍動」購入券 抽選",
+          "genre": "",
+          "product_origin": "v15_page_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -66534,6 +66708,45 @@
         },
         "https://livepocket.jp/e/ewvk0": {
           "checked_at": "2026-12-19T03:06:30.966184+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/f_ts_": {
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/mshw4": {
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/g5yz9": {
+          "checked_at": "2026-12-19T03:56:33.201888+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
