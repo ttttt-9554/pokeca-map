@@ -20728,13 +20728,12 @@
     },
     {
       "url": "https://livepocket.jp/e/zbxfr",
-      "discord_posted_at": "2026-12-19T03:03:37.468000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/zbxfr",
+      "store_name": "PAO青梅店",
+      "prefecture": "",
       "event_title": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
-      "application_end_at": "2026-12-20T23:59:00+09:00",
       "application_start_at": "2026-12-19T11:50:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-20T23:59:00+09:00",
+      "discord_posted_at": "2026-12-19T03:03:37.468000+00:00",
       "stores": [
         {
           "name": "PAO青梅店",
@@ -20785,40 +20784,34 @@
           "prefecture": "東京都"
         }
       ],
-      "store_name": "PAO青梅店",
-      "prefecture": "",
-      "official_genre": "pokemon",
-      "official_event_title": "【PAO/竜星のPAO】再販分 ポケモンカードゲーム商品関連 抽選受付",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/zbxfr",
       "purchase_start_date": "2026-12-27",
       "purchase_end_date": "2026-12-29",
-      "first_detected_at": "2026-12-19T03:06:04.406399+00:00",
-      "field_sources": {
-        "stores_prefectures": "store_master_unique_exact_name_v21_146"
-      }
+      "review_category": "pokemon",
+      "first_detected_at": "2026-12-19T03:06:04.406399+00:00"
     },
     {
       "url": "https://livepocket.jp/e/ewvk0",
-      "discord_posted_at": "2026-12-19T03:00:12.265000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/ewvk0",
-      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「Heroines Edition vol.2」購入券 抽選",
-      "application_end_at": "2026-12-21T23:59:00+09:00",
-      "application_start_at": "2026-12-19T10:00:00+09:00",
-      "review_category": "onepiece",
-      "product_name": "ワンピースカードゲーム",
       "store_name": "キデイランド ららぽーと富士見店",
+      "prefecture": "埼玉県",
+      "product_name": "ワンピースカードゲーム",
+      "event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「Heroines Edition vol.2」購入券 抽選",
+      "application_start_at": "2026-12-19T10:00:00+09:00",
+      "application_end_at": "2026-12-21T23:59:00+09:00",
+      "discord_posted_at": "2026-12-19T03:00:12.265000+00:00",
       "stores": [
         {
           "name": "キデイランド ららぽーと富士見店",
           "prefecture": "埼玉県"
         }
       ],
-      "prefecture": "埼玉県",
-      "official_genre": "onepiece",
-      "official_event_title": "キデイランドららぽーと富士見店 ワンピースカードゲーム 拡張パック「Heroines Edition vol.2」購入券 抽選",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ewvk0",
       "result_announcement_date": "2026-12-25",
+      "review_category": "onepiece",
       "first_detected_at": "2026-12-19T03:06:04.406399+00:00"
     }
   ],
-  "updated_at": "2026-12-19T03:06:43.179382+00:00"
+  "updated_at": "2026-12-19T03:16:28.563578+00:00"
 }
