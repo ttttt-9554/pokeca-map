@@ -39694,8 +39694,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/pn1k3": {
-          "checked_at": "2026-12-19T01:26:24.619930+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-19T07:36:27.764388+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/sn_it": {
@@ -43942,8 +43942,8 @@
         },
         "https://livepocket.jp/e/pn1k3": {
           "detected_at": "2026-12-19T01:26:01.810041+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-19T01:26:24.619930+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-19T07:36:27.764388+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/sn_it": {
@@ -47021,6 +47021,11 @@
         "https://livepocket.jp/e/w5_hy": {
           "attempts": 1,
           "last_attempt_at": "2026-12-19T07:16:46.298146+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/pn1k3": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-19T07:36:27.764388+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -56932,7 +56937,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-19T01:26:24.619930+00:00",
+          "checked_at": "2026-12-19T07:36:27.764388+00:00",
           "title_observed": "【古本市場三芳店】抽選販売ポケモンカードゲーム 「30th CELEBRATION カードセット」",
           "genre": "pokemon",
           "product_origin": "",
@@ -66967,7 +66972,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/pn1k3": {
-          "checked_at": "2026-12-19T01:26:24.619930+00:00",
+          "checked_at": "2026-12-19T07:36:27.764388+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
