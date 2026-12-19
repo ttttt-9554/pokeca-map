@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-19T09:06:01.752391+00:00",
-  "unique_livepocket_urls": 1067,
+  "collected_at": "2026-12-19T09:55:59.341727+00:00",
+  "unique_livepocket_urls": 1068,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21070,7 +21070,32 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-19T09:06:06.586992+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/ilcg6",
+      "discord_posted_at": "2026-12-19T09:48:11.073000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ilcg6",
+      "source_preview": "ポケカ抽選販売(30th)のチケット情報・予約・購入はライブポケットで。|2026年12月26日(土)〜2026年12月27日(日)：古本市場志木店(埼玉県)：",
+      "review_category": "pokemon",
+      "event_title": "ポケカ抽選販売(30th)",
+      "application_end_at": "2026-12-20T22:00:00+09:00",
+      "application_start_at": "2026-12-16T16:35:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場志木店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "store_name": "古本市場志木店",
+      "prefecture": "埼玉県",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケカ抽選販売(30th)",
+      "result_announcement_date": "2026-12-23",
+      "purchase_start_date": "2026-12-26",
+      "purchase_end_date": "2026-12-27",
+      "first_detected_at": "2026-12-19T09:56:04.066317+00:00"
     }
   ],
-  "updated_at": "2026-12-19T09:46:05.893110+00:00"
+  "updated_at": "2026-12-19T09:56:32.204050+00:00"
 }
