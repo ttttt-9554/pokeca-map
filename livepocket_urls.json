@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-20T15:05:58.022765+00:00",
+  "collected_at": "2026-12-21T03:06:05.742986+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1071,
+  "unique_livepocket_urls": 1072,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -34684,33 +34684,67 @@
       "result_announcement_date": "2026-12-28",
       "purchase_start_date": "2026-12-28",
       "purchase_end_date": "2026-12-31"
+    },
+    {
+      "url": "https://livepocket.jp/e/cyoad",
+      "discord_message_id": "1584405085210026104",
+      "discord_posted_at": "2026-12-21T03:00:09.137000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 12時まとめ】\n\n📍福岡県\nTSUTAYA柳川店\n受付終了: 12/27 22:59（残り6日10時間）\nhttps://livepocket.jp/e/cyoad\n\nポケモンカード拡張パック　３０...のチケット情...\nポケモンカード拡張パック　３０ｔｈＣＥＬＥＢＲＡＴＩＯＮ抽選のチケット情報・予約・購入はライブポケットで。|2027年1月1日(金)〜2027年1月3日(日)：TSUTAYA柳川店(福岡県)：\nhttps://livepocket.jp/e/cyoad",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/cyoad",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカード拡張パック ３０ｔｈＣＥＬＥＢＲＡＴＩＯＮ抽選",
+      "application_end_at": "2026-12-27T22:59:00+09:00",
+      "application_start_at": "2026-12-21T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA柳川店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "TSUTAYA柳川店",
+      "prefecture": "福岡県",
+      "result_announcement_date": "2026-12-30"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 854,
-    "no_structured_details": 217
+    "no_structured_details": 218
   },
   "field_counts": {
-    "store_name": 661,
-    "prefecture": 591,
-    "event_title": 768,
+    "store_name": 662,
+    "prefecture": 592,
+    "event_title": 769,
     "event_date": 1,
     "product_name": 184,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1030,
-    "application_start_at": 1026,
-    "stores_events": 661
+    "application_end_at": 1031,
+    "application_start_at": 1027,
+    "stores_events": 662
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1584223899703582744"
+      "1551580466266644552": "1584405085210026104"
     },
     "last_run": {
-      "checked_at": "2026-12-20T15:05:58.022765+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-21T03:06:05.742986+00:00",
+      "new_urls": 1,
       "original_urls": 1071,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -35229,7 +35263,8 @@
         "1583782994160656447": "2026-12-19T09:56:02.485602+00:00",
         "1583816276634112142": "2026-12-19T12:06:00.308202+00:00",
         "1583861566929903648": "2026-12-19T15:01:06.324763+00:00",
-        "1584004237816500254": "2026-12-20T00:31:05.668822+00:00"
+        "1584004237816500254": "2026-12-20T00:31:05.668822+00:00",
+        "1584405085210026104": "2026-12-21T03:06:10.682844+00:00"
       },
       "checked_search_urls": {}
     },
@@ -40129,6 +40164,11 @@
           "checked_at": "2026-12-20T00:31:38.893131+00:00",
           "status": "checked_title_product_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/cyoad": {
+          "checked_at": "2026-12-21T03:06:47.431773+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -44429,6 +44469,12 @@
           "detected_at": "2026-12-20T00:31:07.470215+00:00",
           "status": "checked_title_product_deadline",
           "checked_at": "2026-12-20T00:31:38.893131+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/cyoad": {
+          "detected_at": "2026-12-21T03:06:11.884755+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-21T03:06:47.431773+00:00",
           "http_status": null
         }
       },
@@ -57610,6 +57656,17 @@
           "product_origin": "v14_livepocket_explicit_product_label",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/cyoad": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-21T03:06:47.431773+00:00",
+          "title_observed": "ポケモンカード拡張パック ３０ｔｈＣＥＬＥＢＲＡＴＩＯＮ抽選",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -67753,6 +67810,19 @@
         },
         "https://livepocket.jp/e/5znwl": {
           "checked_at": "2026-12-20T00:31:38.893131+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/cyoad": {
+          "checked_at": "2026-12-21T03:06:47.431773+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
