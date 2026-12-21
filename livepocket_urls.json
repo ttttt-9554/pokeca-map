@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-21T03:06:05.742986+00:00",
+  "collected_at": "2026-12-21T06:05:59.033600+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -34695,7 +34695,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/cyoad",
       "field_sources": {
@@ -34722,8 +34722,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 854,
-    "no_structured_details": 218
+    "parsed": 855,
+    "no_structured_details": 217
   },
   "field_counts": {
     "store_name": 662,
@@ -34740,12 +34740,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1584405085210026104"
+      "1551580466266644552": "1584450370938081290"
     },
     "last_run": {
-      "checked_at": "2026-12-21T03:06:05.742986+00:00",
-      "new_urls": 1,
-      "original_urls": 1071,
+      "checked_at": "2026-12-21T06:05:59.033600+00:00",
+      "new_urls": 0,
+      "original_urls": 1072,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
