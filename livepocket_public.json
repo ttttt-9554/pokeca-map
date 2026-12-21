@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-21T09:06:06.324390+00:00",
-  "unique_livepocket_urls": 1072,
+  "collected_at": "2026-12-21T11:55:58.707929+00:00",
+  "unique_livepocket_urls": 1074,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21267,7 +21267,57 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-21T03:06:11.884755+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/6d8zc",
+      "discord_posted_at": "2026-12-21T11:50:08.769000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/6d8zc",
+      "event_title": "ポケモンカードゲーム 30th CELEBRATION 抽選受付",
+      "application_end_at": "2026-12-25T22:00:00+09:00",
+      "application_start_at": "2026-12-21T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "TSUTAYA400号西那須野店",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "TSUTAYA400号西那須野店",
+      "prefecture": "栃木県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカードゲーム 30th CELEBRATION 抽選受付",
+      "result_announcement_date": "2027-01-29",
+      "first_detected_at": "2026-12-21T11:56:03.383280+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/v2d89",
+      "discord_posted_at": "2026-12-21T11:50:08.769000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/v2d89",
+      "event_title": "ポケモンカードゲーム プレミアムデッキセット エーフィ・ブラッキー 抽選受付",
+      "application_end_at": "2026-12-25T22:00:00+09:00",
+      "application_start_at": "2026-12-21T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "TSUTAYA400号西那須野店",
+          "prefecture": "栃木県"
+        }
+      ],
+      "store_name": "TSUTAYA400号西那須野店",
+      "prefecture": "栃木県",
+      "pokemon_map_match": "「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」",
+      "pokemon_map_type": "deck",
+      "pokemon_map_evidence": "event_title",
+      "official_genre": "pokemon",
+      "official_event_title": "ポケモンカードゲーム プレミアムデッキセット エーフィ・ブラッキー 抽選受付",
+      "result_announcement_date": "2027-01-06",
+      "first_detected_at": "2026-12-21T11:56:03.383280+00:00"
     }
   ],
-  "updated_at": "2026-12-21T11:46:09.971216+00:00"
+  "updated_at": "2026-12-21T11:56:24.920361+00:00"
 }
