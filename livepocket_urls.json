@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-22T12:31:00.240228+00:00",
+  "collected_at": "2026-12-22T15:06:15.129557+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -34952,10 +34952,10 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1584909477902159922"
+      "1551580466266644552": "1584948662243434648"
     },
     "last_run": {
-      "checked_at": "2026-12-22T12:31:00.240228+00:00",
+      "checked_at": "2026-12-22T15:06:15.129557+00:00",
       "new_urls": 0,
       "original_urls": 1078,
       "suspect_legacy_store_names": 0,
@@ -40407,13 +40407,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/vq6bs": {
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/sc1-p": {
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -44749,14 +44749,14 @@
         },
         "https://livepocket.jp/e/sc1-p": {
           "detected_at": "2026-12-22T09:01:08.699505+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/vq6bs": {
           "detected_at": "2026-12-22T09:01:08.699505+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
           "http_status": null
         }
       },
@@ -47848,6 +47848,16 @@
         "https://livepocket.jp/e/mcoer": {
           "attempts": 1,
           "last_attempt_at": "2026-12-22T14:47:10.569155+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/vq6bs": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T15:07:02.701767+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/sc1-p": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T15:07:02.701767+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -58023,7 +58033,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
           "title_observed": "ポケモンカードゲーム 30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー 再販分",
           "genre": "pokemon",
           "product_origin": "",
@@ -58034,7 +58044,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
           "title_observed": "再 Yu-GI-Oh! THE DARK SIDE OF DIMENSIONS 10th ANNIVERSARY MOVIE BOX 抽選販売",
           "genre": "yugioh",
           "product_origin": "",
@@ -68260,7 +68270,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/vq6bs": {
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -68273,7 +68283,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/sc1-p": {
-          "checked_at": "2026-12-22T09:01:33.289766+00:00",
+          "checked_at": "2026-12-22T15:07:02.701767+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
