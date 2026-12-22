@@ -40397,13 +40397,13 @@
           "http_status": null
         },
         "https://livepocket.jp/e/szuem": {
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/mcoer": {
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/vq6bs": {
@@ -44737,14 +44737,14 @@
         },
         "https://livepocket.jp/e/mcoer": {
           "detected_at": "2026-12-22T08:41:03.668314+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/szuem": {
           "detected_at": "2026-12-22T08:41:03.668314+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/sc1-p": {
@@ -47838,6 +47838,16 @@
         "https://livepocket.jp/e/6d8zc": {
           "attempts": 2,
           "last_attempt_at": "2026-12-22T00:11:33.481215+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/szuem": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T14:47:10.569155+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/mcoer": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T14:47:10.569155+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -57991,7 +58001,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
           "title_observed": "CARDWINGS秋葉原駅前店ポケカ福袋2027「3万」 1個 抽選販売受付",
           "genre": "pokemon",
           "product_origin": "",
@@ -58002,7 +58012,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
           "title_observed": "CARDWINGS秋葉原駅前店ポケカ福袋2027「1万」 1個 抽選販売受付",
           "genre": "pokemon",
           "product_origin": "",
@@ -68224,7 +68234,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/szuem": {
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -68237,7 +68247,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/mcoer": {
-          "checked_at": "2026-12-22T08:41:28.769444+00:00",
+          "checked_at": "2026-12-22T14:47:10.569155+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
