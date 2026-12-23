@@ -40496,8 +40496,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/uf6l5": {
-          "checked_at": "2026-12-23T09:01:33.678755+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-23T15:08:18.785965+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -44851,8 +44851,8 @@
         },
         "https://livepocket.jp/e/uf6l5": {
           "detected_at": "2026-12-23T09:01:06.824237+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-23T09:01:33.678755+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-23T15:08:18.785965+00:00",
           "http_status": null
         }
       },
@@ -47959,6 +47959,11 @@
         "https://livepocket.jp/e/zkm8h": {
           "attempts": 1,
           "last_attempt_at": "2026-12-23T12:11:33.183097+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/uf6l5": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-23T15:08:18.785965+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -58167,7 +58172,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-23T09:01:33.678755+00:00",
+          "checked_at": "2026-12-23T15:08:18.785965+00:00",
           "title_observed": "CARDWINGS秋葉原駅前店ワンピース福袋2027「3万」 1個 抽選販売受付",
           "genre": "",
           "product_origin": "",
@@ -68432,7 +68437,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/uf6l5": {
-          "checked_at": "2026-12-23T09:01:33.678755+00:00",
+          "checked_at": "2026-12-23T15:08:18.785965+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
