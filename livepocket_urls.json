@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-24T07:30:58.471756+00:00",
+  "collected_at": "2026-12-24T09:00:59.518502+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1081,
+  "unique_livepocket_urls": 1082,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35038,33 +35038,69 @@
       "result_announcement_date": "2026-12-30",
       "purchase_start_date": "2027-01-04",
       "purchase_end_date": "2027-01-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/bgy2c",
+      "discord_message_id": "1585582842430103656",
+      "discord_posted_at": "2026-12-24T09:00:08.340000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 18時まとめ】\n\n📍東京都\n麦わらストア お台場店\n受付終了: 12/25 00:00（残り5時間59分）\nhttps://livepocket.jp/e/bgy2c\n\n【再入荷】【ONE PIECE...のチケット情報｜LivePocket（...\n【再入荷】【ONE PIECEカードゲーム ブースターパック(2種)】麦わらストア お台場店　カードゲーム抽選販売受付のチケット情報・予約・購入はライブポケットで。|2027年1月4日(月)〜2027年1月11日(月)：麦わらストア お台場店(東京都)：\nhttps://livepocket.jp/e/bgy2c",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/bgy2c",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【再入荷】【ONE PIECEカードゲーム ブースターパック(2種)】麦わらストア お台場店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "application_start_at": "2026-12-25T00:00:00+09:00",
+      "stores": [
+        {
+          "name": "麦わらストア お台場店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "麦わらストア お台場店",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-30",
+      "purchase_start_date": "2027-01-04",
+      "purchase_end_date": "2027-01-11"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 861,
-    "no_structured_details": 220
+    "no_structured_details": 221
   },
   "field_counts": {
-    "store_name": 671,
-    "prefecture": 601,
-    "event_title": 778,
+    "store_name": 672,
+    "prefecture": 602,
+    "event_title": 779,
     "event_date": 1,
     "product_name": 184,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1040,
-    "application_start_at": 1036,
-    "stores_events": 671
+    "application_end_at": 1041,
+    "application_start_at": 1037,
+    "stores_events": 672
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1585558787027239044"
+      "1551580466266644552": "1585582842430103656"
     },
     "last_run": {
-      "checked_at": "2026-12-24T07:30:58.471756+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-24T09:00:59.518502+00:00",
+      "new_urls": 1,
       "original_urls": 1081,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -35591,7 +35627,8 @@
         "1584858061548298252": "2026-12-22T09:01:07.143556+00:00",
         "1585175154701504550": "2026-12-23T06:01:03.029115+00:00",
         "1585220435459440713": "2026-12-23T09:01:05.314650+00:00",
-        "1585511114580693204": "2026-12-24T04:16:06.168992+00:00"
+        "1585511114580693204": "2026-12-24T04:16:06.168992+00:00",
+        "1585582842430103656": "2026-12-24T09:01:02.812643+00:00"
       },
       "checked_search_urls": {}
     },
@@ -40541,6 +40578,11 @@
           "checked_at": "2026-12-24T04:16:40.001144+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/bgy2c": {
+          "checked_at": "2026-12-24T09:01:26.003905+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -44901,6 +44943,12 @@
           "detected_at": "2026-12-24T04:16:07.780500+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-24T04:16:40.001144+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/bgy2c": {
+          "detected_at": "2026-12-24T09:01:04.113774+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-24T09:01:26.003905+00:00",
           "http_status": null
         }
       },
@@ -58237,6 +58285,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/bgy2c": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-24T09:01:26.003905+00:00",
+          "title_observed": "【再入荷】【ONE PIECEカードゲーム ブースターパック(2種)】麦わらストア お台場店 カードゲーム抽選販売受付",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -68510,6 +68569,19 @@
         },
         "https://livepocket.jp/e/vwfzd": {
           "checked_at": "2026-12-24T04:16:40.001144+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/bgy2c": {
+          "checked_at": "2026-12-24T09:01:26.003905+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
