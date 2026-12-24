@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-24T04:16:00.074764+00:00",
+  "collected_at": "2026-12-24T06:05:59.257233+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -35013,7 +35013,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/vwfzd",
       "field_sources": {
@@ -35042,8 +35042,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 860,
-    "no_structured_details": 221
+    "parsed": 861,
+    "no_structured_details": 220
   },
   "field_counts": {
     "store_name": 671,
@@ -35060,12 +35060,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1585511114580693204"
+      "1551580466266644552": "1585537549399490682"
     },
     "last_run": {
-      "checked_at": "2026-12-24T04:16:00.074764+00:00",
-      "new_urls": 1,
-      "original_urls": 1080,
+      "checked_at": "2026-12-24T06:05:59.257233+00:00",
+      "new_urls": 0,
+      "original_urls": 1081,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
