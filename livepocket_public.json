@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-24T03:05:58.300872+00:00",
-  "unique_livepocket_urls": 1080,
+  "collected_at": "2026-12-24T04:16:00.074764+00:00",
+  "unique_livepocket_urls": 1081,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21448,7 +21448,31 @@
       "purchase_end_date": "2027-01-03",
       "review_category": "onepiece",
       "first_detected_at": "2026-12-23T09:01:06.824237+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/vwfzd",
+      "discord_posted_at": "2026-12-24T04:15:07.088000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/vwfzd",
+      "event_title": "【再入荷】【ONE PIECEカードゲーム ブースターパック(2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "application_start_at": "2026-12-25T00:00:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "麦わらストア 福岡店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "麦わらストア 福岡店",
+      "prefecture": "福岡県",
+      "official_genre": "onepiece",
+      "official_event_title": "【再入荷】【ONE PIECEカードゲーム ブースターパック(2種)】麦わらストア 福岡店 カードゲーム抽選販売受付",
+      "result_announcement_date": "2026-12-30",
+      "purchase_start_date": "2027-01-04",
+      "purchase_end_date": "2027-01-11",
+      "first_detected_at": "2026-12-24T04:16:07.780500+00:00"
     }
   ],
-  "updated_at": "2026-12-24T04:06:07.648794+00:00"
+  "updated_at": "2026-12-24T04:16:40.001144+00:00"
 }
