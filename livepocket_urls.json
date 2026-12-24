@@ -40617,8 +40617,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/bgy2c": {
-          "checked_at": "2026-12-24T09:01:26.003905+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-24T15:06:20.417374+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/8j89t": {
@@ -44989,8 +44989,8 @@
         },
         "https://livepocket.jp/e/bgy2c": {
           "detected_at": "2026-12-24T09:01:04.113774+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-24T09:01:26.003905+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-24T15:06:20.417374+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/8j89t": {
@@ -48113,6 +48113,11 @@
         "https://livepocket.jp/e/vwfzd": {
           "attempts": 1,
           "last_attempt_at": "2026-12-24T10:21:25.382863+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/bgy2c": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-24T15:06:20.417374+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -58343,7 +58348,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-24T09:01:26.003905+00:00",
+          "checked_at": "2026-12-24T15:06:20.417374+00:00",
           "title_observed": "【再入荷】【ONE PIECEカードゲーム ブースターパック(2種)】麦わらストア お台場店 カードゲーム抽選販売受付",
           "genre": "onepiece",
           "product_origin": "",
@@ -68645,7 +68650,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/bgy2c": {
-          "checked_at": "2026-12-24T09:01:26.003905+00:00",
+          "checked_at": "2026-12-24T15:06:20.417374+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
