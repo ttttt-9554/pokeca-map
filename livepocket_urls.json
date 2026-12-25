@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-24T12:01:01.808373+00:00",
+  "collected_at": "2026-12-25T01:36:01.054279+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1083,
+  "unique_livepocket_urls": 1085,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35110,34 +35110,176 @@
       "result_announcement_date": "2026-12-30",
       "purchase_start_date": "2027-01-04",
       "purchase_end_date": "2027-01-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/trwu7",
+      "discord_message_id": "1585831973170061396",
+      "discord_posted_at": "2026-12-25T01:30:05.737000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍福岡県\nふるいちイオンモール福津店\n受付終了: 12/27 21:00（残り2日10時間）\nhttps://livepocket.jp/e/trwu7\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/27 23:59（残り2日13時間）\nhttps://livepocket.jp/e/b94ghxlerd\n\n【ふるいちイオンモール福津店】...のチケット情...\n【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）のチケット情報・予約・購入はライブポケットで。|2027年1月2日(土)〜2027年1月3日(日)：ふるいちイオンモール福津店(福岡県)：\nhttps://livepocket.jp/e/trwu7\n\n【イトーヨーカドー】ポケモンカ...のチケット情...\n【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売のチケット情報・予約・購入はライブポケットで。|2027年1月15日(金)〜2027年1月17日(日)：イトーヨーカドー　おもちゃ文具レジ特設コーナー(全国各地)：\nhttps://livepocket.jp/e/b94ghxlerd",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/trwu7",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）",
+      "application_end_at": "2026-12-27T21:00:00+09:00",
+      "application_start_at": "2026-12-25T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール福津店",
+          "prefecture": "福岡県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール福津店",
+      "prefecture": "福岡県",
+      "result_announcement_date": "2026-12-29",
+      "purchase_start_date": "2027-01-02",
+      "purchase_end_date": "2027-01-03"
+    },
+    {
+      "url": "https://livepocket.jp/e/b94ghxlerd",
+      "discord_message_id": "1585831973170061396",
+      "discord_posted_at": "2026-12-25T01:30:05.737000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍福岡県\nふるいちイオンモール福津店\n受付終了: 12/27 21:00（残り2日10時間）\nhttps://livepocket.jp/e/trwu7\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/27 23:59（残り2日13時間）\nhttps://livepocket.jp/e/b94ghxlerd\n\n【ふるいちイオンモール福津店】...のチケット情...\n【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）のチケット情報・予約・購入はライブポケットで。|2027年1月2日(土)〜2027年1月3日(日)：ふるいちイオンモール福津店(福岡県)：\nhttps://livepocket.jp/e/trwu7\n\n【イトーヨーカドー】ポケモンカ...のチケット情...\n【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売のチケット情報・予約・購入はライブポケットで。|2027年1月15日(金)〜2027年1月17日(日)：イトーヨーカドー　おもちゃ文具レジ特設コーナー(全国各地)：\nhttps://livepocket.jp/e/b94ghxlerd",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/b94ghxlerd",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "product_name": "v20_uniform_multi_shop_tickets",
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      },
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "application_start_at": "2026-12-16T14:33:00+09:00",
+      "stores": [
+        {
+          "name": "イトーヨーカドー浦和店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドー昭島店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ加古川店",
+          "prefecture": "兵庫県"
+        },
+        {
+          "name": "イトーヨーカドー古淵店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー東久留米店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー南大沢店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー能見台店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー八王子店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー横浜別所店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー四街道店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドー三郷店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドー曳舟店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ鷲宮店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ上尾店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドープライムツリー赤池店",
+          "prefecture": "愛知県"
+        },
+        {
+          "name": "イトーヨーカドー トイロスクール天美店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イトーヨーカドー溝ノ口店",
+          "prefecture": ""
+        },
+        {
+          "name": "イトーヨーカドーアリオ深谷店",
+          "prefecture": ""
+        }
+      ],
+      "store_name": "イトーヨーカドー浦和店",
+      "prefecture": ""
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 862,
-    "no_structured_details": 221
+    "no_structured_details": 223
   },
   "field_counts": {
-    "store_name": 673,
-    "prefecture": 603,
-    "event_title": 780,
+    "store_name": 675,
+    "prefecture": 604,
+    "event_title": 782,
     "event_date": 1,
-    "product_name": 184,
+    "product_name": 185,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1042,
-    "application_start_at": 1038,
-    "stores_events": 673
+    "application_end_at": 1044,
+    "application_start_at": 1040,
+    "stores_events": 675
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1585628160781979841"
+      "1551580466266644552": "1585831973170061396"
     },
     "last_run": {
-      "checked_at": "2026-12-24T12:01:01.808373+00:00",
-      "new_urls": 1,
-      "original_urls": 1082,
+      "checked_at": "2026-12-25T01:36:01.054279+00:00",
+      "new_urls": 2,
+      "original_urls": 1083,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -35665,7 +35807,8 @@
         "1585220435459440713": "2026-12-23T09:01:05.314650+00:00",
         "1585511114580693204": "2026-12-24T04:16:06.168992+00:00",
         "1585582842430103656": "2026-12-24T09:01:02.812643+00:00",
-        "1585628160781979841": "2026-12-24T12:01:05.084957+00:00"
+        "1585628160781979841": "2026-12-24T12:01:05.084957+00:00",
+        "1585831973170061396": "2026-12-25T01:36:04.150344+00:00"
       },
       "checked_search_urls": {}
     },
@@ -40625,6 +40768,16 @@
           "checked_at": "2026-12-25T00:21:33.126551+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/trwu7": {
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/b94ghxlerd": {
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -44997,6 +45150,18 @@
           "detected_at": "2026-12-24T12:01:06.815131+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-25T00:21:33.126551+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/b94ghxlerd": {
+          "detected_at": "2026-12-25T01:36:05.941590+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/trwu7": {
+          "detected_at": "2026-12-25T01:36:05.941590+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
           "http_status": null
         }
       },
@@ -58370,6 +58535,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/trwu7": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "title_observed": "【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）",
+          "genre": "onepiece",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/b94ghxlerd": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "title_observed": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "v20_uniform_multi_shop_tickets",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -68669,6 +68856,32 @@
         },
         "https://livepocket.jp/e/8j89t": {
           "checked_at": "2026-12-25T00:21:33.126551+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/trwu7": {
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/b94ghxlerd": {
+          "checked_at": "2026-12-25T01:36:33.858967+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
