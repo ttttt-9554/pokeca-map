@@ -21517,37 +21517,35 @@
     },
     {
       "url": "https://livepocket.jp/e/trwu7",
-      "discord_posted_at": "2026-12-25T01:30:05.737000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/trwu7",
+      "store_name": "ふるいちイオンモール福津店",
+      "prefecture": "福岡県",
       "event_title": "【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）",
-      "application_end_at": "2026-12-27T21:00:00+09:00",
       "application_start_at": "2026-12-25T10:00:00+09:00",
-      "review_category": "onepiece",
+      "application_end_at": "2026-12-27T21:00:00+09:00",
+      "discord_posted_at": "2026-12-25T01:30:05.737000+00:00",
       "stores": [
         {
           "name": "ふるいちイオンモール福津店",
           "prefecture": "福岡県"
         }
       ],
-      "store_name": "ふるいちイオンモール福津店",
-      "prefecture": "福岡県",
-      "official_genre": "onepiece",
-      "official_event_title": "【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/trwu7",
       "result_announcement_date": "2026-12-29",
       "purchase_start_date": "2027-01-02",
       "purchase_end_date": "2027-01-03",
+      "review_category": "onepiece",
       "first_detected_at": "2026-12-25T01:36:05.941590+00:00"
     },
     {
       "url": "https://livepocket.jp/e/b94ghxlerd",
-      "discord_posted_at": "2026-12-25T01:30:05.737000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/b94ghxlerd",
+      "store_name": "イトーヨーカドー浦和店",
+      "prefecture": "",
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
       "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
-      "application_end_at": "2026-12-27T23:59:00+09:00",
       "application_start_at": "2026-12-16T14:33:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "discord_posted_at": "2026-12-25T01:30:05.737000+00:00",
       "stores": [
         {
           "name": "イトーヨーカドー浦和店",
@@ -21626,19 +21624,17 @@
           "prefecture": ""
         }
       ],
-      "store_name": "イトーヨーカドー浦和店",
-      "prefecture": "",
-      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/b94ghxlerd",
+      "review_category": "pokemon",
       "pokemon_map_match": "ハドウシーカー",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
-      "official_genre": "pokemon",
-      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
       "first_detected_at": "2026-12-25T01:36:05.941590+00:00",
       "field_sources": {
         "stores_prefectures": "store_master_unique_exact_name_v21_146"
       }
     }
   ],
-  "updated_at": "2026-12-25T01:36:47.462243+00:00"
+  "updated_at": "2026-12-25T01:46:48.330767+00:00"
 }
