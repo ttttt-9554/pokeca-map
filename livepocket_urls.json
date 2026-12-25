@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T02:31:14.991836+00:00",
+  "collected_at": "2026-12-25T03:01:00.096187+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -35121,7 +35121,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/trwu7",
       "field_sources": {
@@ -35157,7 +35157,7 @@
       "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/b94ghxlerd",
       "field_sources": {
@@ -35263,7 +35263,7 @@
       "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/oh3qjetowb",
       "field_sources": {
@@ -35322,8 +35322,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 862,
-    "no_structured_details": 224
+    "parsed": 865,
+    "no_structured_details": 221
   },
   "field_counts": {
     "store_name": 676,
@@ -35340,12 +35340,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1585847077101903903"
+      "1551580466266644552": "1585854662379180042"
     },
     "last_run": {
-      "checked_at": "2026-12-25T02:31:14.991836+00:00",
-      "new_urls": 1,
-      "original_urls": 1085,
+      "checked_at": "2026-12-25T03:01:00.096187+00:00",
+      "new_urls": 0,
+      "original_urls": 1086,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
