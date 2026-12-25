@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-25T01:36:01.054279+00:00",
+  "collected_at": "2026-12-25T02:31:14.991836+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1085,
+  "unique_livepocket_urls": 1086,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35252,34 +35252,100 @@
       ],
       "store_name": "イトーヨーカドー浦和店",
       "prefecture": ""
+    },
+    {
+      "url": "https://livepocket.jp/e/oh3qjetowb",
+      "discord_message_id": "1585847072488296482",
+      "discord_posted_at": "2026-12-25T02:30:05.695000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 12/27 23:59（残り2日12時間）\nhttps://livepocket.jp/e/oh3qjetowb\n\n【イトーヨーカドー】ポケモンカ...のチケット情...\n【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ 抽選販売のチケット情報・予約・購入はライブポケットで。|2027年1月15日(金)〜2027年1月17日(日)：イトーヨーカドー　おもちゃ文具レジ特設コーナー(全国各地)：\nhttps://livepocket.jp/e/oh3qjetowb",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/oh3qjetowb",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "product_name": "v20_uniform_multi_shop_tickets",
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      },
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ 抽選販売",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "application_start_at": "2026-12-16T14:31:00+09:00",
+      "stores": [
+        {
+          "name": "イトーヨーカドー大和鶴間店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ蘇我店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ亀有店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーららぽーと横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ西新井店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ北砂店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ橋本店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドーあべの店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イトーヨーカドーグランツリー武蔵小杉店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "イトーヨーカドー大和鶴間店",
+      "prefecture": ""
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 862,
-    "no_structured_details": 223
+    "no_structured_details": 224
   },
   "field_counts": {
-    "store_name": 675,
+    "store_name": 676,
     "prefecture": 604,
-    "event_title": 782,
+    "event_title": 783,
     "event_date": 1,
-    "product_name": 185,
+    "product_name": 186,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1044,
-    "application_start_at": 1040,
-    "stores_events": 675
+    "application_end_at": 1045,
+    "application_start_at": 1041,
+    "stores_events": 676
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1585831973170061396"
+      "1551580466266644552": "1585847077101903903"
     },
     "last_run": {
-      "checked_at": "2026-12-25T01:36:01.054279+00:00",
-      "new_urls": 2,
-      "original_urls": 1083,
+      "checked_at": "2026-12-25T02:31:14.991836+00:00",
+      "new_urls": 1,
+      "original_urls": 1085,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 0,
@@ -35808,7 +35874,8 @@
         "1585511114580693204": "2026-12-24T04:16:06.168992+00:00",
         "1585582842430103656": "2026-12-24T09:01:02.812643+00:00",
         "1585628160781979841": "2026-12-24T12:01:05.084957+00:00",
-        "1585831973170061396": "2026-12-25T01:36:04.150344+00:00"
+        "1585831973170061396": "2026-12-25T01:36:04.150344+00:00",
+        "1585847072488296482": "2026-12-25T02:31:20.030168+00:00"
       },
       "checked_search_urls": {}
     },
@@ -40778,6 +40845,11 @@
           "checked_at": "2026-12-25T01:36:33.858967+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/oh3qjetowb": {
+          "checked_at": "2026-12-25T02:32:04.646682+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -45162,6 +45234,12 @@
           "detected_at": "2026-12-25T01:36:05.941590+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/oh3qjetowb": {
+          "detected_at": "2026-12-25T02:31:21.266173+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-25T02:32:04.646682+00:00",
           "http_status": null
         }
       },
@@ -58557,6 +58635,17 @@
           "product_origin": "v20_uniform_multi_shop_tickets",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/oh3qjetowb": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-25T02:32:04.646682+00:00",
+          "title_observed": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "v20_uniform_multi_shop_tickets",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -68882,6 +68971,19 @@
         },
         "https://livepocket.jp/e/b94ghxlerd": {
           "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/oh3qjetowb": {
+          "checked_at": "2026-12-25T02:32:04.646682+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
