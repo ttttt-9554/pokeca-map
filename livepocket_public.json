@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-25T06:00:59.767426+00:00",
-  "unique_livepocket_urls": 1086,
+  "collected_at": "2026-12-25T06:41:07.182195+00:00",
+  "unique_livepocket_urls": 1087,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21686,7 +21686,31 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2026-12-25T02:31:21.266173+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/f4zn0",
+      "discord_posted_at": "2026-12-25T06:32:18.669000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/f4zn0",
+      "event_title": "【1月2日(土)～購入可】ポケモンカードゲーム拡張パック 抽選販売受付",
+      "application_end_at": "2026-12-27T21:00:00+09:00",
+      "application_start_at": "2026-12-25T13:31:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "カードショップ オリオンベース",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "カードショップ オリオンベース",
+      "prefecture": "東京都",
+      "official_genre": "pokemon",
+      "official_event_title": "【1月2日(土)～購入可】ポケモンカードゲーム拡張パック 抽選販売受付",
+      "result_announcement_date": "2026-12-30",
+      "purchase_start_date": "2027-01-02",
+      "purchase_end_date": "2027-01-08",
+      "first_detected_at": "2026-12-25T06:41:12.071352+00:00"
     }
   ],
-  "updated_at": "2026-12-25T06:31:06.039453+00:00"
+  "updated_at": "2026-12-25T06:42:00.490736+00:00"
 }

@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-25T06:00:59.767426+00:00",
+  "collected_at": "2026-12-25T06:41:07.182195+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1086,
+  "unique_livepocket_urls": 1087,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35318,33 +35318,69 @@
       ],
       "store_name": "イトーヨーカドー大和鶴間店",
       "prefecture": ""
+    },
+    {
+      "url": "https://livepocket.jp/e/f4zn0",
+      "discord_message_id": "1585908028199280650",
+      "discord_posted_at": "2026-12-25T06:32:18.669000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "https://livepocket.jp/e/f4zn0\n\n【1月2日(土)～購入可】ポケ...のチケット情報｜Liv...\n【1月2日(土)～購入可】ポケモンカードゲーム拡張パック 抽選販売受付のチケット情報・予約・購入はライブポケットで。|2027年1月2日(土)〜2027年1月8日(金)：カードショップ オリオンベース(東京都)：\nhttps://livepocket.jp/e/f4zn0",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/f4zn0",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【1月2日(土)～購入可】ポケモンカードゲーム拡張パック 抽選販売受付",
+      "application_end_at": "2026-12-27T21:00:00+09:00",
+      "application_start_at": "2026-12-25T13:31:00+09:00",
+      "stores": [
+        {
+          "name": "カードショップ オリオンベース",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "カードショップ オリオンベース",
+      "prefecture": "東京都",
+      "result_announcement_date": "2026-12-30",
+      "purchase_start_date": "2027-01-02",
+      "purchase_end_date": "2027-01-08"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 865,
-    "no_structured_details": 221
+    "no_structured_details": 222
   },
   "field_counts": {
-    "store_name": 676,
-    "prefecture": 604,
-    "event_title": 783,
+    "store_name": 677,
+    "prefecture": 605,
+    "event_title": 784,
     "event_date": 1,
     "product_name": 186,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1045,
-    "application_start_at": 1041,
-    "stores_events": 676
+    "application_end_at": 1046,
+    "application_start_at": 1042,
+    "stores_events": 677
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1585899940561813604"
+      "1551580466266644552": "1585908028199280650"
     },
     "last_run": {
-      "checked_at": "2026-12-25T06:00:59.767426+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-25T06:41:07.182195+00:00",
+      "new_urls": 1,
       "original_urls": 1086,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -35875,7 +35911,8 @@
         "1585582842430103656": "2026-12-24T09:01:02.812643+00:00",
         "1585628160781979841": "2026-12-24T12:01:05.084957+00:00",
         "1585831973170061396": "2026-12-25T01:36:04.150344+00:00",
-        "1585847072488296482": "2026-12-25T02:31:20.030168+00:00"
+        "1585847072488296482": "2026-12-25T02:31:20.030168+00:00",
+        "1585908028199280650": "2026-12-25T06:41:10.840701+00:00"
       },
       "checked_search_urls": {}
     },
@@ -40850,6 +40887,11 @@
           "checked_at": "2026-12-25T02:32:04.646682+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/f4zn0": {
+          "checked_at": "2026-12-25T06:42:00.490736+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -45240,6 +45282,12 @@
           "detected_at": "2026-12-25T02:31:21.266173+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-25T02:32:04.646682+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/f4zn0": {
+          "detected_at": "2026-12-25T06:41:12.071352+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-25T06:42:00.490736+00:00",
           "http_status": null
         }
       },
@@ -58646,6 +58694,17 @@
           "product_origin": "v20_uniform_multi_shop_tickets",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/f4zn0": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-25T06:42:00.490736+00:00",
+          "title_observed": "【1月2日(土)～購入可】ポケモンカードゲーム拡張パック 抽選販売受付",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -68984,6 +69043,19 @@
         },
         "https://livepocket.jp/e/oh3qjetowb": {
           "checked_at": "2026-12-25T02:32:04.646682+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/f4zn0": {
+          "checked_at": "2026-12-25T06:42:00.490736+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
