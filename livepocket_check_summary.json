@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "last_run": {
-    "run_id": "51788993064",
-    "run_number": "10116",
-    "completed_process_at": "2026-12-25T13:01:20Z",
+    "run_id": "51804321152",
+    "run_number": "10129",
+    "completed_process_at": "2026-12-25T15:06:23Z",
     "mode": "automatic",
     "stats": {
       "new_attempted": 0,
@@ -141,13 +141,13 @@
     "manual_page_check_attempts": 4
   },
   "daily_additions": {
-    "date_jst": "2026-12-25",
-    "today": 4,
-    "yesterday": 3,
-    "last_7_days": 36,
+    "date_jst": "2026-12-26",
+    "today": 0,
+    "yesterday": 4,
+    "last_7_days": 18,
     "registered_total": 1087,
     "tracked_since_jst": "2026-10-17",
-    "as_of": "2026-12-25T13:01:20Z",
+    "as_of": "2026-12-25T15:06:23Z",
     "source": "v14_first_detected_urls"
   },
   "review_progress": {
@@ -168,6 +168,6 @@
     "next_batch_size": 6,
     "status": "ok",
     "source": "v21_65_manual_selector",
-    "as_of": "2026-12-25T13:01:23Z"
+    "as_of": "2026-12-25T15:06:24Z"
   }
 }
