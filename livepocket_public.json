@@ -21634,13 +21634,13 @@
     },
     {
       "url": "https://livepocket.jp/e/oh3qjetowb",
-      "discord_posted_at": "2026-12-25T02:30:05.695000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/oh3qjetowb",
+      "store_name": "イトーヨーカドー大和鶴間店",
+      "prefecture": "",
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ",
       "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ 抽選販売",
-      "application_end_at": "2026-12-27T23:59:00+09:00",
       "application_start_at": "2026-12-16T14:31:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "discord_posted_at": "2026-12-25T02:30:05.695000+00:00",
       "stores": [
         {
           "name": "イトーヨーカドー大和鶴間店",
@@ -21679,19 +21679,14 @@
           "prefecture": "神奈川県"
         }
       ],
-      "store_name": "イトーヨーカドー大和鶴間店",
-      "prefecture": "",
-      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/oh3qjetowb",
+      "review_category": "pokemon",
       "pokemon_map_match": "ストームエメラルダ",
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
-      "official_genre": "pokemon",
-      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー / ストームエメラルダ 抽選販売",
-      "first_detected_at": "2026-12-25T02:31:21.266173+00:00",
-      "field_sources": {
-        "stores_prefectures": "store_master_unique_exact_name_v21_146"
-      }
+      "first_detected_at": "2026-12-25T02:31:21.266173+00:00"
     }
   ],
-  "updated_at": "2026-12-25T02:32:11.514032+00:00"
+  "updated_at": "2026-12-25T02:41:11.497748+00:00"
 }
