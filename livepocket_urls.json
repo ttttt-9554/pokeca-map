@@ -35166,8 +35166,7 @@
         "application_start_at": "v14_livepocket_rendered_public_page",
         "store_name": "v19_livepocket_explicit_store_list",
         "stores": "v19_livepocket_explicit_store_list",
-        "product_name": "v20_uniform_multi_shop_tickets",
-        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+        "product_name": "v20_uniform_multi_shop_tickets"
       },
       "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
       "application_end_at": "2026-12-27T23:59:00+09:00",
@@ -35175,71 +35174,71 @@
       "stores": [
         {
           "name": "イトーヨーカドー浦和店",
-          "prefecture": "埼玉県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー昭島店",
-          "prefecture": "東京都"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドーアリオ加古川店",
-          "prefecture": "兵庫県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー古淵店",
-          "prefecture": "神奈川県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー東久留米店",
-          "prefecture": "東京都"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー南大沢店",
-          "prefecture": "東京都"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー能見台店",
-          "prefecture": "神奈川県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー八王子店",
-          "prefecture": "東京都"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー横浜別所店",
-          "prefecture": "神奈川県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー川崎店",
-          "prefecture": "神奈川県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー四街道店",
-          "prefecture": "千葉県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー三郷店",
-          "prefecture": "埼玉県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー曳舟店",
-          "prefecture": "東京都"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドーアリオ鷲宮店",
-          "prefecture": "埼玉県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドーアリオ上尾店",
-          "prefecture": "埼玉県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドープライムツリー赤池店",
-          "prefecture": "愛知県"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー トイロスクール天美店",
-          "prefecture": "大阪府"
+          "prefecture": ""
         },
         {
           "name": "イトーヨーカドー溝ノ口店",
@@ -40874,7 +40873,7 @@
           "http_status": null
         },
         "https://livepocket.jp/e/trwu7": {
-          "checked_at": "2026-12-25T07:41:41.096952+00:00",
+          "checked_at": "2026-12-25T13:51:44.039762+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
         },
@@ -45275,7 +45274,7 @@
         "https://livepocket.jp/e/trwu7": {
           "detected_at": "2026-12-25T01:36:05.941590+00:00",
           "status": "checked_retry_no_new_details",
-          "checked_at": "2026-12-25T07:41:41.096952+00:00",
+          "checked_at": "2026-12-25T13:51:44.039762+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/oh3qjetowb": {
@@ -48417,8 +48416,8 @@
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/trwu7": {
-          "attempts": 1,
-          "last_attempt_at": "2026-12-25T07:41:41.096952+00:00",
+          "attempts": 2,
+          "last_attempt_at": "2026-12-25T13:51:44.039762+00:00",
           "last_status": "checked_retry_no_new_details"
         },
         "https://livepocket.jp/e/f4zn0": {
@@ -58676,7 +58675,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-25T07:41:41.096952+00:00",
+          "checked_at": "2026-12-25T13:51:44.039762+00:00",
           "title_observed": "【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）",
           "genre": "onepiece",
           "product_origin": "",
@@ -69026,7 +69025,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/trwu7": {
-          "checked_at": "2026-12-25T07:41:41.096952+00:00",
+          "checked_at": "2026-12-25T13:51:44.039762+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
@@ -69542,9 +69541,9 @@
         "next_check_at": "2026-12-17T16:36:18.185052+00:00"
       },
       "https://livepocket.jp/e/b94ghxlerd": {
-        "checked_at": "2026-12-25T07:51:42.168357+00:00",
+        "checked_at": "2026-12-25T13:51:44.039762+00:00",
         "status": "ok",
-        "next_check_at": "2026-12-25T13:51:42.168357+00:00"
+        "next_check_at": "2026-12-25T19:51:44.039762+00:00"
       }
     }
   }
