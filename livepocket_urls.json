@@ -40874,8 +40874,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/trwu7": {
-          "checked_at": "2026-12-25T01:36:33.858967+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-25T07:41:41.096952+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/b94ghxlerd": {
@@ -45274,8 +45274,8 @@
         },
         "https://livepocket.jp/e/trwu7": {
           "detected_at": "2026-12-25T01:36:05.941590+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-25T07:41:41.096952+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/oh3qjetowb": {
@@ -48414,6 +48414,11 @@
         "https://livepocket.jp/e/8j89t": {
           "attempts": 2,
           "last_attempt_at": "2026-12-25T00:21:33.126551+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/trwu7": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T07:41:41.096952+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -58666,7 +58671,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "checked_at": "2026-12-25T07:41:41.096952+00:00",
           "title_observed": "【ふるいちイオンモール福津店】ワンピースカードゲーム抽選販売（Heroines Edition）",
           "genre": "onepiece",
           "product_origin": "",
@@ -69016,7 +69021,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/trwu7": {
-          "checked_at": "2026-12-25T01:36:33.858967+00:00",
+          "checked_at": "2026-12-25T07:41:41.096952+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
