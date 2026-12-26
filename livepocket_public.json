@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-25T07:00:59.068463+00:00",
-  "unique_livepocket_urls": 1087,
+  "collected_at": "2026-12-26T00:01:00.851402+00:00",
+  "unique_livepocket_urls": 1091,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21708,7 +21708,103 @@
       "purchase_end_date": "2027-01-08",
       "review_category": "pokemon",
       "first_detected_at": "2026-12-25T06:41:12.071352+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/bf_qh",
+      "discord_posted_at": "2026-12-26T00:00:06.405000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/bf_qh",
+      "event_title": "【抽選】ワンピースカードゲーム 『12,000円福袋』",
+      "application_end_at": "2026-12-28T23:59:00+09:00",
+      "application_start_at": "2026-12-25T20:57:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "【抽選】ワンピースカードゲーム 『12,000円福袋』",
+      "result_announcement_date": "2026-12-29",
+      "purchase_start_date": "2027-01-01",
+      "purchase_end_date": "2027-01-03",
+      "first_detected_at": "2026-12-26T00:01:04.291373+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/ai_tg",
+      "discord_posted_at": "2026-12-26T00:00:06.405000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/ai_tg",
+      "event_title": "【抽選】ワンピースカードゲーム 『10,000円福袋』",
+      "application_end_at": "2026-12-28T23:59:00+09:00",
+      "application_start_at": "2026-12-25T20:56:00+09:00",
+      "review_category": "onepiece",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "official_genre": "onepiece",
+      "official_event_title": "【抽選】ワンピースカードゲーム 『10,000円福袋』",
+      "result_announcement_date": "2026-12-29",
+      "purchase_start_date": "2027-01-01",
+      "purchase_end_date": "2027-01-03",
+      "first_detected_at": "2026-12-26T00:01:04.291373+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/sqik4",
+      "discord_posted_at": "2026-12-26T00:00:06.405000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/sqik4",
+      "event_title": "【抽選】ポケモンカードゲーム 『20,000円福袋』",
+      "application_end_at": "2026-12-28T23:59:00+09:00",
+      "application_start_at": "2026-12-25T20:55:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "official_genre": "pokemon",
+      "official_event_title": "【抽選】ポケモンカードゲーム 『20,000円福袋』",
+      "result_announcement_date": "2026-12-29",
+      "purchase_start_date": "2027-01-01",
+      "purchase_end_date": "2027-01-03",
+      "first_detected_at": "2026-12-26T00:01:04.291373+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/fq8rh",
+      "discord_posted_at": "2026-12-26T00:00:06.405000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/fq8rh",
+      "event_title": "【抽選】ポケモンカードゲーム 『15,000円福袋』",
+      "application_end_at": "2026-12-28T23:59:00+09:00",
+      "application_start_at": "2026-12-25T20:53:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "CARDWINGS八王子駅前店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "CARDWINGS八王子駅前店",
+      "prefecture": "東京都",
+      "official_genre": "pokemon",
+      "official_event_title": "【抽選】ポケモンカードゲーム 『15,000円福袋』",
+      "result_announcement_date": "2026-12-28",
+      "purchase_start_date": "2027-01-01",
+      "purchase_end_date": "2027-01-03",
+      "first_detected_at": "2026-12-26T00:01:04.291373+00:00"
     }
   ],
-  "updated_at": "2026-12-25T23:53:58.739708+00:00"
+  "updated_at": "2026-12-26T00:01:26.675075+00:00"
 }
