@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-26T00:01:00.851402+00:00",
-  "unique_livepocket_urls": 1091,
+  "collected_at": "2026-12-26T01:30:59.571057+00:00",
+  "unique_livepocket_urls": 1093,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -21796,7 +21796,139 @@
       "purchase_end_date": "2027-01-03",
       "review_category": "pokemon",
       "first_detected_at": "2026-12-26T00:01:04.291373+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/36wpy",
+      "discord_posted_at": "2026-12-26T01:30:09.863000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/36wpy",
+      "event_title": "【ふるいち仙台泉大沢店】ポケカ抽選販売「拡張パック 30th CELEBRATION」",
+      "application_end_at": "2026-12-26T21:59:00+09:00",
+      "application_start_at": "2026-12-25T09:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいち仙台泉大沢店",
+          "prefecture": "宮城県"
+        }
+      ],
+      "store_name": "ふるいち仙台泉大沢店",
+      "prefecture": "宮城県",
+      "pokemon_map_match": "30th CELEBRATION",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "event_title",
+      "product_name": "拡張パック 30th CELEBRATION",
+      "official_genre": "pokemon",
+      "official_event_title": "【ふるいち仙台泉大沢店】ポケカ抽選販売「拡張パック 30th CELEBRATION」",
+      "result_announcement_date": "2026-12-28",
+      "purchase_start_date": "2026-12-31",
+      "purchase_end_date": "2026-12-31",
+      "first_detected_at": "2026-12-26T01:31:06.172287+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/9hpv-kl4xx",
+      "discord_posted_at": "2026-12-26T01:30:09.863000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/9hpv-kl4xx",
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
+      "application_end_at": "2026-12-27T23:59:00+09:00",
+      "application_start_at": "2026-12-16T14:33:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "イトーヨーカドー武蔵境店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー多摩センター店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー和光店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドー三島店",
+          "prefecture": "静岡県"
+        },
+        {
+          "name": "イトーヨーカドー赤羽店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ葛西店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー甲府昭和店",
+          "prefecture": "山梨県"
+        },
+        {
+          "name": "イトーヨーカドー木場店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー湘南台店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー立場店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "イトーヨーカドー大宮宮原店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドー国領店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドー大森店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ川口店",
+          "prefecture": "埼玉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ八尾店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イトーヨーカドーアリオ鳳店",
+          "prefecture": "大阪府"
+        },
+        {
+          "name": "イトーヨーカドー武蔵小金井店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーアリオ市原店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドーアリオ柏店",
+          "prefecture": "千葉県"
+        },
+        {
+          "name": "イトーヨーカドーたまプラーザ店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "イトーヨーカドー武蔵境店",
+      "prefecture": "",
+      "product_name": "ポケモンカードゲーム MEGA 拡張パック ハドウシーカー",
+      "pokemon_map_match": "ハドウシーカー",
+      "pokemon_map_type": "pack",
+      "pokemon_map_evidence": "product_name",
+      "official_genre": "pokemon",
+      "official_event_title": "【イトーヨーカドー】ポケモンカードゲーム MEGA 拡張パック ハドウシーカー 抽選販売",
+      "first_detected_at": "2026-12-26T01:31:06.172287+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     }
   ],
-  "updated_at": "2026-12-26T01:21:05.856085+00:00"
+  "updated_at": "2026-12-26T01:31:48.289872+00:00"
 }
