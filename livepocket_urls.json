@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-26T10:31:12.412620+00:00",
+  "collected_at": "2026-12-26T11:30:59.494907+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1093,
+  "unique_livepocket_urls": 1094,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35644,36 +35644,74 @@
       ],
       "store_name": "イトーヨーカドー武蔵境店",
       "prefecture": ""
+    },
+    {
+      "url": "https://livepocket.jp/e/dh-gf",
+      "discord_message_id": "1586343543486812181",
+      "discord_posted_at": "2026-12-26T11:22:53.605000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "ららぽーと富士見\n30th celebration\nhttps://livepocket.jp/e/dh-gf\n\nキデイランドららぽーと富士見店...のチケット情...\nキデイランドららぽーと富士見店　ポケモンカードゲーム　拡張パック「30thセレブレーション」購入券 抽選のチケット情報・予約・購入はライブポケットで。|2027年1月1日(金)〜2027年1月4日(月)：キデイランド ららぽーと富士見店(埼玉県)：\nhttps://livepocket.jp/e/dh-gf",
+      "details_source": "discord_url_pair",
+      "product_name": "ポケモンカードゲーム",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "parsed",
+      "field_sources": {
+        "product_name": "v21_3_official_explicit_product_label",
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "prefecture": "v19_livepocket_explicit_store_list"
+      },
+      "discord_product_source_message_id": "1586343543486812181",
+      "discord_product_source_channel_id": "1551580466266644552",
+      "discord_product_source_posted_at": "2026-12-26T11:22:53.605000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/dh-gf",
+      "event_title": "キデイランドららぽーと富士見店 ポケモンカードゲーム 拡張パック「30thセレブレーション」購入券 抽選",
+      "application_end_at": "2026-12-28T23:59:00+09:00",
+      "application_start_at": "2026-12-26T10:00:00+09:00",
+      "store_name": "キデイランド ららぽーと富士見店",
+      "stores": [
+        {
+          "name": "キデイランド ららぽーと富士見店",
+          "prefecture": "埼玉県"
+        }
+      ],
+      "prefecture": "埼玉県",
+      "result_announcement_date": "2026-12-31"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 872,
+    "parsed": 873,
     "no_structured_details": 221
   },
   "field_counts": {
-    "store_name": 683,
-    "prefecture": 610,
-    "event_title": 790,
+    "store_name": 684,
+    "prefecture": 611,
+    "event_title": 791,
     "event_date": 1,
-    "product_name": 188,
+    "product_name": 189,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1052,
-    "application_start_at": 1048,
-    "stores_events": 683
+    "application_end_at": 1053,
+    "application_start_at": 1049,
+    "stores_events": 684
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1586330242761621626"
+      "1551580466266644552": "1586343543486812181"
     },
     "last_run": {
-      "checked_at": "2026-12-26T10:31:12.412620+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-26T11:30:59.494907+00:00",
+      "new_urls": 1,
       "original_urls": 1093,
       "suspect_legacy_store_names": 0,
-      "discord_url_pairs_added": 0,
+      "discord_url_pairs_added": 1,
       "discord_url_pairs_conflicts": 0,
       "discord_url_pairs_ambiguous_skipped": 0,
       "discord_url_titles_added": 0,
@@ -36204,7 +36242,8 @@
         "1585847072488296482": "2026-12-25T02:31:20.030168+00:00",
         "1585908028199280650": "2026-12-25T06:41:10.840701+00:00",
         "1586171714595979316": "2026-12-26T00:01:02.419001+00:00",
-        "1586194378341220577": "2026-12-26T01:31:04.372910+00:00"
+        "1586194378341220577": "2026-12-26T01:31:04.372910+00:00",
+        "1586343543486812181": "2026-12-26T11:31:01.162581+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41214,6 +41253,11 @@
           "checked_at": "2026-12-26T01:31:35.289825+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/dh-gf": {
+          "checked_at": "2026-12-26T11:31:32.694846+00:00",
+          "status": "checked_title_deadline_store",
+          "http_status": null
         }
       }
     },
@@ -45646,6 +45690,12 @@
           "detected_at": "2026-12-26T01:31:06.172287+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-26T01:31:35.289825+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/dh-gf": {
+          "detected_at": "2026-12-26T11:31:04.535764+00:00",
+          "status": "checked_title_deadline_store",
+          "checked_at": "2026-12-26T11:31:32.694846+00:00",
           "http_status": null
         }
       },
@@ -59159,6 +59209,17 @@
           "product_origin": "v21_9_official_title_quoted_tcg_product",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/dh-gf": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-26T11:31:32.694846+00:00",
+          "title_observed": "キデイランドららぽーと富士見店 ポケモンカードゲーム 拡張パック「30thセレブレーション」購入券 抽選",
+          "genre": "pokemon",
+          "product_origin": "v21_3_official_explicit_product_label",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -69588,6 +69649,19 @@
         },
         "https://livepocket.jp/e/36wpy": {
           "checked_at": "2026-12-26T01:31:35.289825+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/dh-gf": {
+          "checked_at": "2026-12-26T11:31:32.694846+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
