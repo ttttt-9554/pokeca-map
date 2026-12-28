@@ -41408,8 +41408,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/vbcu7": {
-          "checked_at": "2026-12-28T07:01:27.639037+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-28T13:11:46.090827+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -45871,8 +45871,8 @@
         },
         "https://livepocket.jp/e/vbcu7": {
           "detected_at": "2026-12-28T07:01:03.876019+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-28T07:01:27.639037+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-28T13:11:46.090827+00:00",
           "http_status": null
         }
       },
@@ -49039,6 +49039,11 @@
         "https://livepocket.jp/e/h_fz8": {
           "attempts": 1,
           "last_attempt_at": "2026-12-28T11:43:24.406796+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/vbcu7": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-28T13:11:46.090827+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -59445,7 +59450,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-28T07:01:27.639037+00:00",
+          "checked_at": "2026-12-28T13:11:46.090827+00:00",
           "title_observed": "【トレカパーク横浜西口店】ポケカ抽選販売（30th CELEBRATION）",
           "genre": "pokemon",
           "product_origin": "",
@@ -69944,7 +69949,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/vbcu7": {
-          "checked_at": "2026-12-28T07:01:27.639037+00:00",
+          "checked_at": "2026-12-28T13:11:46.090827+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
