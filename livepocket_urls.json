@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-28T03:01:00.288873+00:00",
+  "collected_at": "2026-12-28T05:30:59.564594+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1095,
+  "unique_livepocket_urls": 1097,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35705,33 +35705,104 @@
       "application_end_at": "2026-12-28T23:59:00+09:00",
       "application_start_at": "2026-12-27T14:30:00+09:00",
       "result_announcement_date": "2026-12-30"
+    },
+    {
+      "url": "https://livepocket.jp/e/2701th309",
+      "discord_message_id": "1586979534178353243",
+      "discord_posted_at": "2026-12-28T05:30:05.602000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/30 22:00（残り2日7時間）\nhttps://livepocket.jp/e/2701th309\n\n📍福島県\nブックエース上荒川店\n受付終了: 12/30 22:00（残り2日7時間）\nhttps://livepocket.jp/e/h_fz8\n\n【古本市場市川鬼高店】ポケモン...のチケット情...\n【古本市場市川鬼高店】ポケモンカードゲームＭＥＧＡ　「拡張パック　30th CELEBRATION」のチケット情報・予約・購入はライブポケットで。|2027年1月6日(水)〜2027年1月8日(金)：古本市場市川鬼高店(千葉県)：\nhttps://livepocket.jp/e/2701th309\n\n再販分抽選　拡張パック「30t...のチケット情報｜L...\n再販分抽選　拡張パック「30th CELEBRATION」 ポケモンカードゲームのチケット情報・予約・購入はライブポケットで。|2027年1月4日(月)〜2027年1月7日(木)：ブックエース上荒川店(福島県)：\nhttps://livepocket.jp/e/h_fz8",
+      "details_source": null,
+      "product_name": "拡張パック 30th CELEBRATION",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/2701th309",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "product_name": "v21_9_official_title_quoted_tcg_product",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【古本市場市川鬼高店】ポケモンカードゲームＭＥＧＡ 「拡張パック 30th CELEBRATION」",
+      "application_end_at": "2026-12-30T22:00:00+09:00",
+      "application_start_at": "2026-12-28T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "古本市場市川鬼高店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "古本市場市川鬼高店",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2027-01-03"
+    },
+    {
+      "url": "https://livepocket.jp/e/h_fz8",
+      "discord_message_id": "1586979534178353243",
+      "discord_posted_at": "2026-12-28T05:30:05.602000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\n古本市場市川鬼高店\n受付終了: 12/30 22:00（残り2日7時間）\nhttps://livepocket.jp/e/2701th309\n\n📍福島県\nブックエース上荒川店\n受付終了: 12/30 22:00（残り2日7時間）\nhttps://livepocket.jp/e/h_fz8\n\n【古本市場市川鬼高店】ポケモン...のチケット情...\n【古本市場市川鬼高店】ポケモンカードゲームＭＥＧＡ　「拡張パック　30th CELEBRATION」のチケット情報・予約・購入はライブポケットで。|2027年1月6日(水)〜2027年1月8日(金)：古本市場市川鬼高店(千葉県)：\nhttps://livepocket.jp/e/2701th309\n\n再販分抽選　拡張パック「30t...のチケット情報｜L...\n再販分抽選　拡張パック「30th CELEBRATION」 ポケモンカードゲームのチケット情報・予約・購入はライブポケットで。|2027年1月4日(月)〜2027年1月7日(木)：ブックエース上荒川店(福島県)：\nhttps://livepocket.jp/e/h_fz8",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/h_fz8",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "再販分抽選 拡張パック「30th CELEBRATION」 ポケモンカードゲーム",
+      "application_end_at": "2026-12-30T22:00:00+09:00",
+      "application_start_at": "2026-12-28T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "ブックエース上荒川店",
+          "prefecture": "福島県"
+        }
+      ],
+      "store_name": "ブックエース上荒川店",
+      "prefecture": "福島県",
+      "result_announcement_date": "2027-01-01",
+      "purchase_start_date": "2027-01-04",
+      "purchase_end_date": "2027-01-07"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 873,
-    "no_structured_details": 222
+    "no_structured_details": 224
   },
   "field_counts": {
-    "store_name": 684,
-    "prefecture": 611,
-    "event_title": 792,
+    "store_name": 686,
+    "prefecture": 613,
+    "event_title": 794,
     "event_date": 1,
     "product_name": 189,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1054,
-    "application_start_at": 1050,
-    "stores_events": 684
+    "application_end_at": 1056,
+    "application_start_at": 1052,
+    "stores_events": 686
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1586941785479970867"
+      "1551580466266644552": "1586979534178353243"
     },
     "last_run": {
-      "checked_at": "2026-12-28T03:01:00.288873+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-28T05:30:59.564594+00:00",
+      "new_urls": 2,
       "original_urls": 1095,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -36267,7 +36338,8 @@
         "1586171714595979316": "2026-12-26T00:01:02.419001+00:00",
         "1586194378341220577": "2026-12-26T01:31:04.372910+00:00",
         "1586343543486812181": "2026-12-26T11:31:01.162581+00:00",
-        "1586728491242619071": "2026-12-27T13:01:00.675079+00:00"
+        "1586728491242619071": "2026-12-27T13:01:00.675079+00:00",
+        "1586979534178353243": "2026-12-28T05:31:03.709585+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41287,6 +41359,16 @@
           "checked_at": "2026-12-28T01:11:31.260419+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/h_fz8": {
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/2701th309": {
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -45731,6 +45813,18 @@
           "detected_at": "2026-12-27T13:01:02.693522+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-28T01:11:31.260419+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/2701th309": {
+          "detected_at": "2026-12-28T05:31:05.334464+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/h_fz8": {
+          "detected_at": "2026-12-28T05:31:05.334464+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
           "http_status": null
         }
       },
@@ -59271,6 +59365,28 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/h_fz8": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
+          "title_observed": "再販分抽選 拡張パック「30th CELEBRATION」 ポケモンカードゲーム",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
+        },
+        "https://livepocket.jp/e/2701th309": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
+          "title_observed": "【古本市場市川鬼高店】ポケモンカードゲームＭＥＧＡ 「拡張パック 30th CELEBRATION」",
+          "genre": "pokemon",
+          "product_origin": "v21_9_official_title_quoted_tcg_product",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -69726,6 +69842,32 @@
         },
         "https://livepocket.jp/e/r8hyp": {
           "checked_at": "2026-12-28T01:11:31.260419+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/h_fz8": {
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/2701th309": {
+          "checked_at": "2026-12-28T05:31:33.607596+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
