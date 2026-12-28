@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source": "v21_97_manual_review_queue",
-  "as_of": "2026-12-28T14:51:24Z",
-  "total": 7,
+  "as_of": "2026-12-28T15:01:19Z",
+  "total": 6,
   "items": [
     {
       "url": "https://livepocket.jp/e/2a9e4",
@@ -98,21 +98,6 @@
       "last_checked_at": "2026-12-04T14:46:33.383310+00:00",
       "next_retry_at": "2026-12-05T14:46:33.383310+00:00",
       "queue": "ready"
-    },
-    {
-      "url": "https://livepocket.jp/e/r8hyp",
-      "event_title": "2027年1月1日 オープン入場抽選",
-      "store_name": "",
-      "prefecture": "",
-      "application_end_at": "2026-12-28T23:59:00+09:00",
-      "missing": [
-        "store"
-      ],
-      "last_check_status": "ok",
-      "last_http_status": null,
-      "last_checked_at": "2026-12-28T01:11:31.260419+00:00",
-      "next_retry_at": "2026-12-29T01:11:31.260419+00:00",
-      "queue": "retry_wait"
     }
   ]
 }
