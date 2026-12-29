@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-29T01:31:01.574686+00:00",
+  "collected_at": "2026-12-29T02:30:58.660081+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1098,
+  "unique_livepocket_urls": 1099,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35812,33 +35812,67 @@
       "result_announcement_date": "2026-12-31",
       "purchase_start_date": "2027-01-03",
       "purchase_end_date": "2027-01-05"
+    },
+    {
+      "url": "https://livepocket.jp/e/009t7",
+      "discord_message_id": "1587296623573213345",
+      "discord_posted_at": "2026-12-29T02:30:05.605000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍千葉県\nふるいちイオンモール船橋店\n受付終了: 12/29 21:00（残り9時間29分）\nhttps://livepocket.jp/e/009t7\n\n【ふるいちイオンモール船橋店】...のチケット情...\n【ふるいちイオンモール船橋店】ポケカ抽選販売（30thCELEBRATION）のチケット情報・予約・購入はライブポケットで。|2027年1月5日(火)〜2027年1月8日(金)：ふるいちイオンモール船橋店(千葉県)：\nhttps://livepocket.jp/e/009t7",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/009t7",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいちイオンモール船橋店】ポケカ抽選販売（30thCELEBRATION）",
+      "application_end_at": "2026-12-29T21:00:00+09:00",
+      "application_start_at": "2026-12-29T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール船橋店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール船橋店",
+      "prefecture": "千葉県",
+      "result_announcement_date": "2027-01-02"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 876,
-    "no_structured_details": 222
+    "no_structured_details": 223
   },
   "field_counts": {
-    "store_name": 687,
-    "prefecture": 614,
-    "event_title": 795,
+    "store_name": 688,
+    "prefecture": 615,
+    "event_title": 796,
     "event_date": 1,
     "product_name": 190,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1057,
-    "application_start_at": 1053,
-    "stores_events": 687
+    "application_end_at": 1058,
+    "application_start_at": 1054,
+    "stores_events": 688
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1587281529925533846"
+      "1551580466266644552": "1587296627096297582"
     },
     "last_run": {
-      "checked_at": "2026-12-29T01:31:01.574686+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-29T02:30:58.660081+00:00",
+      "new_urls": 1,
       "original_urls": 1098,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -36376,7 +36410,8 @@
         "1586343543486812181": "2026-12-26T11:31:01.162581+00:00",
         "1586728491242619071": "2026-12-27T13:01:00.675079+00:00",
         "1586979534178353243": "2026-12-28T05:31:03.709585+00:00",
-        "1587002195549626462": "2026-12-28T07:01:02.350607+00:00"
+        "1587002195549626462": "2026-12-28T07:01:02.350607+00:00",
+        "1587296623573213345": "2026-12-29T02:31:01.852062+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41411,6 +41446,11 @@
           "checked_at": "2026-12-28T19:21:24.742805+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/009t7": {
+          "checked_at": "2026-12-29T02:31:23.780613+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -45873,6 +45913,12 @@
           "detected_at": "2026-12-28T07:01:03.876019+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-28T19:21:24.742805+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/009t7": {
+          "detected_at": "2026-12-29T02:31:03.016468+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-29T02:31:23.780613+00:00",
           "http_status": null
         }
       },
@@ -59456,6 +59502,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/009t7": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-29T02:31:23.780613+00:00",
+          "title_observed": "【ふるいちイオンモール船橋店】ポケカ抽選販売（30thCELEBRATION）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -69950,6 +70007,19 @@
         },
         "https://livepocket.jp/e/vbcu7": {
           "checked_at": "2026-12-28T19:21:24.742805+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/009t7": {
+          "checked_at": "2026-12-29T02:31:23.780613+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
