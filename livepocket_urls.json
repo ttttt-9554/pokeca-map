@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-29T03:05:49.659259+00:00",
+  "collected_at": "2026-12-29T03:31:00.851978+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1100,
+  "unique_livepocket_urls": 1101,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35880,34 +35880,70 @@
       "store_name": "トレカオーシャン",
       "prefecture": "千葉県",
       "result_announcement_date": "2027-01-05"
+    },
+    {
+      "url": "https://livepocket.jp/e/v1i8s",
+      "discord_message_id": "1587311714469290124",
+      "discord_posted_at": "2026-12-29T03:30:03.555000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍群馬県\nふるいちイオンモール太田店\n受付終了: 12/29 21:00（残り8時間29分）\nhttps://livepocket.jp/e/v1i8s\n\n【ふるいちイオンモール太田店】...のチケット情...\n【ふるいちイオンモール太田店】ポケカ抽選販売「30th CELEBRATION」のチケット情報・予約・購入はライブポケットで。|2027年1月4日(月)〜2027年1月6日(水)：ふるいちイオンモール太田店(群馬県)：\nhttps://livepocket.jp/e/v1i8s",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/v1i8s",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいちイオンモール太田店】ポケカ抽選販売「30th CELEBRATION」",
+      "application_end_at": "2026-12-29T21:00:00+09:00",
+      "application_start_at": "2026-12-29T10:00:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール太田店",
+          "prefecture": "群馬県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール太田店",
+      "prefecture": "群馬県",
+      "result_announcement_date": "2026-12-31",
+      "purchase_start_date": "2027-01-04",
+      "purchase_end_date": "2027-01-06"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 877,
-    "no_structured_details": 223
+    "no_structured_details": 224
   },
   "field_counts": {
-    "store_name": 689,
-    "prefecture": 616,
-    "event_title": 797,
+    "store_name": 690,
+    "prefecture": 617,
+    "event_title": 798,
     "event_date": 1,
     "product_name": 190,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1059,
-    "application_start_at": 1055,
-    "stores_events": 689
+    "application_end_at": 1060,
+    "application_start_at": 1056,
+    "stores_events": 690
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1587304184825512041"
+      "1551580466266644552": "1587311714469290124"
     },
     "last_run": {
-      "checked_at": "2026-12-29T03:05:49.659259+00:00",
+      "checked_at": "2026-12-29T03:31:00.851978+00:00",
       "new_urls": 1,
-      "original_urls": 1099,
+      "original_urls": 1100,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 1,
@@ -36446,7 +36482,8 @@
         "1586979534178353243": "2026-12-28T05:31:03.709585+00:00",
         "1587002195549626462": "2026-12-28T07:01:02.350607+00:00",
         "1587296623573213345": "2026-12-29T02:31:01.852062+00:00",
-        "1587304184825512041": "2026-12-29T03:05:57.710189+00:00"
+        "1587304184825512041": "2026-12-29T03:05:57.710189+00:00",
+        "1587311714469290124": "2026-12-29T03:31:04.397720+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41491,6 +41528,11 @@
           "checked_at": "2026-12-29T03:06:32.516037+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/v1i8s": {
+          "checked_at": "2026-12-29T03:31:33.146398+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -45965,6 +46007,12 @@
           "detected_at": "2026-12-29T03:05:59.410935+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-29T03:06:32.516037+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/v1i8s": {
+          "detected_at": "2026-12-29T03:31:06.082456+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-29T03:31:33.146398+00:00",
           "http_status": null
         }
       },
@@ -59570,6 +59618,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/v1i8s": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-29T03:31:33.146398+00:00",
+          "title_observed": "【ふるいちイオンモール太田店】ポケカ抽選販売「30th CELEBRATION」",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -70090,6 +70149,19 @@
         },
         "https://livepocket.jp/e/zp_0m": {
           "checked_at": "2026-12-29T03:06:32.516037+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/v1i8s": {
+          "checked_at": "2026-12-29T03:31:33.146398+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
