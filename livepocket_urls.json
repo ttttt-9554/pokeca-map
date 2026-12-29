@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-29T12:06:01.421344+00:00",
+  "collected_at": "2026-12-29T13:05:59.456949+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1101,
+  "unique_livepocket_urls": 1102,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -35916,33 +35916,67 @@
       "result_announcement_date": "2026-12-31",
       "purchase_start_date": "2027-01-04",
       "purchase_end_date": "2027-01-06"
+    },
+    {
+      "url": "https://livepocket.jp/e/a0lww",
+      "discord_message_id": "1587455177508528270",
+      "discord_posted_at": "2026-12-29T13:00:07.809000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍宮城県\nTSUTAYA築館店\n受付終了: 01/03 21:00（残り4日22時間）\nhttps://livepocket.jp/e/a0lww\n\nポケモンカードゲーム MEGA...のチケット情報｜LiveP...\nポケモンカードゲーム MEGA拡張パック「30th CELEBRATION」抽選販売のお知らせのチケット情報・予約・購入はライブポケットで。|2027年1月9日(土)〜2027年1月11日(月)：TSUTAYA築館店(宮城県)：\nhttps://livepocket.jp/e/a0lww",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/a0lww",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "ポケモンカードゲーム MEGA拡張パック「30th CELEBRATION」抽選販売のお知らせ",
+      "application_end_at": "2027-01-03T21:00:00+09:00",
+      "application_start_at": "2026-12-29T09:00:00+09:00",
+      "stores": [
+        {
+          "name": "TSUTAYA築館店",
+          "prefecture": "宮城県"
+        }
+      ],
+      "store_name": "TSUTAYA築館店",
+      "prefecture": "宮城県",
+      "result_announcement_date": "2027-01-06"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 879,
-    "no_structured_details": 222
+    "no_structured_details": 223
   },
   "field_counts": {
-    "store_name": 690,
-    "prefecture": 617,
-    "event_title": 798,
+    "store_name": 691,
+    "prefecture": 618,
+    "event_title": 799,
     "event_date": 1,
     "product_name": 190,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1060,
-    "application_start_at": 1056,
-    "stores_events": 690
+    "application_end_at": 1061,
+    "application_start_at": 1057,
+    "stores_events": 691
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1587440084234412182"
+      "1551580466266644552": "1587455177508528270"
     },
     "last_run": {
-      "checked_at": "2026-12-29T12:06:01.421344+00:00",
-      "new_urls": 0,
+      "checked_at": "2026-12-29T13:05:59.456949+00:00",
+      "new_urls": 1,
       "original_urls": 1101,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -36483,7 +36517,8 @@
         "1587002195549626462": "2026-12-28T07:01:02.350607+00:00",
         "1587296623573213345": "2026-12-29T02:31:01.852062+00:00",
         "1587304184825512041": "2026-12-29T03:05:57.710189+00:00",
-        "1587311714469290124": "2026-12-29T03:31:04.397720+00:00"
+        "1587311714469290124": "2026-12-29T03:31:04.397720+00:00",
+        "1587455177508528270": "2026-12-29T13:06:03.978750+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41533,6 +41568,11 @@
           "checked_at": "2026-12-29T09:42:07.357757+00:00",
           "status": "checked_retry_no_new_details",
           "http_status": null
+        },
+        "https://livepocket.jp/e/a0lww": {
+          "checked_at": "2026-12-29T13:06:36.720902+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -46013,6 +46053,12 @@
           "detected_at": "2026-12-29T03:31:06.082456+00:00",
           "status": "checked_retry_no_new_details",
           "checked_at": "2026-12-29T09:42:07.357757+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/a0lww": {
+          "detected_at": "2026-12-29T13:06:10.655111+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2026-12-29T13:06:36.720902+00:00",
           "http_status": null
         }
       },
@@ -59644,6 +59690,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/a0lww": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2026-12-29T13:06:36.720902+00:00",
+          "title_observed": "ポケモンカードゲーム MEGA拡張パック「30th CELEBRATION」抽選販売のお知らせ",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -70177,6 +70234,19 @@
         },
         "https://livepocket.jp/e/v1i8s": {
           "checked_at": "2026-12-29T09:42:07.357757+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/a0lww": {
+          "checked_at": "2026-12-29T13:06:36.720902+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
