@@ -22124,13 +22124,12 @@
     },
     {
       "url": "https://livepocket.jp/e/h_s-u",
-      "discord_posted_at": "2026-12-30T06:09:12.556000+00:00",
-      "store_location_source": "livepocket_official_page",
-      "store_location_url": "https://livepocket.jp/e/h_s-u",
+      "store_name": "フルコンプ秋葉原店",
+      "prefecture": "",
       "event_title": "【1/14-1/17受取】ポケモンカード再販商品購入権利",
-      "application_end_at": "2027-01-03T12:00:00+09:00",
       "application_start_at": "2026-12-23T17:29:00+09:00",
-      "review_category": "pokemon",
+      "application_end_at": "2027-01-03T12:00:00+09:00",
+      "discord_posted_at": "2026-12-30T06:09:12.556000+00:00",
       "stores": [
         {
           "name": "フルコンプ秋葉原店",
@@ -22165,18 +22164,14 @@
           "prefecture": "千葉県"
         }
       ],
-      "store_name": "フルコンプ秋葉原店",
-      "prefecture": "",
-      "official_genre": "pokemon",
-      "official_event_title": "【1/14-1/17受取】ポケモンカード再販商品購入権利",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/h_s-u",
       "result_announcement_date": "2027-01-08",
       "purchase_start_date": "2027-01-14",
       "purchase_end_date": "2027-01-17",
-      "first_detected_at": "2026-12-30T06:16:26.478249+00:00",
-      "field_sources": {
-        "stores_prefectures": "store_master_unique_exact_name_v21_146"
-      }
+      "review_category": "pokemon",
+      "first_detected_at": "2026-12-30T06:16:26.478249+00:00"
     }
   ],
-  "updated_at": "2026-12-30T06:17:12.370647+00:00"
+  "updated_at": "2026-12-30T06:26:06.507129+00:00"
 }
