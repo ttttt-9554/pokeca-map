@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-30T04:20:59.927234+00:00",
-  "unique_livepocket_urls": 1102,
+  "collected_at": "2026-12-30T06:16:18.528053+00:00",
+  "unique_livepocket_urls": 1103,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -22121,7 +22121,62 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "event_title",
       "first_detected_at": "2026-12-29T13:06:10.655111+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/h_s-u",
+      "discord_posted_at": "2026-12-30T06:09:12.556000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/h_s-u",
+      "event_title": "【1/14-1/17受取】ポケモンカード再販商品購入権利",
+      "application_end_at": "2027-01-03T12:00:00+09:00",
+      "application_start_at": "2026-12-23T17:29:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "フルコンプ秋葉原店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプラジオ会館店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ渋谷東口店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ池袋店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "フルコンプ横浜店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "フルコンプ川崎店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "フルコンプ本厚木店",
+          "prefecture": "神奈川県"
+        },
+        {
+          "name": "フルコンプ千葉店",
+          "prefecture": "千葉県"
+        }
+      ],
+      "store_name": "フルコンプ秋葉原店",
+      "prefecture": "",
+      "official_genre": "pokemon",
+      "official_event_title": "【1/14-1/17受取】ポケモンカード再販商品購入権利",
+      "result_announcement_date": "2027-01-08",
+      "purchase_start_date": "2027-01-14",
+      "purchase_end_date": "2027-01-17",
+      "first_detected_at": "2026-12-30T06:16:26.478249+00:00",
+      "field_sources": {
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      }
     }
   ],
-  "updated_at": "2026-12-30T06:06:05.473850+00:00"
+  "updated_at": "2026-12-30T06:17:12.370647+00:00"
 }
