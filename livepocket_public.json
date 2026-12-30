@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2026-12-30T09:26:02.728204+00:00",
-  "unique_livepocket_urls": 1103,
+  "collected_at": "2026-12-30T10:05:59.454568+00:00",
+  "unique_livepocket_urls": 1104,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -22171,7 +22171,31 @@
       "purchase_end_date": "2027-01-17",
       "review_category": "pokemon",
       "first_detected_at": "2026-12-30T06:16:26.478249+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/hqxma",
+      "discord_posted_at": "2026-12-30T10:00:03.816000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/hqxma",
+      "event_title": "ふるいちイオンモール座間店ポケモンカード抽選販売「30thセレブレーション」",
+      "application_end_at": "2026-12-30T23:01:00+09:00",
+      "application_start_at": "2026-12-30T16:43:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール座間店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール座間店",
+      "prefecture": "神奈川県",
+      "official_genre": "pokemon",
+      "official_event_title": "ふるいちイオンモール座間店ポケモンカード抽選販売「30thセレブレーション」",
+      "result_announcement_date": "2026-12-31",
+      "purchase_start_date": "2027-01-03",
+      "purchase_end_date": "2027-01-11",
+      "first_detected_at": "2026-12-30T10:06:02.162011+00:00"
     }
   ],
-  "updated_at": "2026-12-30T09:56:15.823058+00:00"
+  "updated_at": "2026-12-30T10:06:23.373193+00:00"
 }
