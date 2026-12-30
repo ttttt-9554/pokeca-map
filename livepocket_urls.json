@@ -41677,8 +41677,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/h_s-u": {
-          "checked_at": "2026-12-30T06:17:04.468344+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2026-12-30T12:26:30.830146+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         },
         "https://livepocket.jp/e/hqxma": {
@@ -46175,8 +46175,8 @@
         },
         "https://livepocket.jp/e/h_s-u": {
           "detected_at": "2026-12-30T06:16:26.478249+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2026-12-30T06:17:04.468344+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2026-12-30T12:26:30.830146+00:00",
           "http_status": null
         },
         "https://livepocket.jp/e/hqxma": {
@@ -49374,6 +49374,11 @@
         "https://livepocket.jp/e/a0lww": {
           "attempts": 2,
           "last_attempt_at": "2026-12-30T01:21:27.183511+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/h_s-u": {
+          "attempts": 1,
+          "last_attempt_at": "2026-12-30T12:26:30.830146+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -59835,7 +59840,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2026-12-30T06:17:04.468344+00:00",
+          "checked_at": "2026-12-30T12:26:30.830146+00:00",
           "title_observed": "【1/14-1/17受取】ポケモンカード再販商品購入権利",
           "genre": "pokemon",
           "product_origin": "",
@@ -70410,7 +70415,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/h_s-u": {
-          "checked_at": "2026-12-30T06:17:04.468344+00:00",
+          "checked_at": "2026-12-30T12:26:30.830146+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
