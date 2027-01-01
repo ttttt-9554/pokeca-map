@@ -1,9 +1,9 @@
 {
-  "collected_at": "2027-01-01T12:00:54.544038+00:00",
+  "collected_at": "2027-01-01T12:30:55.240725+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1109,
+  "unique_livepocket_urls": 1110,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -36247,33 +36247,69 @@
       ],
       "store_name": "ふるいちトップブックス前橋吉岡店",
       "prefecture": "群馬県"
+    },
+    {
+      "url": "https://livepocket.jp/e/x09qb",
+      "discord_message_id": "1588534787281522984",
+      "discord_posted_at": "2027-01-01T12:30:06.837000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍茨城県\nふるいちイオンモール水戸内原店\n受付終了: 01/03 21:01（残り1日23時間）\nhttps://livepocket.jp/e/x09qb\n\n【ふるいちイオンモール水戸内原...のチケット情...\n【ふるいちイオンモール水戸内原店】　ポケカ店頭抽選販売（ポケモンＭ　拡張　３０ｔｈ　ＣＥＬＥＢＲＡＴＩＯＮ）のチケット情報・予約・購入はライブポケットで。|2027年1月9日(土)〜2027年1月10日(日)：ふるいちイオンモール水戸内原店(茨城県)：\nhttps://livepocket.jp/e/x09qb",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/x09qb",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_overview_venue",
+        "stores": "v19_livepocket_overview_venue",
+        "prefecture": "v19_livepocket_overview_venue"
+      },
+      "event_title": "【ふるいちイオンモール水戸内原店】 ポケカ店頭抽選販売（ポケモンＭ 拡張 ３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）",
+      "application_end_at": "2027-01-03T21:01:00+09:00",
+      "application_start_at": "2027-01-01T21:03:00+09:00",
+      "stores": [
+        {
+          "name": "ふるいちイオンモール水戸内原店",
+          "prefecture": "茨城県"
+        }
+      ],
+      "store_name": "ふるいちイオンモール水戸内原店",
+      "prefecture": "茨城県",
+      "result_announcement_date": "2027-01-06",
+      "purchase_start_date": "2027-01-09",
+      "purchase_end_date": "2027-01-11"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 886,
-    "no_structured_details": 223
+    "no_structured_details": 224
   },
   "field_counts": {
-    "store_name": 698,
-    "prefecture": 622,
-    "event_title": 806,
+    "store_name": 699,
+    "prefecture": 623,
+    "event_title": 807,
     "event_date": 1,
     "product_name": 192,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1068,
-    "application_start_at": 1064,
-    "stores_events": 698
+    "application_end_at": 1069,
+    "application_start_at": 1065,
+    "stores_events": 699
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1588527256995889305"
+      "1551580466266644552": "1588534787281522984"
     },
     "last_run": {
-      "checked_at": "2027-01-01T12:00:54.544038+00:00",
-      "new_urls": 0,
+      "checked_at": "2027-01-01T12:30:55.240725+00:00",
+      "new_urls": 1,
       "original_urls": 1109,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -36822,7 +36858,8 @@
         "1588383786238738495": "2027-01-01T02:35:59.589592+00:00",
         "1588451733527461940": "2027-01-01T07:05:58.485227+00:00",
         "1588466832464023714": "2027-01-01T08:06:02.290070+00:00",
-        "1588489475695181875": "2027-01-01T09:35:58.487086+00:00"
+        "1588489475695181875": "2027-01-01T09:35:58.487086+00:00",
+        "1588534787281522984": "2027-01-01T12:30:58.487858+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41912,6 +41949,11 @@
           "checked_at": "2027-01-01T09:36:26.248722+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/x09qb": {
+          "checked_at": "2027-01-01T12:31:27.906249+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -46440,6 +46482,12 @@
           "detected_at": "2027-01-01T09:36:00.132343+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2027-01-01T09:36:26.248722+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/x09qb": {
+          "detected_at": "2027-01-01T12:31:00.251142+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2027-01-01T12:31:27.906249+00:00",
           "http_status": null
         }
       },
@@ -60169,6 +60217,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/x09qb": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2027-01-01T12:31:27.906249+00:00",
+          "title_observed": "【ふるいちイオンモール水戸内原店】 ポケカ店頭抽選販売（ポケモンＭ 拡張 ３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -70806,6 +70865,19 @@
         },
         "https://livepocket.jp/e/jgtl5": {
           "checked_at": "2027-01-01T09:36:26.248722+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/x09qb": {
+          "checked_at": "2027-01-01T12:31:27.906249+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
