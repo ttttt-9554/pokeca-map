@@ -1,7 +1,7 @@
 {
   "schema_version": 21,
-  "collected_at": "2027-01-01T06:05:55.645570+00:00",
-  "unique_livepocket_urls": 1106,
+  "collected_at": "2027-01-01T07:05:54.551276+00:00",
+  "unique_livepocket_urls": 1107,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -22263,7 +22263,31 @@
       "pokemon_map_type": "pack",
       "pokemon_map_evidence": "product_name",
       "first_detected_at": "2027-01-01T02:36:01.189737+00:00"
+    },
+    {
+      "url": "https://livepocket.jp/e/k-cns",
+      "discord_posted_at": "2027-01-01T07:00:05.279000+00:00",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/k-cns",
+      "event_title": "古本市場光が丘店 ポケカ抽選販売（30ｔｈセレブレーション）",
+      "application_end_at": "2027-01-03T22:00:00+09:00",
+      "application_start_at": "2027-01-01T10:00:00+09:00",
+      "review_category": "pokemon",
+      "stores": [
+        {
+          "name": "古本市場光が丘店",
+          "prefecture": "東京都"
+        }
+      ],
+      "store_name": "古本市場光が丘店",
+      "prefecture": "東京都",
+      "official_genre": "pokemon",
+      "official_event_title": "古本市場光が丘店 ポケカ抽選販売（30ｔｈセレブレーション）",
+      "result_announcement_date": "2027-01-06",
+      "purchase_start_date": "2027-01-09",
+      "purchase_end_date": "2027-01-10",
+      "first_detected_at": "2027-01-01T07:06:00.141723+00:00"
     }
   ],
-  "updated_at": "2027-01-01T06:56:28.678931+00:00"
+  "updated_at": "2027-01-01T07:06:27.275582+00:00"
 }
