@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T02:35:55.935273+00:00",
+  "collected_at": "2027-01-01T03:05:54.543255+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -36061,7 +36061,7 @@
       "product_name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION / 30thカードセット",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/1c3gbz1rk6",
       "field_sources": {
@@ -36099,7 +36099,7 @@
       "product_name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION",
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/gnc1ae7xqp",
       "field_sources": {
@@ -36146,8 +36146,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 881,
-    "no_structured_details": 225
+    "parsed": 883,
+    "no_structured_details": 223
   },
   "field_counts": {
     "store_name": 695,
@@ -36164,12 +36164,12 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1588383786238738495"
+      "1551580466266644552": "1588391345150763108"
     },
     "last_run": {
-      "checked_at": "2027-01-01T02:35:55.935273+00:00",
-      "new_urls": 1,
-      "original_urls": 1105,
+      "checked_at": "2027-01-01T03:05:54.543255+00:00",
+      "new_urls": 0,
+      "original_urls": 1106,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
       "discord_url_pairs_conflicts": 1,
