@@ -1,9 +1,9 @@
 {
-  "collected_at": "2026-12-31T12:01:00.278384+00:00",
+  "collected_at": "2027-01-01T01:35:59.390120+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1104,
+  "unique_livepocket_urls": 1105,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -36050,33 +36050,71 @@
       "result_announcement_date": "2026-12-31",
       "purchase_start_date": "2027-01-03",
       "purchase_end_date": "2027-01-11"
+    },
+    {
+      "url": "https://livepocket.jp/e/1c3gbz1rk6",
+      "discord_message_id": "1588368686249672734",
+      "discord_posted_at": "2027-01-01T01:30:05.265000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍全国チェーン\nイトーヨーカドー\n受付終了: 01/03 23:59（残り2日13時間）\nhttps://livepocket.jp/e/1c3gbz1rk6\n\n【イトーヨーカドー】ポケモンカ...のチケット情...\n【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION / 30thカードセット(9種)　抽選販売のチケット情報・予約・購入はライブポケットで。|2027年1月22日(金)〜2027年1月24日(日)：イトーヨーカドー　おもちゃ文具レジ特設コーナー(全国各地)：\nhttps://livepocket.jp/e/1c3gbz1rk6",
+      "details_source": null,
+      "product_name": "ポケモンカードゲーム 拡張パック 30th CELEBRATION / 30thカードセット",
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_official_page",
+      "store_location_url": "https://livepocket.jp/e/1c3gbz1rk6",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title",
+        "application_end_at": "v14_livepocket_rendered_public_page",
+        "application_start_at": "v14_livepocket_rendered_public_page",
+        "store_name": "v19_livepocket_explicit_store_list",
+        "stores": "v19_livepocket_explicit_store_list",
+        "product_name": "v20_uniform_multi_shop_tickets",
+        "stores_prefectures": "store_master_unique_exact_name_v21_146"
+      },
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION / 30thカードセット(9種) 抽選販売",
+      "application_end_at": "2027-01-03T23:59:00+09:00",
+      "application_start_at": "2026-12-24T10:06:00+09:00",
+      "stores": [
+        {
+          "name": "イトーヨーカドーアリオ亀有店",
+          "prefecture": "東京都"
+        },
+        {
+          "name": "イトーヨーカドーららぽーと横浜店",
+          "prefecture": "神奈川県"
+        }
+      ],
+      "store_name": "イトーヨーカドーアリオ亀有店",
+      "prefecture": ""
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 881,
-    "no_structured_details": 223
+    "no_structured_details": 224
   },
   "field_counts": {
-    "store_name": 693,
+    "store_name": 694,
     "prefecture": 619,
-    "event_title": 801,
+    "event_title": 802,
     "event_date": 1,
-    "product_name": 190,
+    "product_name": 191,
     "application_period": 2,
     "sales_period": 0,
     "lottery_result_period": 1,
-    "application_end_at": 1063,
-    "application_start_at": 1059,
-    "stores_events": 693
+    "application_end_at": 1064,
+    "application_start_at": 1060,
+    "stores_events": 694
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1588164857512071219"
+      "1551580466266644552": "1588368686249672734"
     },
     "last_run": {
-      "checked_at": "2026-12-31T12:01:00.278384+00:00",
-      "new_urls": 0,
+      "checked_at": "2027-01-01T01:35:59.390120+00:00",
+      "new_urls": 1,
       "original_urls": 1104,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -36620,7 +36658,8 @@
         "1587311714469290124": "2026-12-29T03:31:04.397720+00:00",
         "1587455177508528270": "2026-12-29T13:06:03.978750+00:00",
         "1587714153748111401": "2026-12-30T06:16:25.193014+00:00",
-        "1587772250143195216": "2026-12-30T10:06:00.922959+00:00"
+        "1587772250143195216": "2026-12-30T10:06:00.922959+00:00",
+        "1588368686249672734": "2027-01-01T01:36:02.382281+00:00"
       },
       "checked_search_urls": {}
     },
@@ -41685,6 +41724,11 @@
           "checked_at": "2026-12-30T10:06:23.373193+00:00",
           "status": "checked_title_deadline",
           "http_status": null
+        },
+        "https://livepocket.jp/e/1c3gbz1rk6": {
+          "checked_at": "2027-01-01T01:36:29.605333+00:00",
+          "status": "checked_title_deadline",
+          "http_status": null
         }
       }
     },
@@ -46183,6 +46227,12 @@
           "detected_at": "2026-12-30T10:06:02.162011+00:00",
           "status": "checked_title_deadline",
           "checked_at": "2026-12-30T10:06:23.373193+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/1c3gbz1rk6": {
+          "detected_at": "2027-01-01T01:36:03.787434+00:00",
+          "status": "checked_title_deadline",
+          "checked_at": "2027-01-01T01:36:29.605333+00:00",
           "http_status": null
         }
       },
@@ -59857,6 +59907,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/1c3gbz1rk6": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2027-01-01T01:36:29.605333+00:00",
+          "title_observed": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION / 30thカードセット(9種) 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "v20_uniform_multi_shop_tickets",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -70429,6 +70490,19 @@
         },
         "https://livepocket.jp/e/hqxma": {
           "checked_at": "2026-12-30T10:06:23.373193+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/1c3gbz1rk6": {
+          "checked_at": "2027-01-01T01:36:29.605333+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
