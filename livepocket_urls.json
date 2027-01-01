@@ -1,5 +1,5 @@
 {
-  "collected_at": "2027-01-01T10:05:55.327439+00:00",
+  "collected_at": "2027-01-01T12:00:54.544038+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
@@ -36225,7 +36225,7 @@
       "product_name": null,
       "application_period": null,
       "sales_period": null,
-      "extraction_status": "no_structured_details",
+      "extraction_status": "parsed",
       "store_location_source": "livepocket_official_page",
       "store_location_url": "https://livepocket.jp/e/jgtl5",
       "field_sources": {
@@ -36251,8 +36251,8 @@
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
-    "parsed": 885,
-    "no_structured_details": 224
+    "parsed": 886,
+    "no_structured_details": 223
   },
   "field_counts": {
     "store_name": 698,
@@ -36269,10 +36269,10 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1588497026792816772"
+      "1551580466266644552": "1588527256995889305"
     },
     "last_run": {
-      "checked_at": "2027-01-01T10:05:55.327439+00:00",
+      "checked_at": "2027-01-01T12:00:54.544038+00:00",
       "new_urls": 0,
       "original_urls": 1109,
       "suspect_legacy_store_names": 0,
