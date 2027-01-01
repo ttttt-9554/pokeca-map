@@ -41951,8 +41951,8 @@
           "http_status": null
         },
         "https://livepocket.jp/e/x09qb": {
-          "checked_at": "2027-01-01T12:31:27.906249+00:00",
-          "status": "checked_title_deadline",
+          "checked_at": "2027-01-01T18:41:26.786079+00:00",
+          "status": "checked_retry_no_new_details",
           "http_status": null
         }
       }
@@ -46486,8 +46486,8 @@
         },
         "https://livepocket.jp/e/x09qb": {
           "detected_at": "2027-01-01T12:31:00.251142+00:00",
-          "status": "checked_title_deadline",
-          "checked_at": "2027-01-01T12:31:27.906249+00:00",
+          "status": "checked_retry_no_new_details",
+          "checked_at": "2027-01-01T18:41:26.786079+00:00",
           "http_status": null
         }
       },
@@ -49694,6 +49694,11 @@
         "https://livepocket.jp/e/jgtl5": {
           "attempts": 1,
           "last_attempt_at": "2027-01-01T15:41:26.648486+00:00",
+          "last_status": "checked_retry_no_new_details"
+        },
+        "https://livepocket.jp/e/x09qb": {
+          "attempts": 1,
+          "last_attempt_at": "2027-01-01T18:41:26.786079+00:00",
           "last_status": "checked_retry_no_new_details"
         }
       }
@@ -60232,7 +60237,7 @@
           "status": "ok",
           "reason": "official_title_verified",
           "http_status": "",
-          "checked_at": "2027-01-01T12:31:27.906249+00:00",
+          "checked_at": "2027-01-01T18:41:26.786079+00:00",
           "title_observed": "【ふるいちイオンモール水戸内原店】 ポケカ店頭抽選販売（ポケモンＭ 拡張 ３０ｔｈ ＣＥＬＥＢＲＡＴＩＯＮ）",
           "genre": "pokemon",
           "product_origin": "",
@@ -70887,7 +70892,7 @@
           "recovery_probe": "dom_heading_verified"
         },
         "https://livepocket.jp/e/x09qb": {
-          "checked_at": "2027-01-01T12:31:27.906249+00:00",
+          "checked_at": "2027-01-01T18:41:26.786079+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
