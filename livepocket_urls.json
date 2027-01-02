@@ -1,9 +1,9 @@
 {
-  "collected_at": "2027-01-02T12:05:55.029343+00:00",
+  "collected_at": "2027-01-02T13:00:55.132492+00:00",
   "mode": "incremental",
   "pages_scanned": 1,
   "messages_scanned": 100,
-  "unique_livepocket_urls": 1112,
+  "unique_livepocket_urls": 1113,
   "items": [
     {
       "url": "https://livepocket.jp/e/mm2c4",
@@ -36323,17 +36323,35 @@
         "event_title": "v14_livepocket_page_title"
       },
       "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売"
+    },
+    {
+      "url": "https://livepocket.jp/e/47mwz",
+      "discord_message_id": "1588904728148967535",
+      "discord_posted_at": "2027-01-02T13:00:07.613000+00:00",
+      "discord_channel_id": "1551580466266644552",
+      "post_excerpt": "🔗【LivePocket 30分まとめ】\n\n📍全国チェーン\nイトーヨーカドー\nhttps://livepocket.jp/e/47mwz\n\n【イトーヨーカドー】ポケモンカ...のチケット情...\n【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION　抽選販売のチケット情報・予約・購入はライブポケットで。|2027年1月22日(金)〜2027年1月24日(日)：イトーヨーカドー　おもちゃ文具レジ特設コーナー(全国各地)：\nhttps://livepocket.jp/e/47mwz",
+      "details_source": null,
+      "product_name": null,
+      "application_period": null,
+      "sales_period": null,
+      "extraction_status": "no_structured_details",
+      "store_location_source": "livepocket_page_required",
+      "store_location_url": "https://livepocket.jp/e/47mwz",
+      "field_sources": {
+        "event_title": "v14_livepocket_page_title"
+      },
+      "event_title": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売"
     }
   ],
   "enriched_at": "2026-10-16T08:51:41.920075+00:00",
   "enrichment_counts": {
     "parsed": 887,
-    "no_structured_details": 225
+    "no_structured_details": 226
   },
   "field_counts": {
     "store_name": 699,
     "prefecture": 623,
-    "event_title": 809,
+    "event_title": 810,
     "event_date": 1,
     "product_name": 192,
     "application_period": 2,
@@ -36345,11 +36363,11 @@
   },
   "collector_state": {
     "last_seen_message_ids": {
-      "1551580466266644552": "1588889632324714557"
+      "1551580466266644552": "1588904728148967535"
     },
     "last_run": {
-      "checked_at": "2027-01-02T12:05:55.029343+00:00",
-      "new_urls": 0,
+      "checked_at": "2027-01-02T13:00:55.132492+00:00",
+      "new_urls": 1,
       "original_urls": 1112,
       "suspect_legacy_store_names": 0,
       "discord_url_pairs_added": 0,
@@ -36901,7 +36919,8 @@
         "1588489475695181875": "2027-01-01T09:35:58.487086+00:00",
         "1588534787281522984": "2027-01-01T12:30:58.487858+00:00",
         "1588753736510218323": "2027-01-02T03:06:01.982686+00:00",
-        "1588866972404416542": "2027-01-02T10:36:00.693571+00:00"
+        "1588866972404416542": "2027-01-02T10:36:00.693571+00:00",
+        "1588904728148967535": "2027-01-02T13:01:00.806079+00:00"
       },
       "checked_search_urls": {}
     },
@@ -42006,6 +42025,11 @@
           "checked_at": "2027-01-02T10:36:30.885172+00:00",
           "status": "checked_title",
           "http_status": null
+        },
+        "https://livepocket.jp/e/47mwz": {
+          "checked_at": "2027-01-02T13:01:27.363726+00:00",
+          "status": "checked_title",
+          "http_status": null
         }
       }
     },
@@ -46552,6 +46576,12 @@
           "detected_at": "2027-01-02T10:36:02.145463+00:00",
           "status": "checked_title",
           "checked_at": "2027-01-02T10:36:30.885172+00:00",
+          "http_status": null
+        },
+        "https://livepocket.jp/e/47mwz": {
+          "detected_at": "2027-01-02T13:01:02.303275+00:00",
+          "status": "checked_title",
+          "checked_at": "2027-01-02T13:01:27.363726+00:00",
           "http_status": null
         }
       },
@@ -60334,6 +60364,17 @@
           "product_origin": "",
           "title_origin": "v14_livepocket_page_title",
           "conflict": false
+        },
+        "https://livepocket.jp/e/47mwz": {
+          "status": "ok",
+          "reason": "official_title_verified",
+          "http_status": "",
+          "checked_at": "2027-01-02T13:01:27.363726+00:00",
+          "title_observed": "【イトーヨーカドー】ポケモンカードゲーム 拡張パック 30th CELEBRATION 抽選販売",
+          "genre": "pokemon",
+          "product_origin": "",
+          "title_origin": "v14_livepocket_page_title",
+          "conflict": false
         }
       }
     },
@@ -71010,6 +71051,19 @@
         },
         "https://livepocket.jp/e/ysb6o": {
           "checked_at": "2027-01-02T10:36:30.885172+00:00",
+          "reason": "official_title_detected",
+          "candidate_count": 3,
+          "valid_candidate_count": 1,
+          "detail": "",
+          "candidate_sources": "og:1;event_heading:1;document:1",
+          "title_detected": true,
+          "rejection_codes": "truncated:2;truncated_tail:2",
+          "meta_template_cleaned": 0,
+          "heading_seen": 1,
+          "recovery_probe": "dom_heading_verified"
+        },
+        "https://livepocket.jp/e/47mwz": {
+          "checked_at": "2027-01-02T13:01:27.363726+00:00",
           "reason": "official_title_detected",
           "candidate_count": 3,
           "valid_candidate_count": 1,
